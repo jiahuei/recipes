@@ -1,0 +1,106 @@
+id: white-bean-shakshuka
+title: White Bean Shakshuka
+native_title: null
+romanized_title: null
+description: Leftover marinara becomes breakfast with a spoonful of beans, two eggs and toast for
+  scooping.
+detailed_description: |-
+  For one hearty breakfast, allow about 5 minutes of prep and 10 minutes to cook. Nutrition
+  By Kylie uses leftover marinara, cannellini beans and two eggs. The other amounts, yield
+  and timings are estimates for this version.
+
+  Warm 1 cup of marinara sauce in a small skillet over medium heat. Stir in ¼ teaspoon each
+  of ground cumin and paprika, then fold in ½ cup of cooked, drained cannellini beans. Bring
+  the sauce to a gentle simmer.
+
+  Make two wells in the sauce and crack 1 egg into each. Cover and cook gently so the steam
+  sets the tops. When the eggs are nearly done, scatter 2 tablespoons of shredded cheese
+  over the sauce and replace the lid. Once the eggs are set and the cheese has melted,
+  sprinkle with chopped parsley. Serve hot with lightly toasted bread for scooping.
+
+cuisine: null
+tags:
+  - breakfast
+  - eggs
+  - cannellini-beans
+  - tomato
+  - one-pan
+
+source:
+  author: Nutrition By Kylie
+  video: ScreenRecording_03-07-2026 13-59-26_1.mov
+  url: null
+
+servings: 1
+time:
+  prep_minutes: 5
+  cook_minutes: 10
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 25
+
+ingredients:
+  - item: Marinara sauce
+    quantity: 1
+    unit: cup
+  - item: Ground cumin
+    quantity: 0.25
+    unit: tsp
+  - item: Paprika
+    quantity: 0.25
+    unit: tsp
+  - item: White beans
+    quantity: 0.5
+    unit: cup
+    preparation: Cooked and drained
+    variety: Cannellini
+  - item: Egg
+    quantity: 2
+    unit: null
+    estimated: false
+  - item: Cheese
+    quantity: 2
+    unit: tbsp
+    preparation: Shredded
+  - item: Parsley
+    quantity: null
+    unit: null
+    preparation: Chopped
+  - item: Bread
+    quantity: null
+    unit: null
+    preparation: Lightly toasted
+    notes: For dipping
+
+steps:
+  - title: Season the sauce
+    instruction: Warm marinara in a small skillet over medium heat. Stir in cumin and paprika.
+    image: images/step-1.jpg
+    video_timestamp: 7
+  - title: Add the beans
+    instruction: Fold in the beans and bring the sauce to a gentle simmer.
+    image: images/step-2.jpg
+    video_timestamp: 14
+  - title: Poach the eggs
+    instruction: Make two wells, crack in the eggs and cover. When the eggs are almost set, add cheese.
+      Cook until the eggs are set and the cheese melts.
+    image: images/step-3.jpg
+    video_timestamp: 21
+  - title: Serve with toast
+    instruction: Scatter parsley over the pan and serve with lightly toasted bread.
+    image: images/step-4.jpg
+    video_timestamp: 0
+
+notes:
+  - The recording shows two eggs and identifies the white beans as cannellini. It calls this a five-minute
+    breakfast. This version allows more time for the eggs to set.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

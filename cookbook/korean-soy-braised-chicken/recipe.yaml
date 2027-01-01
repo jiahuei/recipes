@@ -1,0 +1,147 @@
+id: korean-soy-braised-chicken
+title: Korean Soy-Braised Chicken
+native_title: 찜닭
+romanized_title: Jjimdak
+description: Jjimdak pairs browned drumsticks and chunky vegetables with glass noodles that soak
+  up the sweet soy braising liquid.
+detailed_description: |-
+  This jjimdak serves about four. Allow roughly 15 minutes for prep and 40 minutes of
+  cooking, plus 1 hour to soak 80 g glass noodles in water if using them. The spoonfuls
+  and cup of water follow the captions. Use the same spoon throughout. Other amounts,
+  times and the yield are estimates.
+
+  Cut 2 potatoes, 1 carrot and 1 onion into chunks and 2 scallions into lengths. Heat 1
+  tablespoon neutral oil in a large pan over medium-high heat. Add whole peeled garlic
+  cloves and 8 chicken drumsticks and turn the drumsticks to brown the skin.
+
+  Stir in 2 spoonfuls sugar, 7 spoonfuls light soy sauce, 2 spoonfuls oyster sauce and 1
+  cup water. Bring to a boil and add the potatoes, carrot, onion and scallions. Reduce
+  to a simmer and cook until a fork slides into the potatoes and the chicken reaches
+  74°C. Add a splash of water if the sauce reduces too quickly.
+
+  Stir in 1 spoonful minced garlic and black pepper. Drain the noodles if using and
+  simmer them briefly in the braise, just until supple and coated in the sweet soy
+  sauce. Transfer to a serving bowl and scatter with toasted sesame seeds.
+
+cuisine: Korean
+tags:
+  - chicken
+  - drumsticks
+  - noodles
+  - glass-noodles
+  - potato
+  - soy-sauce
+  - kicap
+  - braised
+
+source:
+  author: tara_choi
+  video: ScreenRecording_08-25-2026 23-11-30_1.MP4
+  url: null
+
+servings: 4
+time:
+  prep_minutes: 15
+  cook_minutes: 40
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 38
+
+ingredients:
+  - item: Chicken drumstick
+    quantity: 8
+    unit: null
+  - item: Neutral oil
+    quantity: 1
+    unit: tbsp
+  - item: Garlic
+    quantity: null
+    unit: null
+    preparation: Whole peeled cloves
+    notes: For searing
+  - item: Sugar
+    quantity: 2
+    unit: spoonful
+    estimated: false
+  - item: Light soy sauce
+    quantity: 7
+    unit: spoonful
+    estimated: false
+  - item: Oyster sauce
+    quantity: 2
+    unit: spoonful
+    estimated: false
+  - item: Water
+    quantity: 1
+    unit: cup
+    estimated: false
+    notes: Plus a splash if needed
+  - item: Potato
+    quantity: 2
+    unit: null
+    preparation: Cut into chunks
+  - item: Carrot
+    quantity: 1
+    unit: null
+    preparation: Cut into chunks
+  - item: Onion
+    quantity: 1
+    unit: null
+    preparation: Cut into chunks
+  - item: Scallion
+    quantity: 2
+    unit: null
+    preparation: Cut into lengths
+  - item: Garlic
+    quantity: 1
+    unit: spoonful
+    preparation: Minced
+    estimated: false
+  - item: Black pepper
+    quantity: null
+    unit: null
+  - item: Glass noodles
+    quantity: 80
+    unit: g
+    optional: true
+  - item: Toasted sesame seeds
+    quantity: null
+    unit: null
+    notes: For serving
+
+steps:
+  - title: Soak and sear
+    instruction: If using glass noodles, soak them in water for 1 hour. Heat the oil in a large
+      pan over medium-high heat. Add whole garlic cloves and drumsticks and brown the skin.
+    image: images/step-1.jpg
+    video_timestamp: 12
+  - title: Start the braise
+    instruction: Add sugar, soy sauce, oyster sauce and the cup of water. Stir and bring to a boil.
+    image: images/step-2.jpg
+    video_timestamp: 17
+  - title: Cook the vegetables
+    instruction: Add potato, carrot, onion and scallion. Simmer until the potato is tender and the
+      chicken reaches 74°C, adding a splash of water if needed.
+    image: images/step-3.jpg
+    video_timestamp: 24
+  - title: Add noodles last
+    instruction: Stir in minced garlic and black pepper. If using noodles, drain and simmer them
+      in the sauce until supple and coated. Sprinkle with sesame seeds.
+    image: images/step-4.jpg
+    video_timestamp: 29
+
+notes:
+  - Use the same spoon to measure sugar, light soy, oyster sauce and minced garlic. The recording
+    gives spoonfuls without specifying their volume.
+  - Whole garlic cloves go into the oil before the chicken. Minced garlic goes in near the end.
+    Allow an extra hour if soaking the optional noodles.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

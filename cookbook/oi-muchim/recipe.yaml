@@ -1,0 +1,112 @@
+id: oi-muchim
+title: Korean Spicy Cucumber Salad
+native_title: 오이무침
+romanized_title: Oi Muchim
+description: Thick cucumber rounds stay crunchy after a short salting. Garlic, onion and a red chile
+  dressing coat each slice.
+detailed_description: |-
+  For about four side portions, plan on 15 minutes of prep and a 30-minute salt rest. The
+  salt, white onion and garlic amounts come from the cook. The dressing is a suggested
+  blend because the reel refers to a separate recipe for it.
+
+  Cut 600 g cucumbers into thick rounds. Toss with 1 tbsp salt in a large bowl and leave
+  for 30 minutes.
+
+  Meanwhile, chop 2 scallions, thinly slice ½ white onion and mince 10 garlic cloves. The
+  cook suggests 3 cloves for a milder salad.
+
+  Pour off the collected liquid. Rinse the rounds well under cold water and drain
+  thoroughly so the dressing will cling. Return them to the bowl and add the aromatics.
+
+  Add 1 tbsp each soy sauce and rice vinegar, 1 tsp each sugar and sesame oil, 2 tbsp
+  gochugaru and 1 tsp sesame seeds. Toss until evenly coated, taste and serve with rice.
+cuisine: Korean
+tags:
+  - side-dish
+  - salad
+  - cucumber
+  - garlic
+  - gochugaru
+source:
+  author: fullbellytravels
+  video: 033 - Oi Muchim Korean Spicy Cucumber Salad - @fullbellytravels.mp4
+  url: https://www.instagram.com/fullbellytravels/reel/DfcNaTxBSRE/
+servings: 4
+time:
+  prep_minutes: 15
+  cook_minutes: 0
+  resting_minutes: 30
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Cucumbers
+    quantity: 600
+    unit: g
+  - item: Salt
+    quantity: 1
+    unit: tbsp
+    estimated: false
+  - item: Scallions
+    quantity: 2
+    unit: null
+  - item: White onion
+    quantity: 0.5
+    unit: null
+    estimated: false
+  - item: Garlic
+    quantity: 10
+    unit: clove
+    estimated: false
+  - item: Soy sauce
+    quantity: 1
+    unit: tbsp
+  - item: Rice vinegar
+    quantity: 1
+    unit: tbsp
+  - item: Sugar
+    quantity: 1
+    unit: tsp
+  - item: Sesame oil
+    quantity: 1
+    unit: tsp
+  - item: Gochugaru
+    quantity: 2
+    unit: tbsp
+  - item: Sesame seeds
+    quantity: 1
+    unit: tsp
+image: images/cover.jpg
+image_alt: Seasoned cucumber rounds with sliced onion.
+cover_timestamp: 3.3
+steps:
+  - title: Salt the cucumbers
+    instruction: Cut 600 g cucumbers into thick rounds. Toss with 1 tbsp salt in a large bowl and leave
+      for 30 minutes.
+    image: images/step-1.jpg
+    image_alt: Thick cucumber rounds on a board.
+    video_timestamp: 18.3
+    duration_minutes: 30
+  - title: Cut the aromatics
+    instruction: Meanwhile, chop 2 scallions, thinly slice ½ white onion and mince 10 garlic cloves.
+      The cook suggests 3 cloves for a milder salad.
+    image: images/step-2.jpg
+    image_alt: Garlic minced finely on the board.
+    video_timestamp: 37.6
+  - title: Rinse and drain
+    instruction: Pour off the collected liquid. Rinse the rounds well under cold water and drain thoroughly
+      so the dressing will cling. Return them to the bowl and add the aromatics.
+    image: images/step-3.jpg
+    image_alt: Cucumbers rinsed under running water.
+    video_timestamp: 42.7
+  - title: Toss and taste
+    instruction: Add 1 tbsp each soy sauce and rice vinegar, 1 tsp each sugar and sesame oil, 2 tbsp
+      gochugaru and 1 tsp sesame seeds. Toss until evenly coated, taste and serve with rice.
+    image: images/step-4.jpg
+    image_alt: Red pepper flakes over the cucumbers and onion.
+    video_timestamp: 54.7
+notes:
+  - The archive identifies this as oi muchim. The footage shows red flakes and liquid seasonings without
+    a complete formula.

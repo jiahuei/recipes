@@ -1,0 +1,161 @@
+id: brisket-tendon-daikon
+title: Chinese Braised Beef Brisket and Tendon with Daikon
+native_title: null
+romanized_title: null
+description: Chu hou paste, star anise and rock sugar flavor a glossy brisket braise. Add daikon
+  for the last half hour so the pieces absorb the sauce and hold their shape.
+detailed_description: |-
+  For about four servings, plan on 15 minutes to prep and roughly 1 hour 45 minutes at the
+  stove. The cook specifies the blanch and both simmer times. Amounts are estimated. Use
+  softened beef tendon to match the short braise.
+
+  Cube 600 g beef brisket and 200 g precooked tendon. Cover with hot water in a deep wok.
+  Add 1 tbsp Chinese cooking wine, 2 ginger slices and 1 scallion cut into lengths. Boil
+  for 5 minutes, skimming the foam. Drain and discard the aromatics.
+
+  Dry the wok and heat 1 tbsp neutral oil over medium-high heat. Fry 3 ginger slices, 4
+  peeled garlic cloves and 1 more cut scallion until fragrant. Add the drained beef and
+  tendon.
+
+  Toss with 2 tbsp cooking wine, 1 tbsp oyster sauce, 2 tbsp light soy sauce, 1 tsp dark
+  soy sauce and 1 tbsp chu hou paste. Add 1 star anise, 2 bay leaves, 2 dried red chiles
+  and 15 g rock sugar. Stir until glossy.
+
+  Add water just to cover. Bring to a simmer, cover and cook over medium-low heat for 1
+  hour. Check that the meat is starting to soften. If still tough, give it more time
+  before adding the radish.
+
+  Peel and cube 500 g daikon. Stir it in and simmer covered for another 30 minutes, until
+  the beef and tendon are tender and the daikon translucent.
+
+  Discard the bay leaves, chiles and star anise. Spoon the beef, tendon, daikon and sauce
+  alongside 4 bowls of hot cooked rice.
+cuisine: Chinese
+tags:
+  - beef
+  - brisket
+  - tendon
+  - daikon
+  - white-radish
+  - braised
+source:
+  author: drew_eats_
+  video: 037 - Chinese Braised Beef Brisket with Daikon - @drew_eats_.mp4
+  url: https://www.instagram.com/drew_eats_/reel/DfQREhFyg1V/
+servings: 4
+time:
+  prep_minutes: 15
+  cook_minutes: 105
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Beef brisket
+    quantity: 600
+    unit: g
+  - item: Beef tendon
+    quantity: 200
+    unit: g
+    preparation: Precooked
+  - item: Water
+    quantity: null
+    unit: null
+    notes: To cover
+  - item: Chinese cooking wine
+    quantity: 3
+    unit: tbsp
+    preparation: Divided
+  - item: Ginger
+    quantity: 5
+    unit: slice
+  - item: Scallions
+    quantity: 2
+    unit: null
+    preparation: Cut into lengths
+  - item: Neutral oil
+    quantity: 1
+    unit: tbsp
+  - item: Garlic
+    quantity: 4
+    unit: clove
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+  - item: Light soy sauce
+    quantity: 2
+    unit: tbsp
+  - item: Dark soy sauce
+    quantity: 1
+    unit: tsp
+  - item: Chu hou paste
+    quantity: 1
+    unit: tbsp
+  - item: Star anise
+    quantity: 1
+    unit: null
+  - item: Bay leaves
+    quantity: 2
+    unit: null
+  - item: Dried red chiles
+    quantity: 2
+    unit: null
+  - item: Rock sugar
+    quantity: 15
+    unit: g
+  - item: Daikon
+    quantity: 500
+    unit: g
+  - item: Cooked rice
+    quantity: 4
+    unit: bowl
+image: images/cover.jpg
+image_alt: Glazed beef and golden chunks of daikon.
+cover_timestamp: 27.5
+steps:
+  - title: Blanch and skim
+    instruction: Cube 600 g beef brisket and 200 g precooked tendon. Cover with hot water in a deep
+      wok. Add 1 tbsp Chinese cooking wine, 2 ginger slices and 1 scallion cut into lengths. Boil for
+      5 minutes, skimming the foam. Drain and discard the aromatics.
+    image: images/step-1.jpg
+    image_alt: Foam skimmed from the blanching water.
+    video_timestamp: 8.7
+    duration_minutes: 5
+  - title: Fry fresh aromatics
+    instruction: Dry the wok and heat 1 tbsp neutral oil over medium-high heat. Fry 3 ginger slices,
+      4 peeled garlic cloves and 1 more cut scallion until fragrant. Add the drained beef and tendon.
+    image: images/step-2.jpg
+    image_alt: Ginger, garlic and scallion in the wok.
+    video_timestamp: 11.95
+  - title: Coat the meat
+    instruction: Toss with 2 tbsp cooking wine, 1 tbsp oyster sauce, 2 tbsp light soy sauce, 1 tsp
+      dark soy sauce and 1 tbsp chu hou paste. Add 1 star anise, 2 bay leaves, 2 dried red chiles and
+      15 g rock sugar. Stir until glossy.
+    image: images/step-3.jpg
+    image_alt: Rock sugar and whole spices over the meat.
+    video_timestamp: 18.2
+  - title: Simmer the beef
+    instruction: Add water just to cover. Bring to a simmer, cover and cook over medium-low heat for
+      1 hour. Check that the meat is starting to soften. If still tough, give it more time before adding
+      the radish.
+    image: images/step-4.jpg
+    image_alt: Water added around sauce-coated beef.
+    video_timestamp: 21.6
+    duration_minutes: 60
+  - title: Add the daikon
+    instruction: Peel and cube 500 g daikon. Stir it in and simmer covered for another 30 minutes,
+      until the beef and tendon are tender and the daikon translucent.
+    image: images/step-5.jpg
+    image_alt: Pale daikon cubes stirred into the braise.
+    video_timestamp: 24
+    duration_minutes: 30
+  - title: Serve over rice
+    instruction: Discard the bay leaves, chiles and star anise. Spoon the beef, tendon, daikon and
+      sauce alongside 4 bowls of hot cooked rice.
+    image: images/step-6.jpg
+    image_alt: Glossy beef and radish on a white plate.
+    video_timestamp: 27.6
+notes:
+  - The reel does not specify the starting texture of the tendon. Raw tendon can need a longer simmer.

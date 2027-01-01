@@ -1,0 +1,154 @@
+id: spicy-korean-braised-tofu-and-seitan
+title: Spicy Korean Braised Tofu and Seitan
+native_title: null
+romanized_title: null
+cuisine: Korean
+tags:
+  - side-dish
+  - tofu
+  - tauhu
+  - seitan
+  - mushrooms
+  - gochujang
+  - gochugaru
+  - braised
+description: >-
+  Tofu and seitan simmer over potato, carrot and king oyster mushrooms in a spicy gochujang
+  sauce. Fresh green chili gives the braise a second layer of heat.
+detailed_description: |-
+  For about 3 servings, allow 15 minutes for prep and 25 minutes for cooking. The reel lists the
+  ingredients and makes the finishing oil optional. The proportions and timing are estimates for
+  a shallow braise.
+
+  Cut 1 onion into wedges and 1 peeled potato into 2 cm chunks. Slice 2 king oyster mushrooms
+  and 1 carrot. Spread all four across the bottom of a wide pot.
+
+  Tear 150 g seitan into bite-size pieces, slice 200 g firm tofu and arrange both over the
+  vegetables.
+
+  Add 1 tbsp each of gochugaru and gochujang, 2 tbsp soy sauce, 3 minced garlic cloves, 1 tsp
+  grated ginger, 2 tsp sugar, 1 tbsp rice wine vinegar and black pepper to taste. Pour in 500 ml
+  water and gently loosen the paste.
+
+  Bring to a boil over medium-high heat. Reduce to a steady simmer and cook partially covered
+  for about 20 minutes, spooning sauce over the tofu occasionally, until the potato is
+  fork-tender.
+
+  Thinly slice 1 green chili and 2 scallions and scatter over the pot. Drizzle with 1 tsp sesame
+  oil if desired and serve hot.
+
+source:
+  author: lalaine_write
+  video: 006 - Spicy Korean Braised Tofu and Seitan - @lalaine_write.mp4
+  url: https://www.instagram.com/lalaine_write/reel/DhWUBOTNjtG/
+servings: 3
+time:
+  prep_minutes: 15
+  cook_minutes: 25
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+ingredients:
+  - item: Onion
+    quantity: 1
+    unit: null
+  - item: Potato
+    quantity: 1
+    unit: null
+  - item: King oyster mushrooms
+    quantity: 2
+    unit: null
+  - item: Carrot
+    quantity: 1
+    unit: null
+  - item: Seitan
+    quantity: 150
+    unit: g
+    notes: Ready to cook
+  - item: Firm tofu
+    quantity: 200
+    unit: g
+  - item: Gochugaru
+    quantity: 1
+    unit: tbsp
+  - item: Gochujang
+    quantity: 1
+    unit: tbsp
+  - item: Soy sauce
+    quantity: 2
+    unit: tbsp
+  - item: Garlic
+    quantity: 3
+    unit: clove
+  - item: Ginger
+    quantity: 1
+    unit: tsp
+    preparation: Grated
+  - item: Sugar
+    quantity: 2
+    unit: tsp
+  - item: Rice wine vinegar
+    quantity: 1
+    unit: tbsp
+  - item: Black pepper
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Water
+    quantity: 500
+    unit: ml
+  - item: Green chili
+    quantity: 1
+    unit: null
+  - item: Scallions
+    quantity: 2
+    unit: null
+  - item: Sesame oil
+    quantity: 1
+    unit: tsp
+    optional: true
+
+image: images/cover.jpg
+image_alt: A piece of seitan lifted above chili rings and red broth.
+cover_timestamp: 2.5
+steps:
+  - title: Layer the vegetables
+    instruction: Cut 1 onion into wedges and 1 peeled potato into 2 cm chunks. Slice 2 king oyster
+      mushrooms and 1 carrot. Spread all four across the bottom of a wide pot.
+    image: images/step-1.jpg
+    image_alt: Flower-cut carrot slices over the onion, mushrooms and potato.
+    video_timestamp: 8
+  - title: Arrange the tofu and seitan
+    instruction: Tear 150 g seitan into bite-size pieces, slice 200 g firm tofu and arrange both over
+      the vegetables.
+    image: images/step-2.jpg
+    image_alt: Slices of firm tofu nestled behind the seitan.
+    video_timestamp: 11.5
+  - title: Season the pot
+    instruction: Add 1 tbsp each of gochugaru and gochujang, 2 tbsp soy sauce, 3 minced garlic cloves,
+      1 tsp grated ginger, 2 tsp sugar, 1 tbsp rice wine vinegar and black pepper to taste. Pour in
+      500 ml water and gently loosen the paste.
+    image: images/step-3.jpg
+    image_alt: Water pouring into the pot of seasoned vegetables and seitan.
+    video_timestamp: 24.5
+  - title: Braise the potato
+    instruction: Bring to a boil over medium-high heat. Reduce to a steady simmer and cook partially
+      covered for about 20 minutes, spooning sauce over the tofu occasionally, until the potato is
+      fork-tender.
+    duration_minutes: 20
+    image: images/step-4.jpg
+    image_alt: Tofu and seitan simmering in a brick-red broth.
+    video_timestamp: 26.5
+  - title: Add the garnish
+    instruction: Thinly slice 1 green chili and 2 scallions and scatter over the pot. Drizzle with
+      1 tsp sesame oil if desired and serve hot.
+    image: images/step-5.jpg
+    image_alt: Fresh scallion and chili rounds scattered over the braise.
+    video_timestamp: 30.5
+notes:
+  - The reel lists the ingredients and makes the finishing oil optional. The proportions and timing
+    are estimates for a shallow braise.

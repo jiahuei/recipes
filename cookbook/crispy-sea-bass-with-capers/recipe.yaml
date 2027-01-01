@@ -1,0 +1,150 @@
+id: crispy-sea-bass-with-capers
+title: Crispy Sea Bass with Capers
+native_title: null
+romanized_title: null
+description: A slow, steady sear crisps the skin. Anchovy, lemon and caper brine season the butter
+  sauce.
+detailed_description: |-
+  This adaptation of Eat Like an Adult’s single-fillet demonstration serves two. Allow about
+  10 minutes of prep and 8 minutes in the pan. Have steamed new potatoes and asparagus ready
+  for serving. The yield, total times and most amounts are estimates.
+
+  Remove any pin bones from 2 skin-on sea bass fillets, salt the flesh only and pat the skin
+  thoroughly dry. Segment 1 lemon and catch the juice. Chop 2 anchovy fillets, crush 1
+  garlic clove and chop some parsley. Measure out 40 g of butter.
+
+  Coat a wide stainless steel skillet with a thin film of olive oil and set over medium-low
+  heat. Place the fillets skin side down. Once the edges brown, test with a thin spatula.
+  Wait until the skin releases easily before turning. Add a little of the butter and baste
+  for about a minute, until the fish flakes easily. Rest the fillets skin side up while
+  making the sauce.
+
+  Melt the remaining butter in the pan. Stir in the anchovies, garlic, 1 tablespoon of
+  capers and a splash of their brine. Add the lemon segments and juice and cook for about 1
+  minute. Stir in the parsley for another 30 seconds, then grind in black pepper to taste.
+  The anchovies and capers already supply salt.
+
+  Plate the fish with the potatoes and asparagus and add a little samphire if available.
+  Spoon the sauce around the fish to keep the skin crisp and serve immediately.
+
+cuisine: null
+tags:
+  - seafood
+  - fish
+  - sea-bass
+  - capers
+  - lemon
+  - pan-fried
+
+source:
+  author: Eat Like an Adult
+  video: ScreenRecording_07-22-2026 00-05-48_1.MP4
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 8
+  resting_minutes: 2
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 56
+
+ingredients:
+  - item: Sea bass fillet
+    quantity: 2
+    unit: null
+    notes: Skin on
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: For the flesh only
+  - item: Olive oil
+    quantity: null
+    unit: null
+    notes: A thin film for the pan
+  - item: Butter
+    quantity: 40
+    unit: g
+    preparation: Divided
+  - item: Anchovy fillet
+    quantity: 2
+    unit: null
+    preparation: Chopped
+  - item: Garlic
+    quantity: 1
+    unit: clove
+    preparation: Crushed
+  - item: Capers
+    quantity: 1
+    unit: tbsp
+  - item: Caper brine
+    quantity: null
+    unit: null
+    notes: A splash
+  - item: Lemon
+    quantity: 1
+    unit: null
+    preparation: Segmented, juice reserved
+    estimated: false
+  - item: Parsley
+    quantity: null
+    unit: null
+    preparation: Chopped
+  - item: Black pepper
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: New potatoes
+    quantity: null
+    unit: null
+    preparation: Steamed
+    group: To serve
+  - item: Asparagus
+    quantity: null
+    unit: null
+    preparation: Steamed
+    group: To serve
+  - item: Samphire
+    quantity: null
+    unit: null
+    notes: A little for garnish
+    group: To serve
+    optional: true
+
+steps:
+  - title: Dry the skin
+    instruction: Check for pin bones. Salt only the flesh and dry the skin thoroughly. Wipe a little
+      oil over a steel pan.
+    image: images/step-1.jpg
+    video_timestamp: 6
+  - title: Pan-fry gently
+    instruction: Place the fish skin side down over medium-low heat. Wait until the edges brown and
+      the skin releases easily. Flip and baste with a little butter for about 1 minute, until the
+      fish flakes easily. Rest skin side up while making the sauce.
+    image: images/step-2.jpg
+    video_timestamp: 20
+  - title: Make the pan sauce
+    instruction: Add remaining butter, anchovy, garlic, capers and a dash of brine. Add lemon segments
+      and juice and cook for a minute.
+    duration_minutes: 1
+    image: images/step-3.jpg
+    video_timestamp: 37
+  - title: Finish with herbs
+    instruction: Stir in parsley for 30 seconds and season with pepper. Serve the fish with potatoes,
+      asparagus and optional samphire. Spoon the sauce around the fish to keep the skin crisp.
+    duration_minutes: 0.5
+    image: images/step-4.jpg
+    video_timestamp: 44
+
+notes:
+  - The demonstration cooks one fillet and plates it with new potatoes, asparagus and a little samphire.
+    The quantities here serve two.
+  - The fish rests while the sauce cooks. Taste before adding salt because the anchovies and caper
+    brine are salty.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true

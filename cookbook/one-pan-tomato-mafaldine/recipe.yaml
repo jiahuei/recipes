@@ -1,0 +1,138 @@
+id: one-pan-tomato-mafaldine
+title: One-Pan Tomato Mafaldine
+native_title: null
+romanized_title: null
+description: Ruffled pasta cooks directly in tomato sauce with mushrooms and basil. Cream cheese
+  melts into the cooking liquid.
+detailed_description: |-
+  Choose a lidded skillet wide enough to hold the dry mafaldine flat. This makes
+  about two servings. Allow an estimated 5 minutes for prep. Woody specifies 200
+  ml of milk or cream, 300 ml of water and about 20 minutes of covered cooking.
+  The other amounts are estimates.
+
+  Slice 100 g of mushrooms and half an onion, dice one tomato and pick a handful
+  of fresh basil leaves. Lay 180 g of ruffled mafaldine in the skillet. Arrange
+  the mushrooms, basil, tomato and onion alongside. Spoon in 2 tablespoons of
+  cream cheese and ½ cup of tomato pasta sauce. Drizzle over 1 tablespoon of extra
+  virgin olive oil and pour in the milk or cream and water.
+
+  Bring the liquid to a gentle simmer over medium heat. Cover and cook over low
+  heat for about 20 minutes, stirring occasionally to separate the pasta and work
+  the cream cheese into the sauce. Add a splash more water if the pan starts to
+  dry out before the pasta is tender. When the sauce coats the ribbons, season
+  with salt or grated cheese to taste and serve hot.
+
+cuisine: null
+tags:
+  - pasta
+  - mafaldine
+  - tomato
+  - mushrooms
+  - one-pan
+
+source:
+  author: Woody
+  video: ScreenRecording_07-25-2026 01-15-03_1.MP4
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 5
+  cook_minutes: 20
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 4
+
+ingredients:
+  - item: Mafaldine
+    quantity: 180
+    unit: g
+    notes: Ruffled ribbon pasta
+
+  - item: Mushroom
+    quantity: 100
+    unit: g
+    preparation: Sliced
+
+  - item: Tomato
+    quantity: 1
+    unit: null
+    preparation: Diced
+
+  - item: Onion
+    quantity: 0.5
+    unit: null
+    preparation: Sliced
+
+  - item: Fresh basil
+    quantity: 1
+    unit: handful
+
+  - item: Cream cheese
+    quantity: 2
+    unit: tbsp
+
+  - item: Tomato pasta sauce
+    quantity: 0.5
+    unit: cup
+
+  - item: Extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+
+  - item: Milk
+    quantity: 200
+    unit: ml
+    alternatives:
+      - Cream
+    estimated: false
+
+  - item: Water
+    quantity: 300
+    unit: ml
+    estimated: false
+
+  - item: Salt
+    quantity: null
+    unit: null
+    optional: true
+    notes: To taste, or use grated cheese
+
+  - item: Cheese
+    quantity: null
+    unit: null
+    preparation: Grated
+    optional: true
+    notes: To taste, in place of salt
+
+steps:
+  - title: Fill the pan
+    instruction: Lay the pasta flat in a wide skillet. Arrange mushrooms, basil, tomato and onion
+      alongside.
+    image: images/step-1.jpg
+    video_timestamp: 6
+
+  - title: Add the sauce
+    instruction: Spoon on the cream cheese and tomato sauce. Drizzle with olive oil, then add
+      milk or cream and water.
+    image: images/step-2.jpg
+    video_timestamp: 8
+
+  - title: Simmer covered
+    instruction: Bring to a gentle simmer. Cover and cook over low heat for about 20 minutes,
+      stirring periodically to separate the ribbons. Add a little water if the pan gets dry. When
+      tender, season with salt or grated cheese and serve.
+    duration_minutes: 20
+    image: images/step-3.jpg
+    video_timestamp: 13
+
+notes:
+  - The recorded recipe gives 200 ml of milk or cream, 300 ml of water and about 20 minutes covered.
+    Stir occasionally to keep the ruffled edges from sticking together.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true

@@ -1,0 +1,104 @@
+id: miso-black-cod
+title: Miso Black Cod
+native_title: null
+romanized_title: null
+description: A sweet white miso marinade caramelizes under the broiler. Start the marinade two days
+  ahead.
+detailed_description: |-
+  Start two days before serving. For four portions, use 4 small, very fresh sablefish
+  fillets, also sold as black cod. Allow about 10 minutes of prep and 10 minutes of cooking
+  in all, plus time for the marinade to cool. Food My Muse describes a 2–3 day marinade.
+  This adaptation uses 2 days and estimates the batch size, amounts and active times.
+
+  Bring 3 tablespoons each of sake and mirin to a simmer in a small saucepan over medium
+  heat. Lower the heat, then whisk in ¼ cup of white miso and 2 tablespoons of sugar until
+  the mixture is smooth and the sugar has dissolved. Take it off the heat and cool
+  completely before adding it to the fish.
+
+  Lay the fillets in a shallow dish and coat them all over with the cooled marinade. Cover
+  and refrigerate at 4°C or colder for 2 days. Count those days toward the total
+  refrigerated storage time for the fish.
+
+  Heat the broiler and line a tray with foil. Wipe the excess marinade from the fillets and
+  space them on the tray. Broil until the glaze is golden and caramelized and the center
+  reaches 63°C. Watch closely because the sugar browns quickly. Serve the fillets hot, one
+  per person.
+
+cuisine: Japanese
+tags:
+  - seafood
+  - fish
+  - sablefish
+  - miso
+  - broiled
+  - make-ahead
+
+source:
+  author: Food My Muse
+  video: ScreenRecording_07-21-2026 21-57-49_1.mov
+  url: null
+
+servings: 4
+time:
+  prep_minutes: 10
+  cook_minutes: 10
+  resting_minutes: 0
+  marinating_minutes: 2880
+
+image: images/cover.jpg
+cover_timestamp: 12
+
+ingredients:
+  - item: Sablefish fillet
+    quantity: 4
+    unit: null
+    notes: Use very fresh, small fillets
+  - item: Sake
+    quantity: 3
+    unit: tbsp
+    group: Marinade
+  - item: Mirin
+    quantity: 3
+    unit: tbsp
+    group: Marinade
+  - item: White miso
+    quantity: 0.25
+    unit: cup
+    group: Marinade
+  - item: Sugar
+    quantity: 2
+    unit: tbsp
+    group: Marinade
+
+steps:
+  - title: Cook the marinade
+    instruction: Bring sake and mirin to a simmer. Lower the heat and whisk in miso and sugar until
+      dissolved. Cool completely.
+    image: images/step-1.jpg
+    video_timestamp: 5
+  - title: Marinate the cod
+    instruction: Coat very fresh fish in the cooled mixture. Cover and refrigerate for 2 days at 4°C
+      or colder, counting that time toward the total storage life of the fish.
+    duration_minutes: 2880
+    image: images/step-2.jpg
+    video_timestamp: 8
+  - title: Broil
+    instruction: Wipe off excess marinade and place the pieces on a foil-lined tray. Broil, watching
+      closely, until caramelized on top and 63°C at the center.
+    image: images/step-3.jpg
+    video_timestamp: 11
+
+notes:
+  - The recording suggests a 2–3 day marinade. This version uses 2 days and counts the marinating
+    time toward the total storage life of the fish.
+  - The video shows a larger batch and a ⅓-cup measure for the miso. The marinade quantities here
+    are estimates for four small fillets.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+  Cold storage: https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts

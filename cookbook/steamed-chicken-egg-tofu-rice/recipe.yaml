@@ -1,0 +1,242 @@
+id: steamed-chicken-egg-tofu-rice
+title: Steamed Chicken, Egg, Enoki Tofu and Rice
+native_title: null
+romanized_title: null
+description: >-
+  Four dishes share a steamer. Give the chicken and rice a head start so the delicate egg custard
+  sets just as the rice finishes cooking.
+detailed_description: |-
+  For about 2 servings, allow 15 minutes for preparation and 25 minutes for cooking. Yield,
+  overall timing and unmeasured quantities are estimates.
+
+  In a heatproof bowl combine 3 minced garlic cloves, 3 minced shallots and 2 sliced bird’s
+  eye chilies. Heat 2 tablespoons oil in a small pan until shimmering and pour over the
+  aromatics. Stir in 1 tablespoon light soy sauce and 1 teaspoon oyster sauce.
+
+  Bring a large steamer to a boil. In one shallow heatproof dish combine 1 cup rinsed rice
+  and 1½ cups water. In a second, toss 1 boneless chicken thigh cut into bites with 1
+  tablespoon light soy sauce, 1 teaspoon each oyster sauce and sesame oil and ½ teaspoon
+  white pepper. Top with 2 ginger slices and 5 g cordyceps flowers. Steam both dishes
+  covered over steady steam for 15 minutes.
+
+  Meanwhile spread 100 g trimmed enoki mushrooms in a third dish. Lay half a block of sliced
+  firm tofu across the mushrooms and spoon half the chili sauce on top.
+
+  In a fourth dish, whisk 2 eggs with about 150 ml water, 1 teaspoon light soy sauce and ½
+  teaspoon white pepper. Mix in a quarter of a minced carrot and a handful of chopped
+  scallions.
+
+  After the first 15 minutes, add the tofu and egg dishes alongside the rice and chicken.
+  Cover and steam for another 10 minutes. Check that the rice is tender, the chicken and
+  mushrooms are cooked through and the egg has set. Give any unfinished dishes extra time.
+
+  Top the chicken with 10 goji berries, spoon the remaining chili sauce over the tofu and
+  drizzle 1 teaspoon light soy sauce over the egg. Serve together with the rice.
+cuisine: null
+tags:
+  - rice
+  - chicken
+  - eggs
+  - tofu
+  - tauhu
+  - steamed
+  - chili
+  - chilli
+  - cili-padi
+source:
+  author: '@yukichewcooks'
+  video: 027 - Steamed Chicken, Egg, Enoki Tofu and Rice - @yukichewcooks.mp4
+  url: https://www.instagram.com/yukichewcooks/reel/DfZM_n_yv3A/
+servings: 2
+time:
+  prep_minutes: 15
+  cook_minutes: 25
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Garlic
+    quantity: 3
+    unit: clove
+    preparation: minced
+    estimated: false
+    group: Tofu sauce
+  - item: Shallots
+    quantity: 3
+    unit: null
+    preparation: minced
+    estimated: false
+    group: Tofu sauce
+  - item: Bird’s eye chilies
+    quantity: 2
+    unit: null
+    preparation: sliced
+    estimated: false
+    group: Tofu sauce
+  - item: Neutral oil
+    quantity: 2
+    unit: tbsp
+    estimated: false
+    group: Tofu sauce
+  - item: Light soy sauce
+    quantity: 1
+    unit: tbsp
+    estimated: false
+    group: Tofu sauce
+  - item: Oyster sauce
+    quantity: 1
+    unit: tsp
+    estimated: false
+    group: Tofu sauce
+  - item: Rice
+    quantity: 1
+    unit: cup
+    estimated: false
+    group: Rice
+  - item: Water
+    quantity: 1.5
+    unit: cup
+    estimated: false
+    group: Rice
+  - item: Boneless chicken thigh
+    quantity: 1
+    unit: null
+    preparation: cut into bites
+    estimated: false
+    group: Chicken
+  - item: Light soy sauce
+    quantity: 1
+    unit: tbsp
+    estimated: false
+    group: Chicken
+  - item: Oyster sauce
+    quantity: 1
+    unit: tsp
+    estimated: false
+    group: Chicken
+  - item: Sesame oil
+    quantity: 1
+    unit: tsp
+    estimated: false
+    group: Chicken
+  - item: White pepper
+    quantity: 0.5
+    unit: tsp
+    estimated: false
+    group: Chicken
+  - item: Ginger
+    quantity: 2
+    unit: slice
+    estimated: false
+    group: Chicken
+  - item: Cordyceps flowers
+    quantity: 5
+    unit: g
+    estimated: false
+    group: Chicken
+  - item: Goji berries
+    quantity: 10
+    unit: null
+    estimated: false
+    group: Chicken
+  - item: Enoki mushrooms
+    quantity: 100
+    unit: g
+    preparation: trimmed
+    estimated: false
+    group: Tofu
+  - item: Firm tofu
+    quantity: 0.5
+    unit: block
+    preparation: sliced
+    estimated: false
+    group: Tofu
+  - item: Eggs
+    quantity: 2
+    unit: null
+    estimated: false
+    group: Egg custard
+  - item: Water
+    quantity: 150
+    unit: ml
+    group: Egg custard
+  - item: Light soy sauce
+    quantity: 1
+    unit: tsp
+    estimated: false
+    group: Egg custard
+  - item: White pepper
+    quantity: 0.5
+    unit: tsp
+    estimated: false
+    group: Egg custard
+  - item: Carrot
+    quantity: 0.25
+    unit: null
+    preparation: minced
+    estimated: false
+    group: Egg custard
+  - item: Scallions
+    quantity: 1
+    unit: handful
+    preparation: chopped
+    estimated: false
+    group: Egg custard
+  - item: Light soy sauce
+    quantity: 1
+    unit: tsp
+    estimated: false
+    group: Egg garnish
+image: images/cover.jpg
+image_alt: Four glass dishes of rice, chicken, egg custard and chili-topped tofu on a steamer rack.
+cover_timestamp: 0.55
+steps:
+  - title: Make the chili sauce
+    instruction: In a heatproof bowl combine 3 minced garlic cloves, 3 minced shallots and 2 sliced
+      bird’s eye chilies. Heat 2 tablespoons oil in a small pan until shimmering and pour over the
+      aromatics. Stir in 1 tablespoon light soy sauce and 1 teaspoon oyster sauce.
+    image: images/step-1.jpg
+    image_alt: Chopped chilies, shallots and garlic stirred in dark sauce.
+    video_timestamp: 8.5
+  - title: Start the chicken and rice
+    instruction: Bring a large steamer to a boil. In one shallow heatproof dish combine 1 cup rinsed
+      rice and 1½ cups water. In a second, toss 1 boneless chicken thigh cut into bites with 1 tablespoon
+      light soy sauce, 1 teaspoon each oyster sauce and sesame oil and ½ teaspoon white pepper. Top
+      with 2 ginger slices and 5 g cordyceps flowers. Steam both dishes covered over steady steam
+      for 15 minutes.
+    image: images/step-2.jpg
+    image_alt: Orange cordyceps flowers over seasoned chicken.
+    video_timestamp: 17.9
+    duration_minutes: 15
+  - title: Layer the tofu
+    instruction: Meanwhile spread 100 g trimmed enoki mushrooms in a third dish. Lay half a block
+      of sliced firm tofu across the mushrooms and spoon half the chili sauce on top.
+    image: images/step-3.jpg
+    image_alt: Chili sauce spooned over a row of tofu slices on enoki.
+    video_timestamp: 20.6
+  - title: Whisk the eggs
+    instruction: In a fourth dish, whisk 2 eggs with about 150 ml water, 1 teaspoon light soy sauce
+      and ½ teaspoon white pepper. Mix in a quarter of a minced carrot and a handful of chopped scallions.
+    image: images/step-4.jpg
+    image_alt: Minced carrot falling into beaten eggs.
+    video_timestamp: 26.4
+  - title: Steam all four dishes
+    instruction: After the first 15 minutes, add the tofu and egg dishes alongside the rice and chicken.
+      Cover and steam for another 10 minutes. Check that the rice is tender, the chicken and mushrooms
+      are cooked through and the egg has set. Give any unfinished dishes extra time.
+    image: images/step-5.jpg
+    image_alt: Four dishes arranged together in the steamer.
+    video_timestamp: 30.5
+    duration_minutes: 10
+  - title: Finish each dish
+    instruction: Top the chicken with 10 goji berries, spoon the remaining chili sauce over the tofu
+      and drizzle 1 teaspoon light soy sauce over the egg. Serve together with the rice.
+    image: images/step-6.jpg
+    image_alt: More chili sauce being added to the steamed tofu.
+    video_timestamp: 33.5
+notes:
+  - The reel specifies 15 minutes followed by another 10. The water whisked into the egg is estimated.
+    Use four shallow heatproof dishes that fit side by side with room for steam to circulate.

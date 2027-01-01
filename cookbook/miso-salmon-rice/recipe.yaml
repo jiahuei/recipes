@@ -1,0 +1,129 @@
+id: miso-salmon-rice
+title: Rice Cooker Miso Salmon with Enoki and Cabbage
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - rice
+  - seafood
+  - fish
+  - salmon
+  - miso
+  - rice-cooker
+source:
+  author: joexfitness
+  video: 011 - Rice Cooker Miso Salmon with Edamame and Cabbage - @joexfitness.mp4
+  url: https://www.instagram.com/joexfitness/reel/Dg5Kt0oj9F_/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: null
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+cook_label: 1 cycle
+ingredients:
+  - item: White rice
+    quantity: 1
+    unit: cup
+  - item: Bone broth
+    quantity: 1
+    unit: cup
+    notes: Adjust to the rice line
+  - item: Napa cabbage
+    quantity: 150
+    unit: g
+    preparation: Chopped
+  - item: Scallions
+    quantity: 2
+    unit: null
+    preparation: Sliced
+  - item: Enoki mushrooms
+    quantity: 100
+    unit: g
+    preparation: Trimmed
+  - item: Salmon fillet
+    quantity: 250
+    unit: g
+    preparation: Skinless and boneless
+  - item: Miso paste
+    quantity: 1
+    unit: tbsp
+  - item: Soy sauce
+    quantity: 1
+    unit: tsp
+  - item: Sesame oil
+    quantity: 1
+    unit: tsp
+  - item: Mirin
+    quantity: 1
+    unit: tbsp
+  - item: Garlic
+    quantity: 1
+    unit: clove
+    preparation: Grated
+  - item: Eggs
+    quantity: 2
+    unit: null
+  - item: Neutral oil
+    quantity: 1
+    unit: tsp
+description: Salmon steams under a garlicky miso glaze while the rice absorbs bone broth and the
+  juices from napa cabbage. Top each bowl with a fried egg.
+detailed_description: |-
+  For 2 servings, plan on about 10 minutes of prep and one rice cooker cycle. Amounts and yield are estimates.
+
+  The filename mentions edamame, but the ingredient labels show green onion and enoki. This version uses those and adds a little oil to fry the eggs.
+
+  Mix 1 tablespoon each of miso and mirin with 1 teaspoon each of soy sauce and sesame oil and 1 grated garlic clove.
+
+  Wash 1 cup of white rice in several changes of water. Drain and put it in a rice cooker with enough bone broth to reach the corresponding rice line, about 1 cup.
+
+  Scatter 150 g chopped napa cabbage, most of 2 sliced scallions and 100 g trimmed enoki over the rice. Set a 250 g boneless, skinless salmon fillet on top and spread with the glaze.
+
+  Run a regular white rice cycle. Check that the rice is tender and the salmon is opaque and flakes easily at the thickest point. Continue steaming if needed, then fold the fish into the rice.
+
+  Heat 1 teaspoon neutral oil in a skillet over medium heat. Fry 2 eggs until the whites set and the yolks are cooked to your liking. Divide the salmon rice between two bowls and top each with an egg and the remaining scallion.
+image: images/cover.jpg
+image_alt: A scallion-topped fried egg over flaked salmon rice.
+cover_timestamp: 37.5
+steps:
+  - title: Stir the glaze
+    instruction: Mix 1 tablespoon each of miso and mirin with 1 teaspoon each of soy sauce and
+      sesame oil and 1 grated garlic clove.
+    image: images/step-1.jpg
+    image_alt: Dark miso glaze in a small glass bowl.
+    video_timestamp: 32.5
+  - title: Rinse and drain
+    instruction: Wash 1 cup of white rice in several changes of water. Drain and put it in a rice
+      cooker with enough bone broth to reach the corresponding rice line, about 1 cup.
+    image: images/step-2.jpg
+    image_alt: Bone broth pouring onto rinsed rice.
+    video_timestamp: 19.5
+  - title: Layer the salmon
+    instruction: Scatter 150 g chopped napa cabbage, most of 2 sliced scallions and 100 g trimmed
+      enoki over the rice. Set a 250 g boneless, skinless salmon fillet on top and spread with
+      the glaze.
+    image: images/step-3.jpg
+    image_alt: Miso paste spreading over salmon on a bed of mushrooms.
+    video_timestamp: 25.5
+  - title: Cook and flake
+    instruction: Run a regular white rice cycle. Check that the rice is tender and the salmon
+      is opaque and flakes easily at the thickest point. Continue steaming if needed, then fold
+      the fish into the rice.
+    image: images/step-4.jpg
+    image_alt: Cooked salmon breaking into flakes in the rice cooker.
+    video_timestamp: 30.5
+  - title: Finish the bowls
+    instruction: Heat 1 teaspoon neutral oil in a skillet over medium heat. Fry 2 eggs until the
+      whites set and the yolks are cooked to your liking. Divide the salmon rice between two bowls
+      and top each with an egg and the remaining scallion.
+    image: images/step-5.jpg
+    image_alt: An egg sliding off a board onto the rice.
+    video_timestamp: 36.5
+notes:
+  - The filename mentions edamame, but the ingredient labels show green onion and enoki. This
+    version uses those and adds a little oil to fry the eggs.

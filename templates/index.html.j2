@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Family Table · Recipe collection</title>
+<style>
+:root {
+        --paper: #fffbf3;
+        --ink: #30201a;
+        --body: #51423a;
+        --red: #ae3520;
+        --line: #e3d8c6;
+        --serif: "Newsreader", Georgia, serif;
+      }
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(89%,1170px);background:var(--paper);color:var(--body);font:400 1rem/1.55 Geist,Arial,sans-serif}
+header,.brand,nav,.details,li,.search,.tabs,footer{display:flex;align-items:center}
+header,li,.details,.search,footer{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding:1.3rem 0}
+a{color:var(--red);text-underline-offset:.23em;text-decoration-thickness:1px}
+a:hover{text-decoration:underline}
+header a{font-weight:550;font-size:.9rem}
+h1,h2,.brand{font:600 2rem/1.08 var(--serif);color:var(--ink);margin:0;letter-spacing:-.04em}
+.brand{color:var(--red);gap:.6rem;font-weight:650;letter-spacing:-.05em}
+.brand span{padding-top:.28em}
+main{padding:3.4rem 0}
+h1{font-size:clamp(3.5rem,7vw,5.6rem);letter-spacing:-.055em;line-height:1}
+.search{gap:1rem;flex-wrap:wrap;margin:1.4rem 0 2rem;padding-bottom:1.5rem;border-bottom:1px solid var(--line)}
+input,select,button{background:transparent;font:inherit;font-size:.92rem;font-weight:500;color:var(--ink);padding:.76rem 1.1rem;border:1px solid #cbbca9;border-radius:2rem;min-height:46px;cursor:pointer}
+.tabs{gap:.3rem}
+button{border-color:transparent}
+button[aria-pressed=true]{background:var(--red);color:var(--paper)}
+button span{font-size:.85em;padding-left:.3rem}
+nav{gap:.6rem}
+input{cursor:text;width:min(32vw,310px);font-weight:400;padding-left:2.7rem}
+input::placeholder{color:#746456}
+label{position:relative}
+label svg{position:absolute;top:calc(50% - 10px);left:1rem;width:20px;stroke:var(--red);fill:none;stroke-width:1.8}
+select{border-radius:1.6rem;padding-right:1rem}
+option{background:var(--paper)}
+#gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem 1.7rem}
+img{width:100%;height:auto;aspect-ratio:1.47;object-fit:cover;display:block;border-radius:1rem}
+.open{text-decoration:none;display:block}
+.open:hover{text-decoration:none}
+.open:hover h2{color:var(--red);text-decoration:underline;text-decoration-thickness:1px}
+.details{margin:1rem 0 .48rem;align-items:baseline;gap:.8rem}
+.details .time{flex:none}
+.kind{font-size:.82rem;font-weight:550;overflow-wrap:anywhere;color:var(--red)}
+.time,.files,p,.raw,footer{font-size:.875rem;color:#716050}
+h2{font-size:clamp(1.55rem,2.2vw,2rem);letter-spacing:-.028em;text-wrap:balance}
+.files{margin-top:.5rem}
+.files a{color:var(--body);text-decoration-color:#cbbca9}
+ul{padding:0;list-style:none}
+li{padding:1.25rem 0;border-bottom:1px solid var(--line);gap:1rem}
+li h2{font-size:1.6rem;margin:.4rem 0}
+li p{margin:.15rem 0}
+.raw{overflow-wrap:anywhere}
+li .files{flex:none}
+[hidden]{display:none!important}
+footer{border-top:1px solid var(--line);padding:1.4rem 0 2.5rem;flex-wrap:wrap;gap:1rem}
+#empty{padding:2rem 0;text-align:center}
+@media(max-width:960px){ #gallery{grid-template-columns:repeat(2,minmax(0,1fr))}nav{flex:1}input{width:100%;min-width:180px}label{flex:1}}
+@media(max-width:760px){nav{flex:1 1 100%}main{padding:2.3rem 0}.search{margin-top:1rem}li{align-items:start;flex-direction:column;gap:.3rem}}
+@media(max-width:550px){ #gallery{grid-template-columns:1fr;gap:2rem}h1{font-size:clamp(2.75rem,12.6vw,4.3rem)}h2{font-size:1.9rem}
+.brand{font-size:1.55rem;gap:.3rem}.brand svg{width:31px}header{padding:.85rem 0}header a{font-size:.8rem}
+nav{flex-direction:column;align-items:stretch}input,select{width:100%}button{padding:.66rem .87rem;font-size:.85rem}button span{padding-left:.1rem}.tabs{gap:.15rem}}
+@media(max-width:360px){button{padding:.65rem;font-size:.8rem}.brand{font-size:1.3rem}header a{font-size:.74rem}}
+
+{% include 'fonts.css' %}
+</style>
+{% include 'font-license.txt' %}
+</head>
+<body><header><div class="brand">
+        <svg width="46" height="43" viewBox="0 0 48 45" fill="currentColor" aria-hidden="true">
+          <path d="M6 24h36l-2 12c-.5 3-3 5-6 5H14c-3 0-5.5-2-6-5L6 24Zm-1-3c1.5-4 9-6 19-6s17.5 2 19 6H5Z" />
+          <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+            <path d="M21 14q3-6 6 0M6 27q-9-2-1 5l4 1m33-6q9-2 1 5l-4 1M15 12c-4-4 4-5 0-9m9 5c-3-3 3-4 1-7m8 11c-4-4 4-5 1-9" />
+            <path d="M12 28l1 6" stroke="var(--paper)" stroke-width="1.6" />
+          </g>
+        </svg>
+        <span>Family Table</span>
+      </div><a href="catalog.md">Markdown catalog</a></header>
+<main>
+<h1 id="title">Recipe collection</h1>
+<div class="search">
+<div class="tabs" role="group" aria-label="View">
+<button id="recipes" aria-pressed="true">Recipes <span>{{ recipes | length }}</span></button>
+<button id="videos" aria-pressed="false">All videos <span>{{ videos | length }}</span></button>
+</div>
+<nav aria-label="Filter collection">
+<label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" aria-label="Search collection" placeholder="Search dishes, ingredients…" /></label>
+<select aria-label="Tag">
+  <option value="">All tags</option>
+  {% for tag in tags %}
+  <option value="{{ tag }}">{{ tag | replace('-', ' ') }}</option>
+  {% endfor %}
+  <option id="other" value="other" hidden>Other recordings</option>
+</select>
+</nav>
+</div>
+<section id="gallery" aria-label="Recipes">
+{% for r in recipes %}
+  <article data-tags="{{ r.tags | join(' ') }}" data-key="{{ r.search }}">
+    <a class="open" href="{{ r.path }}recipe.html"><img loading="lazy" width="480" height="330" src="{{ r.path }}{{ r.image }}" alt="" />
+    <div class="details"><span class="kind">{{ r.label }}</span><span class="time">Cook · {{ r.cook }}</span></div>
+    <h2>{{ r.title }}</h2></a>
+    <div class="files"><a href="{{ r.path }}recipe.md">Markdown</a> · <a href="{{ r.href }}">Video {{ r.length }}</a></div>
+  </article>
+{% endfor %}
+</section>
+<ul id="recordings" aria-label="Video catalog" hidden>
+{% for v in videos %}
+  <li data-tags="{{ v.tags | join(' ') }}" data-key="{{ v.search }}">
+    <div><div class="kind">{{ v.label }}</div><h2>{{ v.title }}</h2>{% if v.note %}<p>{{ v.note }}</p>{% endif %}
+    <a class="raw" href="{{ v.href }}">{{ v.video }}</a> <span class="time"> · {{ v.length }}</span></div>
+    {% if v.path is none %}
+    <a href="{{ v.href }}">Open video</a>
+    {% else %}
+    <div class="files"><a href="{{ v.path }}recipe.html">Recipe</a> · <a href="{{ v.path }}recipe.md">Markdown</a></div>
+    {% endif %}
+  </li>
+{% endfor %}
+</ul>
+<div id="empty" hidden><p>No matches for these filters.</p><button id="reset">Clear filters</button></div>
+</main>
+<footer><span id="count" aria-live="polite"></span><a href="#title">Back to top ↑</a></footer>
+<script>
+const gallery=document.querySelector('#gallery'),recordings=document.querySelector('#recordings')
+const search=document.querySelector('input'),select=document.querySelector('select')
+const other=document.querySelector('#other')
+function filter(){
+  const terms=search.value.trim().toLowerCase().split(/\s+/)
+  const items=(gallery.hidden?recordings:gallery).children
+  let total=0
+  for(const el of items){
+    const matchesTag = other.selected
+      ? !el.dataset.tags
+      : !select.value || el.dataset.tags.split(' ').includes(select.value)
+    el.hidden=!matchesTag||!terms.every(t=>el.dataset.key.toLowerCase().includes(t))
+    if(!el.hidden)total++
+  }
+  document.querySelector('#empty').hidden=total>0
+  document.querySelector('#count').textContent=total+' of '+items.length+(gallery.hidden?' recordings':' recipes')
+}
+function showVideos(on){
+  gallery.hidden=on
+  recordings.hidden=!on
+  document.querySelector('#title').textContent=on?'Video catalog':'Recipe collection'
+  document.querySelector('#recipes').setAttribute('aria-pressed',String(!on))
+  document.querySelector('#videos').setAttribute('aria-pressed',String(on))
+  other.hidden=!on
+  if(!on&&other.selected)select.value=''
+  filter()
+}
+document.querySelector('#recipes').onclick=()=>showVideos(false)
+document.querySelector('#videos').onclick=()=>showVideos(true)
+document.querySelector('#reset').onclick=()=>{select.value='';search.value='';filter();search.focus()}
+search.oninput=select.onchange=filter
+window.addEventListener('pageshow',filter)
+</script></body></html>

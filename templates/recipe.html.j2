@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ full_title }} · Family Table</title>
+    <meta name="description" content="{{ r.description }}" />
+    <style>
+      :root {
+        --paper: #fffbf3;
+        --ink: #30201a;
+        --body: #51423a;
+        --red: #ae3520;
+        --line: #e3d8c6;
+        --serif: "Newsreader", Georgia, serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0 auto;
+        width: min(87%, 1160px);
+        color: var(--body);
+        background: var(--paper);
+        font:
+          400 1rem/1.6 "Geist",
+          Arial,
+          sans-serif;
+      }
+      h1,
+      h2,
+      h3,
+      p,
+      dl,
+      dd,
+      figure,
+      ul,
+      ol {
+        margin: 0;
+      }
+      h1,
+      h2,
+      h3,
+      .brand {
+        font-family: var(--serif);
+        font-weight: 600;
+        color: var(--ink);
+        line-height: 1.05;
+        letter-spacing: -0.035em;
+      }
+      svg {
+        display: block;
+        flex-shrink: 0;
+      }
+      .icon {
+        width: 1.25em;
+        height: 1.25em;
+        stroke-width: 1.7;
+        stroke: currentColor;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+        fill: none;
+      }
+      button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.55rem;
+        min-height: 44px;
+        padding: 0.7rem 1.22rem;
+        color: var(--ink);
+        font: inherit;
+        font-size: 0.925rem;
+        line-height: 1.25;
+        font-weight: 550;
+        border: 1px solid #cfc2b0;
+        border-radius: 2rem;
+        background: transparent;
+        cursor: pointer;
+      }
+      button:disabled {
+        opacity: 0.45;
+        cursor: default;
+      }
+      button:enabled:hover {
+        background: #f6ecdc;
+      }
+      button:focus-visible,
+      input:focus-visible {
+        outline: 3px solid #176baa;
+        outline-offset: 4px;
+      }
+      .primary {
+        color: var(--paper);
+        background: var(--red);
+        border-color: transparent;
+      }
+      .primary:hover {
+        background: #922915;
+      }
+      header,
+      .tools,
+      .brand,
+      .section-title,
+      dialog footer {
+        display: flex;
+        align-items: center;
+      }
+      header,
+      .section-title,
+      dialog footer {
+        justify-content: space-between;
+      }
+      header {
+        padding: 1.35rem 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .brand {
+        font-size: 2rem;
+        color: var(--red);
+        font-weight: 650;
+        letter-spacing: -0.05em;
+        gap: 0.65rem;
+      }
+      .brand span {
+        padding-top: 0.35rem;
+      }
+      .tools {
+        gap: 0.75rem;
+      }
+      .hero,
+      .recipe {
+        display: grid;
+        grid-template-columns: 40% 1fr;
+        gap: 6%;
+      }
+      .hero {
+        align-items: center;
+        padding-block: clamp(2.2rem, 3.5vw, 3rem) clamp(2.75rem, 4.25vw, 3.8rem);
+        border-bottom: 1px solid var(--line);
+      }
+      .subtitle,
+      dt,
+      .step-label {
+        font-size: 0.78rem;
+        font-weight: 650;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+        color: var(--red);
+      }
+      .subtitle {
+        display: flex;
+        align-items: center;
+        gap: 0.95rem;
+      }
+      .subtitle span {
+        font:
+          700 1.25rem/1.3 "Noto Serif SC",
+          serif;
+        letter-spacing: 0.16em;
+      }
+      .subtitle::after {
+        content: "";
+        order: 1;
+        width: 2.5rem;
+        height: 1px;
+        background: currentColor;
+      }
+      .subtitle b {
+        order: 2;
+        font-weight: inherit;
+      }
+      h1 {
+        font-size: clamp(4.3rem, 7.55vw, 6.5rem);
+        margin: 0.28em 0 0.2em -0.035em;
+        letter-spacing: -0.055em;
+        line-height: 0.91;
+      }
+      .tags {
+        font-size: 0.9rem;
+        color: var(--red);
+        overflow-wrap: anywhere;
+      }
+      .intro {
+        max-width: 42ch;
+        font-size: clamp(1.04rem, 1.32vw, 1.125rem);
+        line-height: 1.58;
+        text-wrap: pretty;
+      }
+      dl {
+        display: flex;
+        margin-top: 2rem;
+      }
+      dl > div {
+        white-space: nowrap;
+        --icon-width: 2.6rem;
+        padding-left: var(--icon-width);
+      }
+      dl > div + div {
+        margin-left: clamp(1rem, 2vw, 1.8rem);
+        padding-left: calc(var(--icon-width) + clamp(1rem, 2vw, 1.8rem));
+        border-left: 1px solid var(--line);
+      }
+      dt {
+        position: relative;
+        margin-bottom: 0.2rem;
+        font-size: 0.695rem;
+        color: #786153;
+        line-height: 1.3;
+      }
+      dd {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: var(--ink);
+        line-height: 1.3;
+      }
+      dl .icon {
+        color: var(--red);
+        height: 1.85rem;
+        width: 1.85rem;
+        stroke-width: 1.5;
+        position: absolute;
+        top: 0.35rem;
+        left: calc(-1 * var(--icon-width));
+      }
+      figure {
+        position: relative;
+      }
+      img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: 1.2rem;
+      }
+      .seal {
+        width: clamp(6.5rem, 10vw, 8.6rem);
+        position: absolute;
+        bottom: -1.2rem;
+        right: -1.55rem;
+        transform: rotate(12deg);
+        color: #962e16;
+      }
+      .recipe {
+        align-items: start;
+        padding-block: clamp(2.4rem, 3.7vw, 3.4rem);
+      }
+      h2 {
+        font-size: clamp(2.15rem, 3.2vw, 2.8rem);
+      }
+      h3 {
+        font-size: 1.55rem;
+        letter-spacing: -0.02em;
+        margin-bottom: 0.45rem;
+        line-height: 1.15;
+      }
+      .ingredients {
+        padding: clamp(1.45rem, 2.4vw, 2.125rem);
+        background: #f6efe1;
+        border-radius: 1.2rem;
+      }
+      .section-title {
+        padding-bottom: 1.25rem;
+        border-bottom: 1px solid var(--line);
+      }
+      .ingredients output {
+        font-size: 0.9rem;
+        font-weight: 550;
+        font-variant-numeric: tabular-nums;
+        color: #796153;
+      }
+      ul,
+      ol {
+        list-style: none;
+        padding: 0;
+      }
+      label {
+        display: flex;
+        gap: 0.92rem;
+        align-items: baseline;
+        padding: 0.88rem 0;
+        line-height: 1.45;
+        cursor: pointer;
+      }
+      ul li + li {
+        border-top: 1px dashed #ddcfba;
+      }
+      ul li:last-child label {
+        padding-bottom: 0;
+      }
+      input {
+        flex: none;
+        align-self: flex-start;
+        margin: 0.13rem 0 0;
+        width: 1.16rem;
+        height: 1.16rem;
+        appearance: none;
+        border: 1.5px solid #b8a991;
+        border-radius: 0.28rem;
+        cursor: pointer;
+      }
+      label:hover input {
+        border-color: var(--red);
+      }
+      input:checked {
+        background: var(--red);
+        border-color: var(--red);
+      }
+      input:checked::after {
+        content: "";
+        display: block;
+        width: 0.27rem;
+        height: 0.55rem;
+        border: solid white;
+        border-width: 0 2px 2px 0;
+        transform: translate(0.33rem, 0.09rem) rotate(45deg);
+      }
+      input:checked + span {
+        text-decoration: line-through;
+        color: #7a6b5d;
+      }
+      .instructions {
+        padding-top: clamp(1.45rem, 2.4vw, 2.125rem);
+      }
+      ol {
+        counter-reset: step;
+      }
+      ol li {
+        position: relative;
+        counter-increment: step;
+        padding-left: 3.5rem;
+        margin-top: 1.9rem;
+      }
+      ol img,
+      dialog img {
+        margin-block: 1rem;
+        border-radius: 0.8rem;
+      }
+      @media screen and (min-width: 781px) {
+        ol li {
+          display: flow-root;
+        }
+        ol img {
+          float: right;
+          width: 31%;
+          aspect-ratio: 3 / 2;
+          object-fit: cover;
+          margin: 0.2rem 0 0.25rem 1.2rem;
+        }
+      }
+      ol li::before {
+        content: counter(step);
+        position: absolute;
+        top: -0.22rem;
+        left: 0;
+        width: 2.125rem;
+        height: 2.125rem;
+        background: var(--red);
+        color: var(--paper);
+        text-align: center;
+        font-size: 1rem;
+        line-height: 2.125rem;
+        border-radius: 50%;
+        font-weight: 600;
+      }
+      .source {
+        padding: 1.5rem 0 2.5rem;
+        border-top: 1px solid var(--line);
+        color: #786153;
+        font-size: 0.9rem;
+      }
+      body:has(dialog[open]) {
+        overflow: hidden;
+      }
+      dialog {
+        border: 0;
+        background: var(--paper);
+        color: var(--ink);
+        width: min(92vw, 36rem);
+        border-radius: 1.25rem;
+        padding: clamp(1.25rem, 4vw, 2.5rem);
+      }
+      dialog::backdrop {
+        background: rgb(30 15 6 / 60%);
+      }
+      dialog .section-title {
+        padding-bottom: 1rem;
+      }
+      #close {
+        padding: 0;
+        width: 44px;
+        border: 0;
+      }
+      dialog h2 {
+        font-size: 2.15rem;
+        margin-block: 1.8rem 1rem;
+      }
+      dialog p {
+        font-size: 1.25rem;
+      }
+      dialog footer {
+        margin-top: 2rem;
+      }
+      @media (max-width: 1100px) {
+        body {
+          width: 90%;
+        }
+        .hero,
+        .recipe {
+          gap: 4%;
+          grid-template-columns: 43% 1fr;
+        }
+        dl > div {
+          --icon-width: 1.95rem;
+        }
+        dl .icon {
+          height: 1.5rem;
+          width: 1.5rem;
+        }
+        dl > div + div {
+          margin-left: 0.8rem;
+          padding-left: calc(0.8rem + var(--icon-width));
+        }
+        figure {
+          align-self: stretch;
+        }
+        figure img {
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+      @media (max-width: 780px) {
+        body {
+          width: min(89%, 36rem);
+        }
+        header {
+          padding: 1rem 0;
+        }
+        .brand {
+          font-size: clamp(1.15rem, 6vw, 1.6rem);
+          gap: 0.4rem;
+        }
+        .brand svg {
+          width: 2rem;
+        }
+        .tools {
+          gap: 0.4rem;
+        }
+        header button {
+          font-size: 0.85rem;
+          gap: 0.375rem;
+          padding: 0.6rem 0.875rem;
+        }
+        .print {
+          padding: 0;
+          width: 44px;
+          border: 0;
+        }
+        .print span {
+          display: none;
+        }
+        .print .icon {
+          width: 1.27rem;
+          height: 1.27rem;
+        }
+        .hero,
+        .recipe {
+          display: block;
+          border: 0;
+          padding: 0;
+        }
+        .hero {
+          margin-top: 2rem;
+        }
+        .subtitle span {
+          font-size: 1.06rem;
+        }
+        h1 {
+          font-size: clamp(3.85rem, 14vw, 5rem);
+          margin-block: 0.3em 0.25em;
+        }
+        .intro {
+          max-width: none;
+        }
+        dl {
+          margin-block: 1.6rem 1.8rem;
+        }
+        dl > div {
+          flex-grow: 1;
+        }
+        dl > div + div {
+          margin-left: 2.7%;
+          padding-left: calc(4% + var(--icon-width));
+        }
+        dl > div:last-child {
+          flex-grow: 0;
+        }
+        dd {
+          font-size: 1rem;
+        }
+        .seal {
+          width: 27%;
+          bottom: -0.9rem;
+          right: -2%;
+        }
+        .recipe {
+          margin: 2.8rem 0;
+        }
+        .ingredients {
+          padding: 1.5rem;
+        }
+        .instructions {
+          padding-top: 2.6rem;
+        }
+        ol li {
+          padding-left: 2.8rem;
+        }
+      }
+      @media (max-width: 410px) {
+        .brand svg {
+          width: 1.75rem;
+        }
+        header .primary {
+          padding-inline: 0.65rem;
+        }
+        header .primary .icon {
+          display: none;
+        }
+      }
+      @media (max-width: 359px) {
+        dl .icon {
+          display: none;
+        }
+        dl > div {
+          --icon-width: 0rem;
+        }
+      }
+      @page {
+        margin: 14mm;
+      }
+      @media print {
+        body,
+        body:has(dialog[open]) {
+          width: 100%;
+          font-size: 10pt;
+          line-height: 1.4;
+          background: white;
+          color: black;
+          overflow: visible;
+        }
+        header,
+        figure,
+        ol img,
+        dialog[open],
+        .ingredients output,
+        dl .icon {
+          display: none;
+        }
+        dialog::backdrop {
+          background: none;
+        }
+        .hero {
+          display: block;
+          margin: 0;
+          padding: 0 0 12pt;
+        }
+        h1 {
+          font-size: 32pt;
+          margin: 10pt 0;
+        }
+        h1 br {
+          display: none;
+        }
+        .intro {
+          max-width: none;
+          font-size: inherit;
+        }
+        dl {
+          margin: 10pt 0 0;
+        }
+        dl > div {
+          --icon-width: 0rem;
+          display: flex;
+          align-items: baseline;
+          gap: 5pt;
+          flex-grow: 0;
+        }
+        dd,
+        dt {
+          font-size: 10pt;
+        }
+        .recipe {
+          display: grid;
+          grid-template-columns: 35% 1fr;
+          gap: 6%;
+          margin: 16pt 0;
+          padding: 0;
+        }
+        .ingredients,
+        .instructions {
+          padding: 0;
+          background: none;
+        }
+        .section-title {
+          padding-bottom: 6pt;
+        }
+        h2 {
+          font-size: 19pt;
+        }
+        h3 {
+          font-size: 13pt;
+          margin-bottom: 4pt;
+        }
+        label {
+          padding: 6pt 0;
+          gap: 6pt;
+        }
+        input,
+        input:checked {
+          width: 9pt;
+          height: 9pt;
+          border-radius: 1pt;
+          border: 1px solid #777;
+          background: none;
+        }
+        input:checked::after {
+          display: none;
+        }
+        input:checked + span {
+          text-decoration: none;
+          color: black;
+        }
+        ol li {
+          margin: 11pt 0 0;
+          padding-left: 20pt;
+        }
+        ol li::before {
+          content: counter(step) ".";
+          top: 0;
+          width: auto;
+          background: none;
+          color: black;
+          font: bold 13pt var(--serif);
+        }
+        li {
+          break-inside: avoid;
+        }
+        .source {
+          padding: 10pt 0 0;
+          font-size: 9pt;
+        }
+      }
+
+    a{color:var(--red);text-underline-offset:.25em} .brand{text-decoration:none}
+      .source{padding-bottom:.55rem} nav{margin-bottom:2rem;font-size:.9rem}
+      h1{font-size:clamp(3rem,5.6vw,5rem);line-height:.99;text-wrap:balance;overflow-wrap:anywhere;letter-spacing:-.048em}
+      dd{font-size:1rem}
+      .subtitle {gap:.75rem}
+      @media screen and (min-width:781px) {
+        figure{align-self:stretch;position:relative}
+        figure img{position:absolute;inset:0;height:100%;object-fit:cover}
+        .hero{min-height:min(43vw,550px)}
+        dl>div {--icon-width:2rem}
+        dl>div + div {padding-left:calc(1vw + var(--icon-width));margin-left:1vw}
+        dl .icon {width:1.5rem;height:1.5rem}
+      }
+      @media (max-width:960px) {dl .icon{display:none}dl>div{--icon-width:0rem}}
+      @media (max-width:780px) {h1{font-size:clamp(2.65rem,11.4vw,4rem)}figure img{height:auto}dd{font-size:.93rem}}
+      @media print {nav{display:none}h1{font-size:27pt}.hero{display:block;min-height:0}.recipe{margin:12pt 0}body{font-size:9.5pt;line-height:1.35}
+        .source{font-size:8.5pt;padding-top:6pt} h3{font-size:12pt;margin-bottom:2pt} ol li{margin-top:9pt}label{padding-block:5pt}
+        dl>div+div{padding-left:15pt;margin-left:15pt}dd{font-size:10pt}}
+
+      .subtitle {flex-wrap:wrap}
+      .ingredients li span {overflow-wrap:anywhere}
+      details {margin:0 0 2rem;max-width:70ch}
+      summary {cursor:pointer;color:var(--red);font-weight:600}
+      details p {margin-top:1rem}
+      @media print {details{display:none}}
+{% include 'fonts.css' %}
+</style>
+    {% include 'font-license.txt' %}
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="{{ root }}index.html">
+        <svg width="46" height="43" viewBox="0 0 48 45" fill="currentColor" aria-hidden="true">
+          <path d="M6 24h36l-2 12c-.5 3-3 5-6 5H14c-3 0-5.5-2-6-5L6 24Zm-1-3c1.5-4 9-6 19-6s17.5 2 19 6H5Z" />
+          <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+            <path d="M21 14q3-6 6 0M6 27q-9-2-1 5l4 1m33-6q9-2 1 5l-4 1M15 12c-4-4 4-5 0-9m9 5c-3-3 3-4 1-7m8 11c-4-4 4-5 1-9" />
+            <path d="M12 28l1 6" stroke="var(--paper)" stroke-width="1.6" />
+          </g>
+        </svg>
+        <span>Family Table</span>
+      </a>
+      <div class="tools">
+        <button class="print" aria-label="Print recipe">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 8V3h12v5M6 17H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6zM18 11h.5" />
+          </svg>
+          <span>Print recipe</span>
+        </button>
+        <button class="primary" id="cook">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 14a4.5 4.5 0 1 1 1.3-8.8 5 5 0 0 1 9.4 0A4.5 4.5 0 1 1 18 14v7H6Zm0 3.5h12" />
+          </svg>
+          Cook mode
+        </button>
+      </div>
+    </header>
+    <main>
+      <div class="hero">
+        <div>
+          {% if r.native_title or r.romanized_title %}
+          <p class="subtitle">{{ r.native_title or "" }}{% if r.romanized_title %} <b>{{ r.romanized_title }}</b>{% endif %}</p>
+          {% endif %}
+          <h1>{{ r.title }}</h1>
+          <p class="intro">{{ r.description }}</p>
+          <p class="tags">{{ video.label }}</p>
+          <dl>
+            <div>
+              <dt>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9.5" />
+                  <path d="M12 6.5V12l3.5 2.5" /></svg
+                >Prep
+              </dt>
+              <dd>{{ prep }}</dd>
+            </div>
+            <div>
+              <dt>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M3.5 11h17v7a3 3 0 0 1-3 3h-11a3 3 0 0 1-3-3Zm-2 2H3m18 0h1.5M2.5 8.5h19M10 8.5V7a2 2 0 0 1 4 0v1.5M6 5.5c-2-2 2-2 0-4m12 4c-2-2 2-2 0-4"
+                  /></svg
+                >Cook
+              </dt>
+              <dd>{{ cook }}</dd>
+            </div>
+            <div>
+              <dt>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M2 12h20a10 10 0 0 1-20 0ZM8 21h8M7 9c-3-3 3-3 0-6m5 6c-3-3 3-3 0-6m5 6c-3-3 3-3 0-6" /></svg
+                >{{ yield_name }}
+              </dt>
+              <dd>{{ yield_value }}</dd>
+            </div>
+          </dl>
+        </div>
+        <figure>
+          <img src="{{ embed(r.image) }}" alt="{{ cover_alt }}" width="960" height="720" />
+          {% if r.id == 'tomato-beef-soup' %}
+          <svg class="seal" viewBox="0 0 140 140" aria-label="No added water" role="img">
+            <path
+              fill="#ffe49c"
+              d="M135 70Q144.2 80.7 132.4 88.3Q138.2 101.2 124.7 105.1Q126.7 119.1 112.6 119.1Q110.5 133.1 97 129.1Q91.1 142 79.3 134.3Q70 145 60.7 134.3Q48.9 142 43 129.1Q29.5 133.1 27.4 119.1Q13.3 119.1 15.3 105.1Q1.8 101.2 7.6 88.3Q-4.2 80.7 5 70Q-4.2 59.3 7.6 51.7Q1.8 38.8 15.3 34.9Q13.3 20.9 27.4 20.9Q29.5 6.9 43 10.9Q48.9 -2 60.7 5.7Q70 -5 79.3 5.7Q91.1 -2 97 10.9Q110.5 6.9 112.6 20.9Q126.7 20.9 124.7 34.9Q138.2 38.8 132.4 51.7Q144.2 59.3 135 70Z"
+            />
+            <defs>
+              <path id="top-curve" d="M25 70a45 45 0 0 1 90 0" />
+              <path id="bottom-curve" d="M14 70a56 56 0 0 0 112 0" />
+            </defs>
+            <g fill="currentColor" text-anchor="middle" font-size="14" font-weight="750" letter-spacing="2">
+              <text><textPath href="#top-curve" startOffset="50%">NO ADDED</textPath></text>
+              <text><textPath href="#bottom-curve" startOffset="50%">WATER</textPath></text>
+              <path d="m22 71 2 6 5 2-5 2-2 6-2-6-5-2 5-2Zm96 0 2 6 5 2-5 2-2 6-2-6-5-2 5-2Z" />
+            </g>
+            <g stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M69 55C49 44 33 62 42 82c6 14 17 14 24 15 18 3 33-8 34-25 1-13-11-28-31-17Z" />
+              <path
+                d="M69 55q2-14 9-16M68 55q-10-7-18-6l11 7q-8 0-13 8 12-7 18-5l2 8 5-9q7 0 14 5-1-6-9-8l8-7q-6-1-16 6M47 69q-1 7 3 12m4 5 1 1m34-2q5-5 5-12"
+              />
+            </g>
+          </svg>
+          {% endif %}
+        </figure>
+      </div>
+      <div class="recipe">
+        <section class="ingredients">
+          <div class="section-title">
+            <h2>Ingredients</h2>
+            <output aria-label="Ingredients checked"></output>
+          </div>
+          <ul>
+            {% for line in ingredients %}
+            <li><label><input type="checkbox" /><span>{{ line }}</span></label></li>
+            {% endfor %}
+          </ul>
+        </section>
+        <section class="instructions">
+          <div class="section-title"><h2>Instructions</h2></div>
+          <ol>
+            {% for step in r.steps %}
+            <li>
+              <h3>{{ step.title }}</h3>
+              <img src="{{ embed(step.image) }}" alt="{{ step.image_alt | default(r.title ~ ' — ' ~ step.title) }}" width="800" height="400" />
+              <p>{{ step.instruction }}</p>
+            </li>
+            {% endfor %}
+          </ol>
+        </section>
+      </div>
+      <details>
+        <summary>Full method</summary>
+        {% for paragraph in paragraphs %}
+        <p>{{ paragraph }}</p>
+        {% endfor %}
+      </details>
+      <p class="source">{{ attribution }} {{ r.notes | join(' ') }}</p>
+      <nav aria-label="Recipe files and references">
+        <a href="{{ root }}index.html">Recipe collection</a> · <a href="recipe.md">Markdown</a>
+        · <a href="{{ root }}{{ video.href }}">Original video</a>
+        {% for label, href in links.items() %}
+        · <a href="{{ href }}">{{ label }}</a>
+        {% endfor %}
+      </nav>
+    </main>
+    <dialog aria-labelledby="current-step">
+      <div class="section-title">
+        <span class="step-label"></span>
+        <button id="close" aria-label="Close cook mode">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+        </button>
+      </div>
+      <div aria-live="polite">
+        <h2 id="current-step"></h2>
+        <div class="step-photo"></div>
+        <p></p>
+      </div>
+      <footer>
+        <button id="back">Previous</button>
+        <button id="next" class="primary">Next step</button>
+      </footer>
+    </dialog>
+    <script>
+      document.querySelector(".print").onclick = () => window.print();
+
+      const ingredients = document.querySelector(".ingredients");
+      function updateCount() {
+        const ready = ingredients.querySelectorAll(":checked").length;
+        ingredients.querySelector("output").textContent = ready + " / " + ingredients.querySelectorAll("input").length;
+      }
+      ingredients.addEventListener("change", updateCount);
+      window.addEventListener("pageshow", updateCount);
+
+      const dialog = document.querySelector("dialog");
+      const steps = document.querySelectorAll("ol li");
+      const back = document.querySelector("#back");
+      const next = document.querySelector("#next");
+      let current = 0;
+
+      function showStep() {
+        const step = steps[current];
+        dialog.scrollTop = 0;
+        dialog.querySelector(".step-label").textContent = "Step " + (current + 1) + " of " + steps.length;
+        dialog.querySelector("h2").textContent = step.querySelector("h3").textContent;
+        dialog.querySelector(".step-photo").replaceChildren(step.querySelector("img").cloneNode());
+        dialog.querySelector("p").textContent = step.querySelector("p").textContent;
+        back.disabled = current === 0;
+        next.textContent = current === steps.length - 1 ? "Finish" : "Next step";
+      }
+      document.querySelector("#cook").onclick = () => {
+        showStep();
+        dialog.showModal();
+      };
+      document.querySelector("#close").onclick = () => dialog.close();
+      back.onclick = () => {
+        current--;
+        showStep();
+      };
+      next.onclick = () => {
+        current++;
+        if (current === steps.length) {
+          current = 0;
+          dialog.close();
+        } else {
+          showStep();
+        }
+      };
+    </script>
+  </body>
+</html>

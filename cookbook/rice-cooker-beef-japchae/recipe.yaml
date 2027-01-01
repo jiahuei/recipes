@@ -1,0 +1,130 @@
+id: rice-cooker-beef-japchae
+title: Rice Cooker Beef Japchae
+native_title: null
+romanized_title: null
+cuisine: Korean
+tags:
+  - noodles
+  - glass-noodles
+  - beef
+  - rice-cooker
+  - capsicum
+source:
+  author: joexfitness
+  video: 012 - Rice Cooker Beef Japchae - @joexfitness.mp4
+  url: https://www.instagram.com/joexfitness/reel/Dgx9se6gEAm/
+servings: 2
+time:
+  prep_minutes: 15
+  cook_minutes: null
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: false
+  time: true
+cook_label: 1 cycle
+ingredients:
+  - item: Sweet potato glass noodles
+    quantity: 100
+    unit: g
+  - item: Onion
+    quantity: 0.5
+    unit: null
+    preparation: Sliced
+  - item: Bell pepper
+    quantity: 1
+    unit: null
+    preparation: Seeded and sliced
+  - item: Napa cabbage
+    quantity: 100
+    unit: g
+    preparation: Chopped
+  - item: Mushrooms
+    quantity: 80
+    unit: g
+    preparation: Sliced
+  - item: Carrot
+    quantity: 1
+    unit: null
+    preparation: Julienned
+  - item: Spinach
+    quantity: 60
+    unit: g
+  - item: Beef sirloin
+    quantity: 200
+    unit: g
+    preparation: Thinly sliced
+  - item: Soy sauce
+    quantity: 2
+    unit: tbsp
+  - item: Sesame oil
+    quantity: 1
+    unit: tbsp
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+  - item: Brown sugar
+    quantity: 2
+    unit: tsp
+  - item: Water
+    quantity: 2
+    unit: tbsp
+    estimated: false
+description: Soaked sweet potato noodles cook with ribbons of beef and plenty of vegetables in
+  a rice cooker. Toss with tongs to distribute the sweet soy sauce.
+detailed_description: |-
+  For two servings, plan on 15 minutes of prep while the noodles soak, plus one rice cooker cycle. Apart from the water, quantities are estimates.
+
+  The cook makes two portions and calls for a 15-minute soak and 2 tablespoons of water. The reel mentions under 25 minutes, but cooker cycles vary. Use a cooker suitable for mixed dishes with little liquid.
+
+  Immerse 100 g sweet potato glass noodles in a bowl of water for 15 minutes, until flexible, then drain. Meanwhile, slice half an onion and 1 seeded bell pepper. Chop 100 g napa cabbage, slice 80 g mushrooms and cut 1 carrot into matchsticks.
+
+  Stir together 2 tablespoons soy sauce, 1 tablespoon each of sesame oil and oyster sauce, 2 teaspoons brown sugar and 2 tablespoons water until the sugar dissolves.
+
+  Spread the onion and cabbage in the rice cooker. Add the pepper, mushrooms and carrot, then the drained noodles and 60 g spinach.
+
+  Separate 200 g thinly sliced beef sirloin and lay over the spinach. Pour in the sauce. Close the lid and start a regular cooking cycle.
+
+  Once the cycle ends, check that the beef is cooked through and the noodles are translucent and springy. If still firm, add a splash of water and steam a few minutes longer. Toss well with tongs and divide between two bowls.
+image: images/cover.jpg
+image_alt: Glossy noodles lifted over peppers and mushrooms in a white bowl.
+cover_timestamp: 3.35
+steps:
+  - title: Soak the noodles
+    instruction: Immerse 100 g sweet potato glass noodles in a bowl of water for 15 minutes, until
+      flexible, then drain. Meanwhile, slice half an onion and 1 seeded bell pepper. Chop 100
+      g napa cabbage, slice 80 g mushrooms and cut 1 carrot into matchsticks.
+    image: images/step-1.jpg
+    image_alt: Dry glass noodles lowered into a bowl of water.
+    video_timestamp: 8.6
+    duration_minutes: 15
+  - title: Mix the sauce
+    instruction: Stir together 2 tablespoons soy sauce, 1 tablespoon each of sesame oil and oyster
+      sauce, 2 teaspoons brown sugar and 2 tablespoons water until the sugar dissolves.
+    image: images/step-2.jpg
+    image_alt: Chopsticks blending a dark sauce in a clear bowl.
+    video_timestamp: 23.6
+  - title: Layer the vegetables
+    instruction: Spread the onion and cabbage in the rice cooker. Add the pepper, mushrooms and
+      carrot, then the drained noodles and 60 g spinach.
+    image: images/step-3.jpg
+    image_alt: Cabbage, peppers and mushrooms in the cooker insert.
+    video_timestamp: 29.6
+  - title: Add the beef
+    instruction: Separate 200 g thinly sliced beef sirloin and lay over the spinach. Pour in the
+      sauce. Close the lid and start a regular cooking cycle.
+    image: images/step-4.jpg
+    image_alt: Sauce poured over thin beef slices and spinach.
+    video_timestamp: 34.4
+  - title: Toss and serve
+    instruction: Once the cycle ends, check that the beef is cooked through and the noodles are
+      translucent and springy. If still firm, add a splash of water and steam a few minutes longer.
+      Toss well with tongs and divide between two bowls.
+    image: images/step-5.jpg
+    image_alt: Tongs lifting cooked noodles and vegetables inside the cooker.
+    video_timestamp: 38.5
+notes:
+  - The cook makes two portions and calls for a 15-minute soak and 2 tablespoons of water. The
+    reel mentions under 25 minutes, but cooker cycles vary. Use a cooker suitable for mixed dishes
+    with little liquid.

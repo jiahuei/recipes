@@ -1,0 +1,212 @@
+id: red-wine-beef-cheek
+title: Red Wine–Braised Beef Cheek with Potato Purée
+native_title: Guancia di manzo brasata al vino rosso
+romanized_title: null
+description: A slow red wine braise and a buttery potato purée meet under a spoonful of reduced
+  pan sauce.
+detailed_description: |-
+  This makes one generous portion. The quantities and 3–4 hour braise come from
+  the recorded recipe. Allow about 20 minutes of prep as an estimate and some
+  extra time to brown the cheek and reduce the sauce.
+
+  Dice one onion, two carrots and one celery stalk. Heat a little extra virgin
+  olive oil in a heavy pot over medium-high heat. Sear one beef cheek on all sides
+  until a dark crust forms, then lift it out. Lower the heat to medium and cook
+  the diced vegetables and two garlic cloves for about 5 minutes. Stir in ½
+  tablespoon of tomato paste and 2 tablespoons of beef tallow or lard and cook for
+  another 2–3 minutes.
+
+  Return the cheek to the pot. Add 500 ml of red wine, 250 ml of beef stock, one
+  sprig each of thyme and rosemary, salt and black pepper. Cover and braise over
+  very low heat for 3–4 hours, until a fork slides easily through the meat.
+
+  Toward the end of the braise, cover 250 g of potatoes with cold salted water in
+  a saucepan. Bring to a boil and cook until tender. Warm some milk with a little
+  rosemary and remove the herb. Peel the potatoes while hot and pass through a
+  potato ricer. Work in 100 g of butter a little at a time, then add just enough
+  warm milk for a smooth purée. Season with salt and nutmeg.
+
+  Lift out the cheek and keep it warm. Strain the braising liquid into a saucepan
+  and boil until concentrated enough to coat a spoon. Take the pan off the heat
+  and whisk in a little cold butter for a glossy sauce. Spoon the purée onto a
+  plate, set the beef on top and pour over the sauce.
+
+cuisine: Italian
+tags:
+  - beef
+  - red-wine
+  - potato
+  - braised
+
+source:
+  author: jack_masterchef14
+  video: ScreenRecording_12-22-2026 00-49-00_1.MP4
+  url: null
+
+servings: 1
+time:
+  prep_minutes: 20
+  cook_minutes: 240
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 5
+
+ingredients:
+  - item: Beef cheek
+    quantity: 1
+    unit: null
+    group: Braise
+
+  - item: Extra virgin olive oil
+    quantity: null
+    unit: null
+    group: Braise
+
+  - item: Onion
+    quantity: 1
+    unit: null
+    preparation: Diced
+    group: Braise
+
+  - item: Carrot
+    quantity: 2
+    unit: null
+    preparation: Diced
+    group: Braise
+
+  - item: Celery
+    quantity: 1
+    unit: stalk
+    preparation: Diced
+    group: Braise
+
+  - item: Garlic
+    quantity: 2
+    unit: clove
+    group: Braise
+
+  - item: Tomato paste
+    quantity: 0.5
+    unit: tbsp
+    group: Braise
+
+  - item: Beef tallow
+    quantity: 2
+    unit: tbsp
+    alternatives:
+      - Lard
+    group: Braise
+
+  - item: Red wine
+    quantity: 500
+    unit: ml
+    group: Braise
+
+  - item: Beef stock
+    quantity: 250
+    unit: ml
+    group: Braise
+
+  - item: Thyme
+    quantity: 1
+    unit: sprig
+    group: Braise
+
+  - item: Rosemary
+    quantity: 1
+    unit: sprig
+    group: Braise
+
+  - item: Salt
+    quantity: null
+    unit: null
+    group: Braise
+
+  - item: Black pepper
+    quantity: null
+    unit: null
+    group: Braise
+
+  - item: Butter
+    quantity: null
+    unit: null
+    group: Sauce
+    notes: Cold, to finish
+
+  - item: Potato
+    quantity: 250
+    unit: g
+    group: Purée
+
+  - item: Butter
+    quantity: 100
+    unit: g
+    group: Purée
+
+  - item: Milk
+    quantity: null
+    unit: null
+    group: Purée
+
+  - item: Rosemary
+    quantity: null
+    unit: null
+    group: Purée
+    notes: For infusing the milk
+
+  - item: Nutmeg
+    quantity: null
+    unit: null
+    group: Purée
+
+  - item: Salt
+    quantity: null
+    unit: null
+    group: Purée
+
+steps:
+  - title: Brown the cheek
+    instruction: Heat a little olive oil in a heavy pot. Brown the cheek thoroughly on all sides
+      and lift out.
+    image: images/step-1.jpg
+    video_timestamp: 83
+
+  - title: Cook the vegetables
+    instruction: Sauté onion, carrot, celery and garlic for 5 minutes. Add tomato paste and tallow
+      and cook for another 2–3 minutes.
+    duration_minutes: 8
+    image: images/step-2.jpg
+    video_timestamp: 21
+
+  - title: Braise in wine
+    instruction: Return the cheek. Add wine, stock, thyme, rosemary, salt and pepper. Cover and
+      cook over very low heat for 3–4 hours, until meltingly tender. Start the potatoes toward
+      the end of the braise.
+    duration_minutes: 240
+    image: images/step-3.jpg
+    video_timestamp: 26
+
+  - title: Reduce the sauce
+    instruction: Remove the cheek, strain the liquid and boil it down to a concentrated sauce.
+      Off the heat, whisk in cold butter for a glossy finish.
+    image: images/step-4.jpg
+    video_timestamp: 50
+
+  - title: Make the purée
+    instruction: Start potatoes in cold salted water and boil until tender. Peel and rice while
+      hot. Work in butter gradually, then enough warm rosemary-infused milk for a smooth purée.
+      Season with salt and nutmeg. Top with beef and sauce.
+    image: images/step-5.jpg
+    video_timestamp: 56
+
+notes:
+  - The on-screen recipe specifies one serving and a 3–4 hour braise. Start the potatoes toward
+    the end of the braise so the purée is hot when the sauce is ready.
+  - The 100 g of butter goes into the potatoes. Use additional cold butter to finish the sauce.
+
+estimated:
+  quantities: false
+  servings: false
+  time: true

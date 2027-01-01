@@ -1,0 +1,132 @@
+id: grandmas-braised-snapper
+title: Grandma’s Braised Snapper
+native_title: null
+romanized_title: null
+description: Cilantro stems sit under the fish during the braise. The leaves go on at the end with
+  sliced red chili.
+detailed_description: |-
+  KellyCooks123 shows 2 red snapper steaks and specifies a 10-minute braise. This adaptation
+  serves about two and allows roughly 10 minutes of prep and 15 minutes of cooking overall.
+  The other quantities are estimates.
+
+  Separate the stems from the leaves of 1 bunch of cilantro. Chop the leaves and reserve
+  them for serving. Cut 4 slices of ginger, chop 1 red onion, peel 4 cloves of garlic and
+  slice 1 red chili. In a bowl, stir together 1 tablespoon each of oyster sauce and light
+  soy sauce, 1 teaspoon each of fish sauce, sesame oil and sugar, and 150 ml of water.
+
+  Heat 1 tablespoon of cooking oil in a wide, lidded pot over medium heat. Stir-fry the
+  garlic, ginger and onion until fragrant. Spread the cilantro stems over them and lay the
+  snapper steaks side by side on top. The stems flavor the braising liquid while the leaves
+  stay fresh for the garnish.
+
+  Pour in the sauce, cover and simmer over medium heat for about 10 minutes, until the fish
+  flakes easily. Spoon the pan juices over the steaks, scatter on the cilantro leaves and
+  red chili and serve one steak per person.
+
+cuisine: null
+tags:
+  - seafood
+  - fish
+  - snapper
+  - cilantro
+  - coriander
+  - ginger
+  - braised
+
+source:
+  author: KellyCooks123
+  video: ScreenRecording_08-07-2026 22-34-39_1.MP4
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 15
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 8
+
+ingredients:
+  - item: Red snapper steak
+    quantity: 2
+    unit: null
+    estimated: false
+  - item: Cilantro
+    quantity: 1
+    unit: bunch
+    preparation: Separate the stems and chop the leaves
+  - item: Ginger
+    quantity: 4
+    unit: slice
+  - item: Red onion
+    quantity: 1
+    unit: null
+    preparation: Chopped
+  - item: Garlic
+    quantity: 4
+    unit: clove
+    preparation: Peeled
+  - item: Cooking oil
+    quantity: 1
+    unit: tbsp
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+    group: Braising sauce
+  - item: Light soy sauce
+    quantity: 1
+    unit: tbsp
+    group: Braising sauce
+  - item: Fish sauce
+    quantity: 1
+    unit: tsp
+    group: Braising sauce
+  - item: Sesame oil
+    quantity: 1
+    unit: tsp
+    group: Braising sauce
+  - item: Sugar
+    quantity: 1
+    unit: tsp
+    group: Braising sauce
+  - item: Water
+    quantity: 150
+    unit: ml
+    group: Braising sauce
+  - item: Red chili
+    quantity: 1
+    unit: null
+    preparation: Sliced
+
+steps:
+  - title: Separate the stems
+    instruction: Chop cilantro leaves and keep the stems separate. Slice ginger, chop the onion and
+      peel the garlic.
+    image: images/step-1.jpg
+    video_timestamp: 12
+  - title: Mix the sauce
+    instruction: Stir oyster sauce, light soy, fish sauce, sesame oil, sugar and water together.
+    image: images/step-2.jpg
+    video_timestamp: 15
+  - title: Build the bed
+    instruction: Heat the oil in a wide pot and fry garlic, ginger and onion until fragrant. Add cilantro
+      stems and lay the snapper on top.
+    image: images/step-3.jpg
+    video_timestamp: 23
+  - title: Braise and garnish
+    instruction: Pour in the sauce. Cover and simmer over medium heat for about 10 minutes until the
+      fish flakes. Spoon over the juices and finish with cilantro leaves and chili.
+    duration_minutes: 10
+    image: images/step-4.jpg
+    video_timestamp: 30
+
+notes:
+  - The cook uses red snapper and specifies a 10-minute simmer over medium heat. The sauce measurements
+    are estimates.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true

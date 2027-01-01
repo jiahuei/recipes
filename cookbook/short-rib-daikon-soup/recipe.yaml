@@ -1,0 +1,146 @@
+id: short-rib-daikon-soup
+title: Beef Short Rib Soup with Daikon and Carrots
+native_title: null
+romanized_title: null
+description: Beef short ribs simmer directly over chunky root vegetables in a covered cooker. Whole
+  scallions perfume the broth and fresh chopped greens finish it.
+detailed_description: |-
+  For two generous bowls, estimate 10 minutes of prep and an hour in an electric cooker.
+  The reel shows the covered pot but leaves the cooker settings unspecified. The
+  quantities and serving size are estimates.
+
+  Peel 1 carrot and 300 g daikon, cut into large chunks and put in the inner pot of an
+  electric steamer. Add 1 peeled, halved onion.
+
+  Lay 500 g beef short ribs directly over the vegetables without searing. Add 3 peeled
+  garlic cloves, 4 slices of ginger and 3 whole scallions. Add enough water to cover,
+  leaving room for bubbling.
+
+  Set up the steamer with water in its outer reservoir according to its instructions.
+  Cover and steam for about 1 hour, continuing as needed until the ribs are tender and the
+  radish yields to a spoon.
+
+  Remove the wilted scallions with tongs, leaving the beef and vegetables in the pot.
+
+  Taste the broth and season with salt and white pepper. Finely chop the last scallion and
+  sprinkle it over the soup.
+
+  Heat 1 tsp neutral oil in a skillet over medium heat. Crack in 2 eggs and scramble until
+  set. Divide between 2 bowls of hot cooked rice. Add the ribs and vegetables, top with 2
+  tsp XO sauce and serve the broth alongside.
+cuisine: null
+tags:
+  - soup
+  - beef
+  - short-ribs
+  - daikon
+  - white-radish
+source:
+  author: fu.___1129
+  video: 039 - Beef Short Rib Soup with Daikon and Carrots - @fu.___1129.mp4
+  url: https://www.instagram.com/fu.___1129/reel/Dd6cM7fByzP/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 60
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Carrot
+    quantity: 1
+    unit: null
+  - item: Daikon
+    quantity: 300
+    unit: g
+  - item: Onion
+    quantity: 1
+    unit: null
+  - item: Beef short ribs
+    quantity: 500
+    unit: g
+  - item: Garlic
+    quantity: 3
+    unit: clove
+    preparation: Peeled
+  - item: Ginger
+    quantity: 4
+    unit: slice
+  - item: Scallions
+    quantity: 4
+    unit: null
+    preparation: Divided
+  - item: Water
+    quantity: null
+    unit: null
+    notes: To cover
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: White pepper
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Eggs
+    quantity: 2
+    unit: null
+    estimated: false
+  - item: Neutral oil
+    quantity: 1
+    unit: tsp
+  - item: Cooked rice
+    quantity: 2
+    unit: bowl
+  - item: XO sauce
+    quantity: 2
+    unit: tsp
+image: images/cover.jpg
+image_alt: A beef short rib lifted above the pot on a ladle, topped with chopped scallion.
+cover_timestamp: 27.95
+steps:
+  - title: Layer the roots
+    instruction: Peel 1 carrot and 300 g daikon, cut into large chunks and put in the inner pot of
+      an electric steamer. Add 1 peeled, halved onion.
+    image: images/step-1.jpg
+    image_alt: Chunks of carrot and daikon in the cooker pot.
+    video_timestamp: 6.1
+  - title: Add the ribs
+    instruction: Lay 500 g beef short ribs directly over the vegetables without searing. Add 3 peeled
+      garlic cloves, 4 slices of ginger and 3 whole scallions. Add enough water to cover, leaving room
+      for bubbling.
+    image: images/step-2.jpg
+    image_alt: A bundle of scallions placed over beef.
+    video_timestamp: 11.6
+  - title: Cook covered
+    instruction: Set up the steamer with water in its outer reservoir according to its instructions.
+      Cover and steam for about 1 hour, continuing as needed until the ribs are tender and the radish
+      yields to a spoon.
+    image: images/step-3.jpg
+    image_alt: Metal lid lowered over the cooker.
+    video_timestamp: 14.4
+    duration_minutes: 60
+  - title: Lift out the scallions
+    instruction: Remove the wilted scallions with tongs, leaving the beef and vegetables in the pot.
+    image: images/step-4.jpg
+    image_alt: Wilted scallions lifted out of the broth.
+    video_timestamp: 22.4
+  - title: Season the broth
+    instruction: Taste the broth and season with salt and white pepper. Finely chop the last scallion
+      and sprinkle it over the soup.
+    image: images/step-5.jpg
+    image_alt: Fresh chopped scallions sprinkled over the beef.
+    video_timestamp: 26.4
+  - title: Serve with egg and rice
+    instruction: Heat 1 tsp neutral oil in a skillet over medium heat. Crack in 2 eggs and scramble
+      until set. Divide between 2 bowls of hot cooked rice. Add the ribs and vegetables, top with 2
+      tsp XO sauce and serve the broth alongside.
+    image: images/step-6.jpg
+    image_alt: Beef and vegetables alongside egg and rice.
+    video_timestamp: 33.65
+notes:
+  - The eggs, rice and XO sauce follow the serving suggestion at the end of the clip. Keep them separate
+    from the cooking broth.

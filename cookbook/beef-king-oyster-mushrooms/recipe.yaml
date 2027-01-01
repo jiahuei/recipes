@@ -1,0 +1,135 @@
+id: beef-king-oyster-mushrooms
+title: Beef with King Oyster Mushroom Ribbons
+native_title: 杏鲍菇焖牛肉
+romanized_title: Xing Bao Gu Men Niu Rou
+cuisine: Chinese
+tags:
+  - beef
+  - mushrooms
+  - garlic
+source:
+  author: kaidon.tw
+  video: 019 - Beef with King Oyster Mushrooms - @kaidon.tw.mp4
+  url: https://www.instagram.com/kaidon.tw/reel/DfWsINKDFKA/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 8
+  resting_minutes: 0
+  marinating_minutes: 10
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Beef sirloin
+    quantity: 200
+    unit: g
+    preparation: Thinly sliced across the grain
+  - item: Light soy sauce
+    quantity: 1
+    unit: tsp
+    group: Marinade
+  - item: Dark soy sauce
+    quantity: 0.5
+    unit: tsp
+    group: Marinade
+  - item: Oyster sauce
+    quantity: 1
+    unit: tsp
+    group: Marinade
+  - item: Cornstarch
+    quantity: 1
+    unit: tsp
+    group: Marinade
+  - item: Black pepper
+    quantity: null
+    unit: null
+    group: Marinade
+    notes: A pinch
+  - item: King oyster mushrooms
+    quantity: 3
+    unit: null
+  - item: Light soy sauce
+    quantity: 2
+    unit: tsp
+    group: Sauce
+  - item: Oyster sauce
+    quantity: 1
+    unit: tsp
+    group: Sauce
+  - item: Garlic
+    quantity: 3
+    unit: clove
+    preparation: Minced
+    group: Sauce
+  - item: Water
+    quantity: 120
+    unit: ml
+    group: Sauce
+  - item: Scallion
+    quantity: 1
+    unit: null
+    preparation: Sliced
+  - item: Red chili
+    quantity: 1
+    unit: null
+    preparation: Sliced
+description: A vegetable peeler turns king oyster mushrooms into broad ribbons that soak up the
+  garlicky sauce as the beef cooks above them.
+detailed_description: |-
+  For 2 servings, plan on about 10 minutes of prep, 10 minutes to marinate and 8 minutes of cooking. Amounts and yield are estimates.
+
+  The captions give spoonfuls and half a bowl of water. This version estimates a teaspoon per spoonful and 120 ml for the water, and uses cornstarch for the unspecified starch. The cook specifies 10 minutes to marinate and 6 minutes under cover.
+
+  Slice 200 g beef sirloin thinly across the grain. Toss with 1 teaspoon each of light soy sauce, oyster sauce and cornstarch, ½ teaspoon dark soy sauce and a pinch of black pepper. Marinate for 10 minutes.
+
+  While the beef marinates, shave 3 king oyster mushrooms lengthwise with a vegetable peeler into a wide skillet. Spread the beef evenly over the ribbons.
+
+  Stir together 2 teaspoons light soy sauce, 1 teaspoon oyster sauce, 3 minced garlic cloves and 120 ml water. Pour over the beef.
+
+  Cover and cook over medium-low heat for 6 minutes, until the mushrooms soften and release their juices.
+
+  Add 1 sliced scallion and 1 sliced red chili. Toss over medium heat until the beef is cooked through and the sauce clings to the mushrooms, about 2 minutes. Serve hot.
+image: images/cover.jpg
+image_alt: Golden ribbons of mushroom lifted above the sliced beef.
+cover_timestamp: 15.6
+steps:
+  - title: Marinate the beef
+    instruction: Slice 200 g beef sirloin thinly across the grain. Toss with 1 teaspoon each of
+      light soy sauce, oyster sauce and cornstarch, ½ teaspoon dark soy sauce and a pinch of black
+      pepper. Marinate for 10 minutes.
+    image: images/step-1.jpg
+    image_alt: Marinated beef spread over mushroom strips.
+    video_timestamp: 4.5
+    duration_minutes: 10
+  - title: Shave the mushrooms
+    instruction: While the beef marinates, shave 3 king oyster mushrooms lengthwise with a vegetable
+      peeler into a wide skillet. Spread the beef evenly over the ribbons.
+    image: images/step-2.jpg
+    image_alt: A peeler shaving long strips off a king oyster mushroom.
+    video_timestamp: 1.5
+  - title: Add the sauce
+    instruction: Stir together 2 teaspoons light soy sauce, 1 teaspoon oyster sauce, 3 minced
+      garlic cloves and 120 ml water. Pour over the beef.
+    image: images/step-3.jpg
+    image_alt: Chopped garlic and brown sauce pouring over the beef.
+    video_timestamp: 6.6
+  - title: Cook under cover
+    instruction: Cover and cook over medium-low heat for 6 minutes, until the mushrooms soften
+      and release their juices.
+    image: images/step-4.jpg
+    image_alt: Steam collecting under a glass lid.
+    video_timestamp: 9.5
+    duration_minutes: 6
+  - title: Toss and serve
+    instruction: Add 1 sliced scallion and 1 sliced red chili. Toss over medium heat until the
+      beef is cooked through and the sauce clings to the mushrooms, about 2 minutes. Serve hot.
+    image: images/step-5.jpg
+    image_alt: A spatula turns glossy mushroom ribbons through the beef.
+    video_timestamp: 13.4
+    duration_minutes: 2
+notes:
+  - The captions give spoonfuls and half a bowl of water. This version estimates a teaspoon per
+    spoonful and 120 ml for the water, and uses cornstarch for the unspecified starch. The cook
+    specifies 10 minutes to marinate and 6 minutes under cover.

@@ -1,0 +1,147 @@
+id: steamed-shrimp-rice-rolls
+title: Steamed Shrimp Rice Rolls
+native_title: 鮮蝦腸粉
+romanized_title: Xian Xia Chang Fen
+description: Two softened rice paper sheets wrap a springy shrimp filling. Scallion soy sauce runs
+  into the folds of the warm rolls.
+detailed_description: |-
+  This batch makes about 9 rolls for 3 people. Allow roughly 20 minutes for prep and 10
+  minutes to steam. Adele uses two sheets of rice paper per roll, equal parts oil and soy
+  sauce, and 1 tablespoon each of oyster sauce and sugar. The batch size, prep time and
+  remaining amounts are estimates.
+
+  Trim 3 scallions. Cut a small handful into lengths for the sauce and finely chop the rest
+  for the filling. Warm the lengths gently in 3 tablespoons of neutral oil in a small
+  saucepan over low heat until fragrant. Remove from the heat and carefully stir in 3
+  tablespoons of soy sauce, 1 tablespoon of oyster sauce and 1 tablespoon of sugar. Set
+  aside.
+
+  In a bowl, season 350 g of peeled, deveined shrimp with sesame oil, salt, white pepper and
+  black pepper to taste. Squeeze the shrimp firmly by hand until they break into pieces and
+  feel slightly sticky. Leave some chunks for texture.
+
+  Brush a heatproof plate with a little neutral oil. Dampen 2 sheets of Vietnamese rice
+  paper in water and overlap them on a board. Place a spoonful of shrimp near one edge,
+  scatter with chopped scallion and roll snugly. Set the roll on the plate and repeat with
+  the rest of the filling, using 18 sheets in all.
+
+  Steam the rolls over medium heat for 10 minutes, until the shrimp are opaque throughout.
+  Drizzle the warm rolls with the scallion soy sauce and serve three per person.
+
+cuisine: Chinese
+tags:
+  - seafood
+  - shrimp
+  - prawn
+  - udang
+  - rice-paper
+  - scallion
+  - spring-onion
+  - steamed
+
+source:
+  author: Adele
+  video: ScreenRecording_09-27-2026 18-18-44_1.MP4
+  url: null
+
+servings: 3
+time:
+  prep_minutes: 20
+  cook_minutes: 10
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 27
+
+ingredients:
+  - item: Rice paper
+    quantity: 18
+    unit: sheet
+    notes: Two sheets per roll
+    variety: Vietnamese
+  - item: Shrimp
+    quantity: 350
+    unit: g
+    preparation: Peeled and deveined
+  - item: Scallion
+    quantity: 3
+    unit: null
+    preparation: Divide between the sauce and the filling
+  - item: Sesame oil
+    quantity: null
+    unit: null
+    notes: To taste
+    group: Filling
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+    group: Filling
+  - item: White pepper
+    quantity: null
+    unit: null
+    notes: To taste
+    group: Filling
+  - item: Black pepper
+    quantity: null
+    unit: null
+    notes: To taste
+    group: Filling
+  - item: Neutral oil
+    quantity: 3
+    unit: tbsp
+    notes: Plus a little for greasing the plate
+    group: Scallion soy
+  - item: Soy sauce
+    quantity: 3
+    unit: tbsp
+    group: Scallion soy
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+    group: Scallion soy
+    estimated: false
+  - item: Sugar
+    quantity: 1
+    unit: tbsp
+    group: Scallion soy
+    estimated: false
+
+steps:
+  - title: Make scallion soy
+    instruction: Warm a small handful of scallion lengths gently in the neutral oil over low heat.
+      Take off the heat. Carefully stir in an equal amount of soy sauce, the oyster sauce and sugar.
+    image: images/step-1.jpg
+    video_timestamp: 9
+  - title: Season the shrimp
+    instruction: Mix shrimp with sesame oil, salt and both peppers. Squeeze firmly to break them into
+      a slightly sticky, chunky filling.
+    image: images/step-2.jpg
+    video_timestamp: 13
+  - title: Form the rolls
+    instruction: Dampen two sheets of rice paper and overlap them. Lay down a spoonful of filling
+      and some chopped scallion. Roll snugly and transfer to an oiled heatproof plate. Repeat for
+      nine rolls.
+    image: images/step-3.jpg
+    video_timestamp: 18
+  - title: Steam and dress
+    instruction: Steam over medium heat for 10 minutes, until the shrimp are opaque throughout. Drizzle
+      the rolls with scallion soy and serve.
+    duration_minutes: 10
+    image: images/step-4.jpg
+    video_timestamp: 24
+
+notes:
+  - Two sheets of Vietnamese rice paper replace the traditional rice noodle sheet. The estimated batch
+    makes nine rolls.
+  - Adele uses equal amounts of neutral oil and soy sauce with 1 tablespoon each of oyster sauce and
+    sugar, then steams the rolls for 10 minutes.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

@@ -1,0 +1,123 @@
+id: garlic-mushroom-chicken-soup
+title: Garlic Chicken Soup with Mushrooms and Goji Berries
+native_title: null
+romanized_title: null
+description: >-
+  Whole garlic cloves soften in chicken broth before blending into a smooth golden base for mushrooms
+  and chicken thighs.
+detailed_description: |-
+  For about 2 servings, allow 10 minutes for preparation and 35 minutes for cooking. Yield,
+  overall timing and unmeasured quantities are estimates.
+
+  Lay 2 boneless skin-on chicken thighs skin down in a heavy pot. Cook over medium-low heat
+  for about 8 minutes until golden and the fat renders. Set aside. In the fat, lightly brown
+  10 peeled garlic cloves, 1 scallion and 3 slices of ginger.
+
+  Carefully add 800 ml boiling water, scraping the browned bits from the pot. Simmer for
+  10–15 minutes until the garlic crushes easily.
+
+  Take the pot off the heat. Remove the scallion and ginger. Keep the head of an immersion
+  blender submerged and blend until the garlic disappears into the broth.
+
+  Cut the chicken into bite-size pieces and return it to the pot with 100 g each of sliced
+  king oyster and shiitake mushrooms. Simmer over medium-low heat for about 10 minutes until
+  the chicken is cooked through and mushrooms are tender. Season with salt to taste.
+
+  Divide 1 tablespoon goji berries between two bowls and ladle the hot soup over them. Let
+  the berries soften briefly before serving.
+cuisine: null
+tags:
+  - soup
+  - chicken
+  - chicken-thighs
+  - garlic
+  - mushrooms
+  - goji-berries
+  - wolfberries
+source:
+  author: '@camey_yoga'
+  video: 028 - Garlic Chicken Soup with Mushrooms and Goji Berries - @camey_yoga.mp4
+  url: https://www.instagram.com/camey_yoga/reel/DciyRbnR-Ll/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 35
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Chicken thighs
+    quantity: 2
+    unit: null
+    preparation: boneless, skin on
+  - item: Garlic
+    quantity: 10
+    unit: clove
+    preparation: peeled
+  - item: Scallion
+    quantity: 1
+    unit: null
+  - item: Ginger
+    quantity: 3
+    unit: slice
+  - item: Water
+    quantity: 800
+    unit: ml
+    preparation: boiling
+  - item: King oyster mushrooms
+    quantity: 100
+    unit: g
+    preparation: sliced lengthwise
+  - item: Shiitake mushrooms
+    quantity: 100
+    unit: g
+    preparation: sliced
+  - item: Salt
+    quantity: null
+    unit: null
+  - item: Goji berries
+    quantity: 1
+    unit: tbsp
+image: images/cover.jpg
+image_alt: Red goji berries, sliced mushrooms and chicken in golden soup.
+cover_timestamp: 22.6
+steps:
+  - title: Brown the chicken and aromatics
+    instruction: Lay 2 boneless skin-on chicken thighs skin down in a heavy pot. Cook over medium-low
+      heat for about 8 minutes until golden and the fat renders. Set aside. In the fat, lightly brown
+      10 peeled garlic cloves, 1 scallion and 3 slices of ginger.
+    image: images/step-1.jpg
+    image_alt: Whole garlic cloves and a scallion in the browned chicken drippings.
+    video_timestamp: 8.5
+  - title: Simmer the garlic
+    instruction: Carefully add 800 ml boiling water, scraping the browned bits from the pot. Simmer
+      for 10–15 minutes until the garlic crushes easily.
+    image: images/step-2.jpg
+    image_alt: Water bubbling around whole garlic cloves.
+    video_timestamp: 11.5
+    duration_minutes: 15
+  - title: Blend the broth
+    instruction: Take the pot off the heat. Remove the scallion and ginger. Keep the head of an immersion
+      blender submerged and blend until the garlic disappears into the broth.
+    image: images/step-3.jpg
+    image_alt: Immersion blender in the garlic broth.
+    video_timestamp: 14
+  - title: Add chicken and mushrooms
+    instruction: Cut the chicken into bite-size pieces and return it to the pot with 100 g each of
+      sliced king oyster and shiitake mushrooms. Simmer over medium-low heat for about 10 minutes
+      until the chicken is cooked through and mushrooms are tender. Season with salt to taste.
+    image: images/step-4.jpg
+    image_alt: Wide mushroom slices floating in the broth.
+    video_timestamp: 17.5
+  - title: Serve over goji berries
+    instruction: Divide 1 tablespoon goji berries between two bowls and ladle the hot soup over them.
+      Let the berries soften briefly before serving.
+    image: images/step-5.jpg
+    image_alt: Chicken and mushrooms being ladled onto red goji berries.
+    video_timestamp: 19.5
+notes:
+  - The simmer before blending lasts 10–15 minutes in the reel. The mushroom varieties, final simmer
+    time and salt are suggestions.

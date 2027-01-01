@@ -1,0 +1,129 @@
+id: sea-bass-in-white-wine-butter
+title: Sea Bass in White Wine Butter
+native_title: null
+romanized_title: null
+description: A golden sear gives way to a covered poach with tomato, garlic and tender pea shoots.
+detailed_description: |-
+  For one portion, allow about 10 minutes to prepare the fish and vegetables and 12 minutes
+  to cook. Steel Pan Guy uses one fillet and a handful each of tomatoes and greens. The
+  other amounts, times and yield are estimates.
+
+  Slice 2 scallions, mince 2 garlic cloves and chop a handful of tomatoes. Have a handful of
+  pea shoots or spinach ready. Pat 1 thick Chilean sea bass fillet dry and season it with
+  salt and black pepper.
+
+  Heat 1 tablespoon of neutral oil in a stainless steel skillet over medium-high heat. Add
+  the fish and leave it undisturbed until the bottom turns golden and releases easily. Turn
+  the fillet, then tuck the scallions, garlic, tomatoes and greens around it.
+
+  Pour in 100 ml of Chardonnay or chicken stock, add 2 tablespoons of butter and cover the
+  skillet. Lower the heat to maintain a gentle simmer. This version poaches the fish until
+  the center reaches 63°C. Lift it onto a plate before reducing the sauce so it stays
+  tender.
+
+  Simmer the pan juices uncovered until the butter and wine form a glossy sauce. Spoon the
+  wilted greens, tomatoes and sauce over the fish and serve immediately.
+
+cuisine: null
+tags:
+  - seafood
+  - fish
+  - sea-bass
+  - white-wine
+  - butter
+  - poached
+
+source:
+  author: Steel Pan Guy
+  video: ScreenRecording_02-25-2026 22-52-13_1.MP4
+  url: null
+
+servings: 1
+time:
+  prep_minutes: 10
+  cook_minutes: 12
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 99
+
+ingredients:
+  - item: Chilean sea bass fillet
+    quantity: 1
+    unit: null
+    notes: Choose a thick piece
+    estimated: false
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Black pepper
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Neutral oil
+    quantity: 1
+    unit: tbsp
+  - item: Scallion
+    quantity: 2
+    unit: null
+    preparation: Sliced
+  - item: Garlic
+    quantity: 2
+    unit: clove
+    preparation: Minced
+  - item: Tomatoes
+    quantity: 1
+    unit: handful
+    preparation: Chopped
+    estimated: false
+  - item: Pea shoots
+    quantity: 1
+    unit: handful
+    alternatives:
+      - Spinach
+    estimated: false
+  - item: Chardonnay
+    quantity: 100
+    unit: ml
+    alternatives:
+      - Chicken stock
+  - item: Butter
+    quantity: 2
+    unit: tbsp
+
+steps:
+  - title: Sear one side
+    instruction: Pat the fish dry and season with salt and pepper. Heat oil in a steel skillet over
+      medium-high heat. Sear the fish undisturbed until golden and easy to release, then turn.
+    image: images/step-1.jpg
+    video_timestamp: 35
+  - title: Add the greens
+    instruction: Tuck scallions, garlic, tomatoes and pea shoots around the fillet.
+    image: images/step-2.jpg
+    video_timestamp: 44
+  - title: Poach gently
+    instruction: Pour the wine or chicken stock around the fish, add butter and cover. Lower the heat
+      and poach gently until the center reaches 63°C.
+    image: images/step-3.jpg
+    video_timestamp: 58
+  - title: Reduce the sauce
+    instruction: Lift out the fish and simmer the pan juices uncovered until glossy. Spoon the vegetables
+      and sauce over the fish.
+    image: images/step-4.jpg
+    video_timestamp: 99
+
+notes:
+  - Steel Pan Guy suggests onion or green onion, spinach in place of pea shoots and chicken stock
+    in place of Chardonnay.
+  - This adaptation uses a center temperature of 63°C and takes the fish out of the pan before reducing
+    the sauce.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

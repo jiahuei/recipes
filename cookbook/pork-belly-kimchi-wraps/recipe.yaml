@@ -1,0 +1,168 @@
+id: pork-belly-kimchi-wraps
+title: Apple-Braised Pork Belly Lettuce Wraps with Kimchi
+native_title: 韩式无水白切肉
+romanized_title: Han Shi Wu Shui Bai Qie Rou
+cuisine: Korean
+tags:
+  - pork
+  - pork-belly
+  - lettuce
+  - kimchi
+  - apple
+  - braised
+source:
+  author: qac1419
+  video: 018 - Pork Belly Lettuce Wraps with Kimchi - @qac1419.mp4
+  url: https://www.instagram.com/qac1419/reel/DfrRq_1zOPo/
+servings: 4
+time:
+  prep_minutes: 20
+  cook_minutes: 50
+  resting_minutes: 5
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Pork belly
+    quantity: 800
+    unit: g
+    preparation: Cut into thick strips
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Black pepper
+    quantity: 0.5
+    unit: tsp
+    preparation: Divided
+  - item: Apples
+    quantity: 2
+    unit: null
+    preparation: Cored and wedged
+  - item: Red onion
+    quantity: 1
+    unit: null
+    preparation: Thickly sliced
+  - item: Large scallions
+    quantity: 3
+    unit: null
+    preparation: Cut into lengths
+  - item: Garlic
+    quantity: 1
+    unit: head
+    preparation: Halved crosswise
+  - item: Ginger
+    quantity: 4
+    unit: slice
+  - item: Bay leaves
+    quantity: 2
+    unit: null
+  - item: Instant coffee powder
+    quantity: 0.5
+    unit: tsp
+  - item: Doenjang
+    quantity: 1
+    unit: tbsp
+    notes: Korean soybean paste
+  - item: Beer
+    quantity: 150
+    unit: ml
+  - item: Soy sauce
+    quantity: 2
+    unit: tbsp
+    group: Dip
+  - item: Chili flakes
+    quantity: 1
+    unit: tsp
+    group: Dip
+  - item: Sesame seeds
+    quantity: 1
+    unit: tsp
+    group: Dip
+  - item: Scallion
+    quantity: 1
+    unit: null
+    preparation: Chopped
+    group: Dip
+  - item: Leaf lettuce
+    quantity: 1
+    unit: head
+    preparation: Leaves separated and washed
+  - item: Kimchi
+    quantity: 1
+    unit: cup
+  - item: Garlic
+    quantity: 4
+    unit: clove
+    preparation: Thinly sliced
+    group: To serve
+description: Sear the pork belly before braising it over apples, onion and scallions with a splash
+  of beer. Tuck thin slices into lettuce with kimchi and garlic.
+detailed_description: |-
+  Allow about 20 minutes of prep, 50 minutes of cooking and 5 minutes of resting for four servings. Yield and amounts are estimates.
+
+  The title describes cooking without water. The cook adds beer and relies on juices from the fruit and vegetables. The covered 40 minutes is shown. The dip is left to taste, so the soy and chili mixture here is a suggestion.
+
+  Season 800 g pork belly cut into thick strips with salt to taste and ¼ teaspoon black pepper.
+
+  Core 2 apples and cut into wedges. Thickly slice 1 red onion, cut 3 large scallions into lengths and halve 1 head of garlic crosswise.
+
+  Heat a heavy pot over medium-high heat. Sear the pork in its own fat for about 8 minutes, turning until golden on both sides. Transfer to a plate.
+
+  Layer the apples, onion and scallions in the pot. Return the pork and add the halved garlic, 4 slices ginger, 2 bay leaves, another ¼ teaspoon black pepper, ½ teaspoon instant coffee powder, 1 tablespoon doenjang and 150 ml beer. Bring to a simmer, cover tightly and cook on low for 40 minutes or until tender and cooked through.
+
+  Meanwhile, stir 2 tablespoons soy sauce with 1 teaspoon each of chili flakes and sesame seeds and 1 chopped scallion. Separate and wash the leaves from 1 head of lettuce.
+
+  Rest the pork on a clean board for 5 minutes, then slice thinly across each strip. Set out 1 cup kimchi and 4 thinly sliced garlic cloves. Dip each slice of pork in the sauce and wrap in lettuce with kimchi and garlic.
+image: images/cover.jpg
+image_alt: A lettuce leaf holding pork belly, kimchi and sliced garlic.
+cover_timestamp: 58.4
+steps:
+  - title: Season the pork
+    instruction: Season 800 g pork belly cut into thick strips with salt to taste and ¼ teaspoon
+      black pepper.
+    image: images/step-1.jpg
+    image_alt: Coarse pepper scattered over thick strips of pork belly.
+    video_timestamp: 10.5
+  - title: Prepare the aromatics
+    instruction: Core 2 apples and cut into wedges. Thickly slice 1 red onion, cut 3 large scallions
+      into lengths and halve 1 head of garlic crosswise.
+    image: images/step-2.jpg
+    image_alt: A tray of apple wedges, onion, garlic and scallion lengths.
+    video_timestamp: 19.5
+  - title: Brown both sides
+    instruction: Heat a heavy pot over medium-high heat. Sear the pork in its own fat for about
+      8 minutes, turning until golden on both sides. Transfer to a plate.
+    image: images/step-3.jpg
+    image_alt: Tongs lifting a golden strip of pork belly from the pot.
+    video_timestamp: 29.6
+    duration_minutes: 8
+  - title: Braise over the apples
+    instruction: Layer the apples, onion and scallions in the pot. Return the pork and add the
+      halved garlic, 4 slices ginger, 2 bay leaves, another ¼ teaspoon black pepper, ½ teaspoon
+      instant coffee powder, 1 tablespoon doenjang and 150 ml beer. Bring to a simmer, cover tightly
+      and cook on low for 40 minutes or until tender and cooked through.
+    image: images/step-4.jpg
+    image_alt: Beer pouring over browned pork and aromatics.
+    video_timestamp: 35.6
+    duration_minutes: 40
+  - title: Mix a dip
+    instruction: Meanwhile, stir 2 tablespoons soy sauce with 1 teaspoon each of chili flakes
+      and sesame seeds and 1 chopped scallion. Separate and wash the leaves from 1 head of lettuce.
+    image: images/step-5.jpg
+    image_alt: A small bowl of dipping sauce speckled with chili and scallion.
+    video_timestamp: 40.5
+  - title: Slice and wrap
+    instruction: Rest the pork on a clean board for 5 minutes, then slice thinly across each strip.
+      Set out 1 cup kimchi and 4 thinly sliced garlic cloves. Dip each slice of pork in the sauce
+      and wrap in lettuce with kimchi and garlic.
+    image: images/step-6.jpg
+    image_alt: A knife cutting the pork belly into thin slices.
+    video_timestamp: 47.5
+    duration_minutes: 5
+notes:
+  - The title describes cooking without water. The cook adds beer and relies on juices from the
+    fruit and vegetables. The covered 40 minutes is shown. The dip is left to taste, so the soy
+    and chili mixture here is a suggestion.

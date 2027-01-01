@@ -1,0 +1,166 @@
+id: prawn-linguine-with-shell-stock
+title: Prawn Linguine with Shell Stock
+native_title: Linguine con i gamberoni
+romanized_title: null
+description: A quick stock made with prawn shells, carrot and celery gives the tomato sauce its
+  depth. The linguine finishes cooking directly in the broth.
+detailed_description: |-
+  For about two servings, plan on 15 minutes of prep and 40 minutes of cooking.
+  The quantities and overall times are estimates. The recording specifies a
+  30-minute stock and a 5-minute start for the pasta in boiling water.
+
+  Peel six large whole prawns and keep the heads and shells. Devein the tails.
+  Chop one onion, one celery stalk and one carrot. Separate the stems from some
+  parsley and chop the leaves. Set out 3 tablespoons of olive oil and three garlic
+  cloves to divide between the stock and the sauce.
+
+  In a saucepan, warm some of the oil and garlic with the parsley stems over
+  medium heat. Fry the heads and shells for a few minutes until fragrant. Stir in
+  the onion, celery and carrot, cook for a few minutes and season with salt and
+  black pepper. Add 600 ml of hot water and simmer for 30 minutes. Strain the
+  stock and keep it hot.
+
+  While the stock simmers, warm the remaining oil and garlic in a wide skillet
+  over medium heat. Sear the prawn tails, turn them once and add a splash of white
+  wine. Lift them out. Add 250 g of halved cherry tomatoes to the same skillet,
+  season with salt and pepper and cook until they soften and release their juices.
+
+  Boil 200 g of linguine in a pot of water for 5 minutes. Lift it into the
+  tomatoes and add hot stock a ladle at a time, tossing as it cooks. Stop when the
+  pasta is al dente and the sauce clings to it. Return the prawns and cook until
+  opaque. Fold in the chopped parsley and serve with the remaining sauce from the
+  pan.
+
+cuisine: Italian
+tags:
+  - pasta
+  - linguine
+  - seafood
+  - shrimp
+  - prawn
+  - udang
+  - tomato
+  - shell-stock
+
+source:
+  author: Sunshine Cooking
+  video: ScreenRecording_09-20-2026 12-14-21_1.MP4
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 15
+  cook_minutes: 40
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 29
+
+ingredients:
+  - item: Prawn
+    quantity: 6
+    unit: null
+    notes: Large, with heads and shells on
+
+  - item: Linguine
+    quantity: 200
+    unit: g
+
+  - item: Olive oil
+    quantity: 3
+    unit: tbsp
+    notes: Divide between stock and sauce
+
+  - item: Garlic
+    quantity: 3
+    unit: clove
+    notes: Divide between stock and sauce
+
+  - item: Parsley
+    quantity: null
+    unit: null
+    preparation: Separate stems and chop leaves
+
+  - item: Onion
+    quantity: 1
+    unit: null
+    preparation: Chopped
+    group: Stock
+
+  - item: Celery
+    quantity: 1
+    unit: stalk
+    preparation: Chopped
+    group: Stock
+
+  - item: Carrot
+    quantity: 1
+    unit: null
+    preparation: Chopped
+    group: Stock
+
+  - item: Water
+    quantity: 600
+    unit: ml
+    notes: Hot
+    group: Stock
+
+  - item: White wine
+    quantity: null
+    unit: null
+    notes: A splash for the prawns
+
+  - item: Cherry tomatoes
+    quantity: 250
+    unit: g
+    preparation: Halved
+
+  - item: Salt
+    quantity: null
+    unit: null
+
+  - item: Black pepper
+    quantity: null
+    unit: null
+
+steps:
+  - title: Peel the prawns
+    instruction: Peel the prawns and reserve the heads and shells. Devein the tails. In a saucepan,
+      warm some of the olive oil and garlic with the parsley stems. Fry the heads and shells for
+      a few minutes.
+    image: images/step-1.jpg
+    video_timestamp: 7
+
+  - title: Make the stock
+    instruction: Add the chopped onion, celery and carrot. Cook for a few minutes and season with
+      salt and pepper. Pour in hot water and simmer for 30 minutes. Strain and keep hot.
+    duration_minutes: 30
+    image: images/step-2.jpg
+    video_timestamp: 11
+
+  - title: Sear the prawns
+    instruction: While the stock simmers, warm the remaining olive oil and garlic in a skillet.
+      Sear the tails, turn once and add a splash of white wine. Remove the prawns and soften the
+      halved cherry tomatoes in the same pan. Season with salt and pepper.
+    image: images/step-3.jpg
+    video_timestamp: 17
+
+  - title: Finish the linguine
+    instruction: Boil linguine for 5 minutes, then transfer to the tomatoes. Ladle in stock as
+      needed until al dente. Return the prawns and cook until opaque. Finish with parsley.
+    image: images/step-4.jpg
+    video_timestamp: 28
+
+notes:
+  - Simmer the prawn stock for 30 minutes. Start the linguine in boiling water for 5 minutes and
+    finish it in the strained stock.
+  - Make the tomato sauce while the stock simmers to keep the cooking time near 40 minutes.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

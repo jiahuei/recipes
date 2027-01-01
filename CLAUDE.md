@@ -1,1 +1,1 @@
-Follow [AGENTS.md](AGENTS.md).
+Always read [AGENTS.md](AGENTS.md) for guidelines.

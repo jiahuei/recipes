@@ -1,0 +1,131 @@
+id: creamy-mushroom-soup
+title: Creamy Mushroom Soup
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - soup
+  - mushrooms
+  - cream
+  - parmesan
+description: >-
+  Brown the mushrooms with onion and leave the slices whole. A little flour thickens the broth
+  before cream, grated cheese and herbs go in.
+detailed_description: |-
+  For about 3 servings, allow 10 minutes for prep and 25 minutes for cooking. The clip gives no
+  visible measurements. Butter, the spice blend, flour, cream, Parmesan and parsley are
+  suggested matches for unlabeled ingredients.
+
+  Slice 350 g button mushrooms and dice 1 small onion. Melt 2 tbsp butter over medium heat in a
+  heavy pot. Stir in the onion and soften for about 4 minutes.
+
+  Add the mushrooms and cook over medium-high heat until the released liquid evaporates and the
+  slices brown, about 8 minutes. Season with salt, black pepper and ½ tsp each of garlic powder
+  and paprika.
+
+  Reduce the heat to medium. Stir in 2 tbsp all-purpose flour for 1 minute, then gradually stir
+  in 600 ml low-sodium broth, scraping up the browned bits. Simmer for 8 minutes, stirring
+  occasionally, until slightly thickened.
+
+  Lower the heat and stir in 150 ml cream and 2 tbsp grated Parmesan. Warm gently for 2 minutes
+  without boiling. Stir in 1 tbsp chopped parsley, adjust the seasoning and serve with toast if
+  desired.
+
+source:
+  author: ambarscooking__adventures
+  video: 007 - Creamy Mushroom Soup - @ambarscooking__adventures.mp4
+  url: https://www.instagram.com/ambarscooking__adventures/reel/DfXpRUIoXQd/
+servings: 3
+time:
+  prep_minutes: 10
+  cook_minutes: 25
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+ingredients:
+  - item: Button mushrooms
+    quantity: 350
+    unit: g
+  - item: Small onion
+    quantity: 1
+    unit: null
+  - item: Butter
+    quantity: 2
+    unit: tbsp
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Black pepper
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Garlic powder
+    quantity: 0.5
+    unit: tsp
+  - item: Paprika
+    quantity: 0.5
+    unit: tsp
+  - item: All-purpose flour
+    quantity: 2
+    unit: tbsp
+  - item: Low-sodium broth
+    quantity: 600
+    unit: ml
+  - item: Cream
+    quantity: 150
+    unit: ml
+  - item: Parmesan
+    quantity: 2
+    unit: tbsp
+    preparation: Grated
+  - item: Parsley
+    quantity: 1
+    unit: tbsp
+    preparation: Chopped
+  - item: Toast
+    quantity: null
+    unit: null
+    optional: true
+
+image: images/cover.jpg
+image_alt: Toast beside a bowl of mushroom soup sprinkled with herbs.
+cover_timestamp: 22.7
+steps:
+  - title: Soften the onion
+    instruction: Slice 350 g button mushrooms and dice 1 small onion. Melt 2 tbsp butter over medium
+      heat in a heavy pot. Stir in the onion and soften for about 4 minutes.
+    duration_minutes: 4
+    image: images/step-1.jpg
+    image_alt: Diced onion softening in melted butter.
+    video_timestamp: 10.3
+  - title: Brown the mushrooms
+    instruction: Add the mushrooms and cook over medium-high heat until the released liquid evaporates
+      and the slices brown, about 8 minutes. Season with salt, black pepper and ½ tsp each of garlic
+      powder and paprika.
+    duration_minutes: 8
+    image: images/step-2.jpg
+    image_alt: Ground seasonings scattered over browned mushrooms.
+    video_timestamp: 13.4
+  - title: Thicken the broth
+    instruction: Reduce the heat to medium. Stir in 2 tbsp all-purpose flour for 1 minute, then gradually
+      stir in 600 ml low-sodium broth, scraping up the browned bits. Simmer for 8 minutes, stirring
+      occasionally, until slightly thickened.
+    image: images/step-3.jpg
+    image_alt: Broth pouring over mushrooms and onion.
+    video_timestamp: 15.5
+  - title: Finish with cream
+    instruction: Lower the heat and stir in 150 ml cream and 2 tbsp grated Parmesan. Warm gently for
+      2 minutes without boiling. Stir in 1 tbsp chopped parsley, adjust the seasoning and serve with
+      toast if desired.
+    duration_minutes: 2
+    image: images/step-4.jpg
+    image_alt: Chopped green herbs being added to the pale soup.
+    video_timestamp: 20.5
+notes:
+  - The clip gives no visible measurements. Butter, the spice blend, flour, cream, Parmesan and parsley
+    are suggested matches for unlabeled ingredients.

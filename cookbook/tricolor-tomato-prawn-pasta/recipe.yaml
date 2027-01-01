@@ -1,0 +1,173 @@
+id: tricolor-tomato-prawn-pasta
+title: Tricolor Tomato Prawn Pasta
+native_title: null
+romanized_title: null
+description: Three colors of cherry tomatoes cook down with roasted prawn-head stock. A final
+  drizzle of oil brings the sauce together.
+detailed_description: |-
+  This adaptation makes about two servings. Allow roughly 15 minutes of prep and
+  30 minutes to cook. Adele uses three large prawns per person, a handful of
+  parsley, ½ cup of white wine and 1 cup of ice water. The remaining amounts and
+  overall times are estimates.
+
+  Remove the heads from six large prawns. Roast the heads in an air fryer on its
+  highest setting until crisp and fragrant. Separate the parsley stems and chop
+  the leaves. Divide three garlic cloves between the stock and the tomato sauce.
+  Put the roasted heads, some garlic and the parsley stems into a small saucepan.
+  Pour in the wine and ice water. Bring slowly to a boil, simmer briefly and
+  strain. Peel, devein and dice the tails.
+
+  Halve 300 g of red, yellow and black cherry tomatoes. Warm a little olive oil
+  and the remaining garlic in a wide skillet over low heat. Once fragrant, add the
+  tomatoes and a little salt. Cover and cook over medium-low heat for about 10
+  minutes, until soft and juicy. Add the strained stock and simmer uncovered until
+  the sauce thickens. Season with black pepper and, if available, a pinch of maqaw
+  pepper.
+
+  Meanwhile, boil 200 g of linguine in water seasoned with coarse sea salt,
+  stopping about 3 minutes short of the package time. Reserve some cooking water.
+  Stir the diced prawns and parsley leaves into the thickened sauce, then add the
+  linguine. Toss constantly, adding the reserved water in small splashes until the
+  prawns are opaque and the pasta is al dente. Drizzle with olive oil and toss
+  again. Divide between plates and spoon over the sauce left in the pan.
+
+cuisine: Italian
+tags:
+  - pasta
+  - linguine
+  - seafood
+  - shrimp
+  - prawn
+  - udang
+  - tomato
+  - air-fryer
+
+source:
+  author: Adele
+  video: ScreenRecording_09-21-2026 00-44-28_1.mov
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 15
+  cook_minutes: 30
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 1
+
+ingredients:
+  - item: Prawn
+    quantity: 6
+    unit: null
+    notes: Large, head on, three per person
+    estimated: false
+
+  - item: Linguine
+    quantity: 200
+    unit: g
+
+  - item: Garlic
+    quantity: 3
+    unit: clove
+    notes: Divide between stock and sauce
+
+  - item: Parsley
+    quantity: 1
+    unit: handful
+    preparation: Separate the stems and chop the leaves
+    estimated: false
+
+  - item: White wine
+    quantity: 0.5
+    unit: cup
+    estimated: false
+
+  - item: Water
+    quantity: 1
+    unit: cup
+    notes: Ice cold
+    estimated: false
+
+  - item: Cherry tomatoes
+    quantity: 300
+    unit: g
+    preparation: Halved
+    variety: Red, yellow and black
+
+  - item: Olive oil
+    quantity: null
+    unit: null
+    notes: For the pan and to finish
+
+  - item: Coarse sea salt
+    quantity: null
+    unit: null
+
+  - item: Black pepper
+    quantity: null
+    unit: null
+
+  - item: Maqaw pepper
+    quantity: 1
+    unit: pinch
+    optional: true
+    notes: Taiwanese mountain pepper
+
+  - item: Pasta cooking water
+    quantity: null
+    unit: null
+    notes: Reserve some to finish the sauce
+
+steps:
+  - title: Make roasted prawn stock
+    instruction: Separate the heads and roast in an air fryer at its highest setting until crisp
+      and fragrant. Put in a saucepan with some garlic, parsley stems, wine and ice water. Bring
+      slowly to a boil, simmer briefly and strain. Peel, devein and dice the tails.
+    image: images/step-1.jpg
+    video_timestamp: 21
+
+  - title: Soften the tomatoes
+    instruction: Warm olive oil and the remaining garlic over low heat. Add halved tomatoes and
+      a little salt. Cover and cook over medium-low heat for about 10 minutes, until soft and
+      juicy.
+    duration_minutes: 10
+    image: images/step-2.jpg
+    video_timestamp: 41
+
+  - title: Concentrate the sauce
+    instruction: Pour in the strained stock. Simmer uncovered until reduced and season with black
+      pepper and optional maqaw. Meanwhile, boil linguine in salted water for about 3 minutes
+      less than directed. Reserve some cooking water.
+    image: images/step-3.jpg
+    video_timestamp: 55
+
+  - title: Add the diced prawns
+    instruction: Once the sauce thickens, stir in the diced prawn meat and chopped parsley.
+    image: images/step-4.jpg
+    video_timestamp: 61
+
+  - title: Finish in the skillet
+    instruction: Add the linguine and toss, splashing in pasta water a little at a time until
+      al dente and the prawns are opaque. Drizzle with olive oil and toss once more. Spoon the
+      remaining sauce over the plated linguine.
+    duration_minutes: 3
+    image: images/step-5.jpg
+    video_timestamp: 71
+
+notes:
+  - The cook uses three prawns per person, red, yellow and black cherry tomatoes, and Taiwanese
+    maqaw pepper. The pepper is optional in this adaptation.
+  - The recording calls for pasta cooked about 70% of the way. Starting the skillet finish about
+    3 minutes before the package time is a guide.
+  - Roast the prawn heads until fragrant and crisp. The recording specifies the highest air fryer
+    setting without an exact temperature or time.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

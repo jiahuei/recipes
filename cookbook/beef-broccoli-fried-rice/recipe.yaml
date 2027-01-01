@@ -1,0 +1,186 @@
+id: beef-broccoli-fried-rice
+title: Beef and Broccoli Fried Rice
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - rice
+  - fried-rice
+  - beef
+  - broccoli
+  - stir-fry
+source:
+  author: geniuseatss
+  video: 016 - Beef and Broccoli Fried Rice - @geniuseatss.mp4
+  url: https://www.instagram.com/geniuseatss/reel/DgBIBFZzcAh/
+servings: 4
+time:
+  prep_minutes: 10
+  cook_minutes: 10
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Steak
+    quantity: 450
+    unit: g
+    estimated: false
+    preparation: Thinly sliced across the grain
+  - item: Soy sauce
+    quantity: 1
+    unit: tbsp
+    estimated: false
+    group: Beef
+  - item: Sesame oil
+    quantity: 1
+    unit: tsp
+    estimated: false
+    group: Beef
+  - item: Chinese cooking wine
+    quantity: 1
+    unit: tsp
+    estimated: false
+    group: Beef
+  - item: Baking soda
+    quantity: 0.5
+    unit: tsp
+    estimated: false
+    group: Beef
+  - item: Salt
+    quantity: 0.5
+    unit: tsp
+    estimated: false
+    group: Beef
+  - item: Pepper
+    quantity: 0.5
+    unit: tsp
+    estimated: false
+    group: Beef
+  - item: Cornstarch
+    quantity: 1
+    unit: tbsp
+    estimated: false
+    group: Beef
+  - item: Neutral oil
+    quantity: 1
+    unit: tbsp
+    estimated: false
+    group: Beef
+  - item: Neutral oil
+    quantity: 2
+    unit: tbsp
+    group: Rice
+  - item: Garlic
+    quantity: 3
+    unit: clove
+    preparation: Minced
+  - item: Shallot
+    quantity: 1
+    unit: null
+    preparation: Minced
+  - item: Broccoli
+    quantity: 200
+    unit: g
+    preparation: Cut into small florets
+  - item: Cooked rice
+    quantity: 3
+    unit: cup
+    preparation: Chilled
+  - item: Soy sauce
+    quantity: 1
+    unit: tbsp
+    group: Rice
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+    group: Rice
+  - item: Dark soy sauce
+    quantity: 1
+    unit: tsp
+    group: Rice
+  - item: Sesame oil
+    quantity: 1
+    unit: tsp
+    group: Rice
+  - item: White pepper
+    quantity: 0.25
+    unit: tsp
+    group: Rice
+  - item: Chili oil
+    quantity: 1
+    unit: tbsp
+    group: Rice
+  - item: Sesame seeds
+    quantity: 1
+    unit: tsp
+  - item: Chili powder
+    quantity: 0.25
+    unit: tsp
+  - item: Garlic flakes
+    quantity: 1
+    unit: tbsp
+description: A quick sear keeps the thin steak slices tender. Chili oil and dark soy sauce turn
+  the rice a deep reddish brown.
+detailed_description: |-
+  For about four servings, allow 10 minutes to prepare and 10 minutes to cook, starting with chilled cooked rice.
+
+  The steak weight and its seasonings come from the captions. The other quantities, yield and split of the stated 20 minutes are estimates.
+
+  Slice 450 g steak thinly across the grain. Toss with 1 tablespoon soy sauce, 1 teaspoon each of sesame oil and Chinese cooking wine, ½ teaspoon each of baking soda, salt and pepper, and 1 tablespoon each of cornstarch and neutral oil.
+
+  Heat 1 tablespoon neutral oil in a wide skillet over high heat. Stir-fry the steak until browned outside and still slightly pink inside, about 3 minutes. Set aside while you fry the rice.
+
+  Heat 1 tablespoon neutral oil in a wok over medium-high heat. Fry 3 minced garlic cloves and 1 minced shallot until fragrant, then toss in 200 g small broccoli florets. Cook until bright green and crisp-tender, about 3 minutes.
+
+  Break up 3 cups chilled cooked rice in the wok. Add 1 tablespoon each of soy sauce and oyster sauce, 1 teaspoon each of dark soy sauce and sesame oil, ¼ teaspoon white pepper and 1 tablespoon chili oil. Stir-fry over high heat for 2 minutes until evenly colored.
+
+  Toss the steak back in for about 2 minutes until cooked through and the rice is steaming hot throughout. Finish with 1 teaspoon sesame seeds, ¼ teaspoon chili powder and 1 tablespoon garlic flakes.
+image: images/cover.jpg
+image_alt: Sesame seeds on beef fried rice with green broccoli florets.
+cover_timestamp: 32.5
+steps:
+  - title: Coat the steak
+    instruction: Slice 450 g steak thinly across the grain. Toss with 1 tablespoon soy sauce,
+      1 teaspoon each of sesame oil and Chinese cooking wine, ½ teaspoon each of baking soda,
+      salt and pepper, and 1 tablespoon each of cornstarch and neutral oil.
+    image: images/step-1.jpg
+    image_alt: Cornstarch sprinkled over sliced raw steak.
+    video_timestamp: 8.5
+  - title: Sear briefly
+    instruction: Heat 1 tablespoon neutral oil in a wide skillet over high heat. Stir-fry the
+      steak until browned outside and still slightly pink inside, about 3 minutes. Set aside while
+      you fry the rice.
+    image: images/step-2.jpg
+    image_alt: Thin beef strips browning in a skillet.
+    video_timestamp: 12.5
+    duration_minutes: 3
+  - title: Stir-fry the vegetables
+    instruction: Heat 1 tablespoon neutral oil in a wok over medium-high heat. Fry 3 minced garlic
+      cloves and 1 minced shallot until fragrant, then toss in 200 g small broccoli florets. Cook
+      until bright green and crisp-tender, about 3 minutes.
+    image: images/step-3.jpg
+    image_alt: Bright broccoli florets tossed with minced shallot.
+    video_timestamp: 18.5
+    duration_minutes: 3
+  - title: Season the rice
+    instruction: Break up 3 cups chilled cooked rice in the wok. Add 1 tablespoon each of soy
+      sauce and oyster sauce, 1 teaspoon each of dark soy sauce and sesame oil, ¼ teaspoon white
+      pepper and 1 tablespoon chili oil. Stir-fry over high heat for 2 minutes until evenly colored.
+    image: images/step-4.jpg
+    image_alt: Chili oil spooned onto rice, soy sauce and broccoli.
+    video_timestamp: 25.5
+    duration_minutes: 2
+  - title: Return the beef
+    instruction: Toss the steak back in for about 2 minutes until cooked through and the rice
+      is steaming hot throughout. Finish with 1 teaspoon sesame seeds, ¼ teaspoon chili powder
+      and 1 tablespoon garlic flakes.
+    image: images/step-5.jpg
+    image_alt: Seared steak tipped back into the wok of seasoned rice.
+    video_timestamp: 29.5
+    duration_minutes: 2
+notes:
+  - The steak weight and its seasonings come from the captions. The other quantities, yield and
+    split of the stated 20 minutes are estimates.

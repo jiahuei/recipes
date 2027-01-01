@@ -1,0 +1,124 @@
+id: miso-soup-with-homemade-dashi
+title: Miso Soup with Homemade Dashi, Tofu and Wakame
+native_title: 傳統味噌湯
+romanized_title: Chuan Tong Wei Ceng Tang
+cuisine: Japanese
+tags:
+  - soup
+  - miso
+  - tofu
+  - tauhu
+  - kombu
+  - seaweed
+  - dashi
+description: >-
+  Kombu and a brief infusion of bonito flakes make the dashi for this tofu and wakame soup. A
+  small sieve helps dissolve the miso evenly.
+detailed_description: |-
+  For about 4 servings, allow 10 minutes for prep and 15 minutes for cooking. Allow another 30
+  minutes for soaking. The 30-minute kombu soak, 10-minute wakame soak and 1-minute bonito
+  infusion come from the reel. Quantities are estimates. The two soaks can overlap.
+
+  Put 10 g dried kombu in a saucepan with 1 litre cold water. Leave the white coating on the
+  kelp for flavor. Soak for at least 30 minutes.
+
+  While the kombu soaks, cover 3 g dried wakame with cool water in a separate bowl for 10
+  minutes. Snip into bite-size pieces and drain.
+
+  Heat the kombu and its soaking water over medium heat. Lift out the kelp just before the water
+  boils, when small bubbles gather around the edge.
+
+  Take the pan off the heat, add 20 g bonito flakes and steep for 1 minute. Strain through a
+  fine sieve and return the clear dashi to the pan.
+
+  Bring the dashi back to a gentle simmer. Cut 300 g soft tofu into cubes and slide them in with
+  the drained wakame. Heat until hot throughout, about 2 minutes.
+
+  Turn off the heat. Dip a small sieve into the broth and stir 3 tbsp white miso through it a
+  spoonful at a time, tasting as you go. Serve with 2 finely sliced scallions.
+
+source:
+  author: jasmine_cozyhome
+  video: 003 - Miso Soup with Homemade Dashi, Tofu and Wakame - @jasmine_cozyhome.mp4
+  url: https://www.instagram.com/jasmine_cozyhome/reel/Dcz6ZgnsuWz/
+servings: 4
+time:
+  prep_minutes: 10
+  cook_minutes: 15
+  resting_minutes: 30
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+ingredients:
+  - item: Dried kombu
+    quantity: 10
+    unit: g
+  - item: Water
+    quantity: 1
+    unit: l
+  - item: Dried wakame
+    quantity: 3
+    unit: g
+  - item: Bonito flakes
+    quantity: 20
+    unit: g
+  - item: Soft tofu
+    quantity: 300
+    unit: g
+  - item: White miso
+    quantity: 3
+    unit: tbsp
+  - item: Scallions
+    quantity: 2
+    unit: null
+
+image: images/cover.jpg
+image_alt: A ladle of pale miso broth with soft tofu and wakame.
+cover_timestamp: 35.5
+steps:
+  - title: Soak the kombu
+    instruction: Put 10 g dried kombu in a saucepan with 1 litre cold water. Leave the white coating
+      on the kelp for flavor. Soak for at least 30 minutes.
+    duration_minutes: 30
+    image: images/step-1.jpg
+    image_alt: Water poured over a square of kombu.
+    video_timestamp: 7.6
+  - title: Prepare the wakame
+    instruction: While the kombu soaks, cover 3 g dried wakame with cool water in a separate bowl
+      for 10 minutes. Snip into bite-size pieces and drain.
+    duration_minutes: 10
+    image: images/step-2.jpg
+    image_alt: Green wakame being snipped in a bowl.
+    video_timestamp: 23.6
+  - title: Heat the stock
+    instruction: Heat the kombu and its soaking water over medium heat. Lift out the kelp just before
+      the water boils, when small bubbles gather around the edge.
+    image: images/step-3.jpg
+    image_alt: Chopsticks lifting softened kombu from the hot water.
+    video_timestamp: 10.5
+  - title: Steep the bonito
+    instruction: Take the pan off the heat, add 20 g bonito flakes and steep for 1 minute. Strain
+      through a fine sieve and return the clear dashi to the pan.
+    duration_minutes: 1
+    image: images/step-4.jpg
+    image_alt: Thin bonito shavings falling into the pot.
+    video_timestamp: 15.5
+  - title: Warm the tofu
+    instruction: Bring the dashi back to a gentle simmer. Cut 300 g soft tofu into cubes and slide
+      them in with the drained wakame. Heat until hot throughout, about 2 minutes.
+    duration_minutes: 2
+    image: images/step-5.jpg
+    image_alt: Cubes of tofu and wakame in clear dashi.
+    video_timestamp: 30.5
+  - title: Dissolve the miso
+    instruction: Turn off the heat. Dip a small sieve into the broth and stir 3 tbsp white miso through
+      it a spoonful at a time, tasting as you go. Serve with 2 finely sliced scallions.
+    image: images/step-6.jpg
+    image_alt: White miso pressed through a small mesh strainer.
+    video_timestamp: 33.5
+notes:
+  - The 30-minute kombu soak, 10-minute wakame soak and 1-minute bonito infusion come from the reel.
+    Quantities are estimates. The two soaks can overlap.

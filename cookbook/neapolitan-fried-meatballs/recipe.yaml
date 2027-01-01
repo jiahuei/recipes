@@ -1,0 +1,181 @@
+id: neapolitan-fried-meatballs
+title: Neapolitan Fried Meatballs
+native_title: null
+romanized_title: null
+description: Soaked bread keeps the centers soft. A thin coating of flour helps the meatballs
+  hold their shape as they fry.
+detailed_description: |-
+  Allow about 25 minutes to prepare enough meatballs for four people. Add 10
+  minutes for the coating to rest and 6–7 minutes to fry each batch. The yield and
+  prep time are estimates. Adele uses a 577 g pack of mixed ground pork and beef.
+
+  Soak one small bread roll in a bowl of water for 3–5 minutes until soft
+  throughout. Squeeze out the excess water and tear the bread into small pieces.
+  Mince half an onion and one garlic clove. Finely chop a handful of fresh basil
+  or parsley.
+
+  In a large bowl, combine the ground meat with the onion, garlic, herbs, 2
+  tablespoons of grated hard cheese, one egg, a little olive oil, a slightly
+  heaped teaspoon of salt, black pepper and a pinch of sugar. The cook adds ½
+  teaspoon of chicken bouillon powder, which you can leave out. Add the bread and
+  work the mixture with your hands until it feels springy and holds together.
+
+  Roll portions of about 40 g into balls. Dust each lightly with flour and leave
+  for 10 minutes so the coating absorbs some moisture and holds the shape of the
+  soft mixture. Heat frying oil in a deep pot to 170–180°C.
+
+  Lower the meatballs into the oil in batches. Leave them alone for the first 30
+  seconds so the crust sets, then turn them occasionally. Fry for about 6–7
+  minutes per batch, until evenly golden and 71°C in the center. Lift out with a
+  slotted spoon, drain and serve hot.
+
+cuisine: Italian
+tags:
+  - meatballs
+  - pork
+  - beef
+  - fried
+
+source:
+  author: Adele
+  video: ScreenRecording_10-02-2026 01-07-20_1.MP4
+  url: null
+
+servings: 4
+time:
+  prep_minutes: 25
+  cook_minutes: 7
+  resting_minutes: 10
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 71
+
+ingredients:
+  - item: Bread roll
+    quantity: 1
+    unit: null
+    notes: Small
+    estimated: false
+
+  - item: Water
+    quantity: null
+    unit: null
+    notes: Enough to soak the bread
+
+  - item: Mixed ground meat
+    quantity: 577
+    unit: g
+    variety: Pork and beef
+    notes: One pack, total weight
+    estimated: false
+
+  - item: Onion
+    quantity: 0.5
+    unit: null
+    preparation: Minced
+    estimated: false
+
+  - item: Garlic
+    quantity: 1
+    unit: clove
+    preparation: Minced
+    estimated: false
+
+  - item: Fresh basil
+    quantity: 1
+    unit: handful
+    preparation: Finely chopped
+    alternatives:
+      - Parsley
+    estimated: false
+
+  - item: Hard cheese
+    quantity: 2
+    unit: tbsp
+    preparation: Grated
+    estimated: false
+
+  - item: Egg
+    quantity: 1
+    unit: null
+    estimated: false
+
+  - item: Olive oil
+    quantity: null
+    unit: null
+    notes: A little for the mixture
+
+  - item: Salt
+    quantity: 1
+    unit: tsp
+    notes: Use a slightly heaped spoonful
+    estimated: false
+
+  - item: Black pepper
+    quantity: null
+    unit: null
+
+  - item: Sugar
+    quantity: 1
+    unit: pinch
+
+  - item: Chicken bouillon powder
+    quantity: 0.5
+    unit: tsp
+    optional: true
+    estimated: false
+
+  - item: Flour
+    quantity: null
+    unit: null
+    notes: For coating
+
+  - item: Frying oil
+    quantity: null
+    unit: null
+    notes: For deep frying
+
+steps:
+  - title: Soak the bread
+    instruction: Cover the roll with water for 3–5 minutes. Squeeze out the excess and tear it
+      into small pieces.
+    duration_minutes: 5
+    image: images/step-1.jpg
+    video_timestamp: 9
+
+  - title: Mix until springy
+    instruction: Combine the meat, onion, garlic, herbs, cheese, egg, olive oil, salt, pepper,
+      sugar, optional bouillon and soaked bread. Work with your hands until the mixture turns
+      springy and holds together.
+    image: images/step-2.jpg
+    video_timestamp: 40
+
+  - title: Shape and rest
+    instruction: Roll into balls of about 40 g each. Coat lightly in flour and rest for 10 minutes
+      while heating the frying oil.
+    duration_minutes: 10
+    image: images/step-3.jpg
+    video_timestamp: 54
+
+  - title: Fry in batches
+    instruction: Heat the oil to 170–180°C. Lower in a few meatballs at a time and leave undisturbed
+      for the first 30 seconds. Turn occasionally and fry for about 6–7 minutes per batch, until
+      golden and 71°C inside. Drain and serve hot.
+    duration_minutes: 7
+    image: images/step-4.jpg
+    video_timestamp: 66
+
+notes:
+  - The package label shows 577 g of mixed ground pork and beef. The cook portions the mixture
+    into balls of about 40 g.
+  - Allow 6–7 minutes of frying time for each batch. The 10-minute rest helps the flour stick.
+  - Adele adds chicken bouillon powder. This version makes it optional.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

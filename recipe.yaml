@@ -1,0 +1,180 @@
+id: tomato-beef-soup
+title: Tomato Beef Soup
+native_title: 罗宋汤
+romanized_title: Luo Song Tang
+description: >-
+  Beef braises in the juices of tomatoes and cabbage, making a rich
+  broth without added water or stock.
+detailed_description: |-
+  This soup makes about four servings. Allow roughly 20 minutes for prep and
+  two hours for cooking. The quantities and times are estimates. Emily Wang's
+  video shows her grandmother's method. Beef chuck and neutral oil are
+  suggestions for this version.
+
+  Cut 450 g of beef chuck into 1-inch cubes. Roughly chop one onion, cut two
+  ripe tomatoes into wedges, slice one carrot into rounds and slice two
+  celery stalks. Roughly chop one small head of green cabbage and divide it
+  into two portions. Peel one large potato and cut it into 1-inch chunks.
+
+  Heat 1 tablespoon of neutral oil in a large, heavy pot over medium-high
+  heat. Brown the beef in batches and transfer it to a bowl, leaving the
+  drippings in the pot. Reduce the heat to medium. Melt 1 tablespoon of butter
+  in the drippings and cook the onion until translucent, scraping up the
+  browned bits as you stir.
+
+  Pour in a 794 g can of whole peeled San Marzano tomatoes with all their
+  juices. Add the fresh tomatoes, carrot and celery. Spread half the cabbage
+  over them, then return the beef and any juices from the bowl. Season with
+  salt. Keep the vegetables underneath the beef so they release their juices
+  first. Cover the pot and reduce the heat to low. The liquid will rise
+  around the beef as the vegetables soften. Simmer gently, covered, for
+  about 90 minutes, until the beef is nearly tender.
+
+  Add the potato now so the chunks hold their shape. Top with the remaining
+  cabbage and grind black pepper over it. Cover and simmer for another
+  20–25 minutes, until a fork slides easily into both the potato and the
+  beef. Taste, adjust the salt and pepper and ladle into bowls.
+
+cuisine: Chinese
+tags:
+  - soup
+  - beef
+  - tomato
+  - cabbage
+  - one-pot
+
+source:
+  author: Emily Wang
+  video: "ScreenRecording_09-16-2026 00-54-28_1.MP4"
+  url: null
+
+servings: 4
+time:
+  prep_minutes: 20
+  cook_minutes: 120
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: recipe-images/tomato-beef-soup.jpg
+cover_timestamp: 33.7
+image_alt: A ladle of finished tomato beef soup with beef, potato, celery and cabbage.
+
+ingredients:
+  - item: Neutral oil
+    quantity: 1
+    unit: tbsp
+    notes: For browning
+
+  - item: Beef chuck
+    quantity: 450
+    unit: g
+    preparation: Cut into 1-inch cubes
+    notes: About 1 lb
+
+  - item: Butter
+    quantity: 1
+    unit: tbsp
+
+  - item: Onion
+    quantity: 1
+    unit: null
+    preparation: Roughly chopped
+
+  - item: Whole peeled tomatoes
+    quantity: 794
+    unit: g
+    variety: San Marzano
+    notes: Use one 28 oz can with its juices
+
+  - item: Tomato
+    quantity: 2
+    unit: null
+    preparation: Cut into wedges
+    notes: Use ripe tomatoes
+
+  - item: Carrot
+    quantity: 1
+    unit: null
+    preparation: Sliced into rounds
+
+  - item: Celery
+    quantity: 2
+    unit: stalk
+    preparation: Sliced
+
+  - item: Green cabbage
+    quantity: 1
+    unit: head
+    preparation: Roughly chopped and divided in half
+    notes: Use a small head
+
+  - item: Potato
+    quantity: 1
+    unit: null
+    preparation: Peeled and cut into 1-inch chunks
+    notes: Use a large potato
+
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+
+  - item: Black pepper
+    quantity: null
+    unit: null
+    notes: To taste
+
+steps:
+  - title: Brown the beef
+    instruction: >-
+      Heat oil in a large, heavy pot over medium-high heat. Brown the beef
+      in batches. Transfer to a bowl and leave the drippings in the pot.
+    image: recipe-images/brown-beef.jpg
+    image_alt: Beef cubes browning in the pot, with juices collecting around them.
+    video_timestamp: 15.54
+
+  - title: Soften the onion
+    instruction: >-
+      Reduce the heat to medium. Melt butter in the drippings and cook
+      the onion until translucent, scraping up the browned bits.
+    image: recipe-images/soften-onion.jpg
+    image_alt: Onion pieces turning translucent in the butter and beef drippings.
+    video_timestamp: 17.79
+
+  - title: Layer the vegetables and beef
+    instruction: >-
+      Pour in the canned tomatoes with their juices. Add fresh tomatoes,
+      carrot, celery and half the cabbage. Set the beef and its juices
+      on top and season with salt.
+    image: recipe-images/layer-beef.jpg
+    image_alt: Browned beef spread over the first layer of chopped cabbage.
+    video_timestamp: 24.65
+
+  - title: Braise in the vegetable juices
+    instruction: >-
+      Cover, reduce the heat to low and simmer gently for about 90 minutes,
+      until the beef is nearly tender.
+    duration_minutes: 90
+    image: recipe-images/braise.jpg
+    image_alt: Beef and softened vegetables surrounded by the red tomato broth.
+    video_timestamp: 27.16
+
+  - title: Finish with potatoes and cabbage
+    instruction: >-
+      Add the potato, remaining cabbage and black pepper. Cover and simmer
+      for 20–25 minutes until the potato is soft and the beef is fork-tender.
+      Adjust salt and pepper and ladle into bowls.
+    duration_minutes: 25
+    image: recipe-images/potatoes.jpg
+    image_alt: Freshly added potato chunks and cabbage in the simmering soup.
+    video_timestamp: 28.10
+
+notes:
+  - The tomatoes and cabbage provide the broth. Leave out water and stock.
+  - Beef chuck and neutral oil are suggestions for this adaptation of Emily Wang’s grandmother’s soup.
+  - Adding the potato late helps the chunks hold their shape.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true

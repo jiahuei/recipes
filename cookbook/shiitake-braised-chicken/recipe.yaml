@@ -1,0 +1,132 @@
+id: shiitake-braised-chicken
+title: Cantonese Braised Chicken with Shiitake Mushrooms
+native_title: 冬菇炆雞
+romanized_title: Dung Gu Man Gai
+cuisine: Cantonese
+tags:
+  - chicken
+  - mushrooms
+  - shiitake
+  - ginger
+  - braised
+source:
+  author: sophiawiths_
+  video: 020 - Braised Chicken with Shiitake Mushrooms - @sophiawiths_.mp4
+  url: https://www.instagram.com/sophiawiths_/reel/DcRLxLozBB0/
+servings: 4
+time:
+  prep_minutes: 15
+  cook_minutes: 45
+  resting_minutes: 30
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Dried shiitake mushrooms
+    quantity: 12
+    unit: null
+  - item: Chicken thighs
+    quantity: 800
+    unit: g
+    preparation: Cut into small bone-in pieces
+  - item: Light soy sauce
+    quantity: 1
+    unit: tbsp
+    group: Chicken
+  - item: Neutral oil
+    quantity: 1
+    unit: tbsp
+  - item: Rice wine
+    quantity: 1
+    unit: tbsp
+  - item: Ginger
+    quantity: 5
+    unit: slice
+  - item: Garlic
+    quantity: 4
+    unit: clove
+    preparation: Peeled
+  - item: Light soy sauce
+    quantity: 1
+    unit: tbsp
+    group: Braise
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: A pinch
+  - item: Rock sugar
+    quantity: 1
+    unit: tsp
+    preparation: Crushed
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+  - item: Hot water
+    quantity: 300
+    unit: ml
+  - item: Dark soy sauce
+    quantity: 1
+    unit: tsp
+description: Soaked shiitakes simmer with golden chicken, ginger and garlic. A final splash of
+  dark soy sauce deepens the color as the braising liquid reduces.
+detailed_description: |-
+  For about four servings, allow 30 minutes to soak the mushrooms, 15 minutes of prep and 45 minutes to cook. Quantities are estimates.
+
+  The reel starts with seasoned chicken and soaked mushrooms. The initial soy seasoning and soaking time are suggestions. The 30-minute simmer comes from the captions.
+
+  Soak 12 dried shiitakes in warm water until pliable, about 30 minutes. Drain and trim off the stems. Toss 800 g small bone-in chicken thigh pieces with 1 tablespoon light soy sauce. Heat 1 tablespoon neutral oil over medium-high heat in a deep skillet and add the chicken.
+
+  Sear the chicken until golden, turning for about 7 minutes. Splash in 1 tablespoon rice wine. Push the chicken aside and fry 5 slices of ginger and 4 peeled garlic cloves in the cleared space until fragrant.
+
+  Toss in the mushrooms with 1 tablespoon light soy sauce, a pinch of salt, 1 teaspoon crushed rock sugar and 1 tablespoon oyster sauce. Stir until evenly coated.
+
+  Pour in about 300 ml hot water, enough to come partway up the chicken. Bring to a simmer, cover and lower the heat. Cook gently for 30 minutes until the mushrooms are tender and the chicken reaches 74°C away from the bone.
+
+  Uncover and stir in 1 teaspoon dark soy sauce for color. Raise the heat to medium-high and toss for about 5 minutes until the sauce glazes the chicken. Transfer to a plate and serve.
+image: images/cover.jpg
+image_alt: Glossy brown chicken and whole shiitake caps on a white plate.
+cover_timestamp: 45.5
+steps:
+  - title: Prepare the mushrooms and chicken
+    instruction: Soak 12 dried shiitakes in warm water until pliable, about 30 minutes. Drain
+      and trim off the stems. Toss 800 g small bone-in chicken thigh pieces with 1 tablespoon
+      light soy sauce. Heat 1 tablespoon neutral oil over medium-high heat in a deep skillet and
+      add the chicken.
+    image: images/step-1.jpg
+    image_alt: Seasoned chicken pieces sliding into a deep skillet.
+    video_timestamp: 5.5
+    duration_minutes: 30
+  - title: Brown and add aromatics
+    instruction: Sear the chicken until golden, turning for about 7 minutes. Splash in 1 tablespoon
+      rice wine. Push the chicken aside and fry 5 slices of ginger and 4 peeled garlic cloves
+      in the cleared space until fragrant.
+    image: images/step-2.jpg
+    image_alt: Ginger slices and whole garlic cloves beside seared chicken.
+    video_timestamp: 15.5
+  - title: Season the braise
+    instruction: Toss in the mushrooms with 1 tablespoon light soy sauce, a pinch of salt, 1 teaspoon
+      crushed rock sugar and 1 tablespoon oyster sauce. Stir until evenly coated.
+    image: images/step-3.jpg
+    image_alt: Light soy sauce pouring over shiitakes and chicken.
+    video_timestamp: 18.5
+  - title: Cover and simmer
+    instruction: Pour in about 300 ml hot water, enough to come partway up the chicken. Bring
+      to a simmer, cover and lower the heat. Cook gently for 30 minutes until the mushrooms are
+      tender and the chicken reaches 74°C away from the bone.
+    image: images/step-4.jpg
+    image_alt: Hot water pouring into the skillet of browned chicken.
+    video_timestamp: 28.5
+    duration_minutes: 30
+  - title: Reduce the sauce
+    instruction: Uncover and stir in 1 teaspoon dark soy sauce for color. Raise the heat to medium-high
+      and toss for about 5 minutes until the sauce glazes the chicken. Transfer to a plate and
+      serve.
+    image: images/step-5.jpg
+    image_alt: Chicken and mushrooms tossed in the reduced brown sauce.
+    video_timestamp: 37.5
+    duration_minutes: 5
+notes:
+  - The reel starts with seasoned chicken and soaked mushrooms. The initial soy seasoning and
+    soaking time are suggestions. The 30-minute simmer comes from the captions.

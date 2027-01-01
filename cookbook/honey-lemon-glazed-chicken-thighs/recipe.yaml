@@ -1,0 +1,187 @@
+id: honey-lemon-glazed-chicken-thighs
+title: Honey-Lemon Glazed Chicken Thighs
+native_title: null
+romanized_title: null
+description: >-
+  Pan-fry boneless chicken thighs until the skin is golden, then spoon a glossy
+  honey and fresh lemon glaze over them. Scallions and sesame seeds finish the dish.
+detailed_description: |-
+  The reel shows four chicken thighs and gives a total time of 20 minutes.
+  For about four servings, allow roughly 7 minutes for prep and 13 minutes at
+  the stove. The split between prep and cooking, the yield and the seasoning
+  and glaze amounts are estimates.
+
+  Put 4 boneless, skin-on chicken thighs in a bowl. Add 2 tablespoons soy
+  sauce, 1 tablespoon oyster sauce, 1 teaspoon garlic powder, ¼ teaspoon black
+  pepper and 2 teaspoons cornstarch. Toss until both sides are evenly coated.
+
+  Finely grate the zest of 1 lemon into a separate bowl, then squeeze in its
+  juice. Whisk in 2 tablespoons honey, a pinch of salt and 1 teaspoon
+  cornstarch until smooth. Mixing the starch into the cool juice keeps it
+  from clumping when it hits the hot pan.
+
+  Heat a wide nonstick skillet over medium heat. Lay the thighs skin side
+  down in a single layer. Fry for about 5 minutes on each side, until the
+  skin is golden brown and the fat has rendered. Lift the thighs onto a plate.
+
+  Whisk the glaze again, pour it into the same skillet and stir as it simmers
+  for 30 seconds. Return the chicken and raise the heat to high. Spoon the
+  bubbling sauce over the thighs for about 2 minutes, until it coats the
+  skin. Check that the thickest part of each thigh reaches 74°C. If needed,
+  lower the heat and continue cooking so the honey does not scorch.
+
+  Slice the chicken and spoon the remaining glaze over it. Scatter 1 thinly
+  sliced scallion and 1 teaspoon sesame seeds over the top. Serve hot with
+  lemon wedges and steamed rice if you like.
+
+cuisine: null
+tags:
+  - chicken
+  - chicken-thighs
+  - lemon
+  - honey
+  - pan-fried
+
+source:
+  author: null
+  video: 03-Honey-Lemon-Glazed-Chicken-DZXrxAZOI1F.mp4
+  url: https://www.instagram.com/reel/DZXrxAZOI1F/
+
+servings: 4
+time:
+  prep_minutes: 7
+  cook_minutes: 13
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+image_alt: Sliced golden chicken thighs on a platter with scallion rings and sesame seeds.
+cover_timestamp: 0.9
+
+ingredients:
+  - item: Boneless chicken thighs
+    quantity: 4
+    unit: null
+    notes: Skin on
+    estimated: false
+  - item: Soy sauce
+    quantity: 2
+    unit: tbsp
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+  - item: Garlic powder
+    quantity: 1
+    unit: tsp
+  - item: Black pepper
+    quantity: 0.25
+    unit: tsp
+  - item: Cornstarch
+    quantity: 2
+    unit: tsp
+    group: Chicken coating
+  - item: Lemon
+    quantity: 1
+    unit: null
+    preparation: Finely zested and juiced
+    group: Glaze
+  - item: Honey
+    quantity: 2
+    unit: tbsp
+    group: Glaze
+  - item: Salt
+    quantity: 1
+    unit: pinch
+    group: Glaze
+  - item: Cornstarch
+    quantity: 1
+    unit: tsp
+    group: Glaze
+  - item: Scallion
+    quantity: 1
+    unit: null
+    preparation: Thinly sliced
+    group: Garnish
+  - item: Sesame seeds
+    quantity: 1
+    unit: tsp
+    group: Garnish
+  - item: Lemon wedges
+    quantity: null
+    unit: null
+    group: To serve
+    optional: true
+  - item: Steamed rice
+    quantity: null
+    unit: null
+    group: To serve
+    optional: true
+
+steps:
+  - title: Season the thighs
+    instruction: >-
+      Toss the chicken with soy sauce, oyster sauce, garlic powder, black pepper
+      and 2 teaspoons cornstarch until coated on both sides.
+    image: images/step-1.jpg
+    image_alt: Cornstarch sprinkled over the peppered chicken thighs in a mixing bowl.
+    video_timestamp: 9.25
+
+  - title: Whisk the glaze
+    instruction: >-
+      Finely grate the lemon zest into a separate bowl and squeeze in the
+      juice. Whisk with honey, salt and the remaining teaspoon of cornstarch
+      until smooth.
+    image: images/step-2.jpg
+    image_alt: A stream of honey falling into a bowl of lemon juice and yellow zest.
+    video_timestamp: 14.25
+
+  - title: Brown the chicken
+    instruction: >-
+      Heat a wide nonstick skillet over medium heat. Lay the thighs skin side
+      down in a single layer and fry for about 5 minutes on each side, until
+      golden. Transfer to a plate.
+    duration_minutes: 10
+    image: images/step-3.jpg
+    image_alt: A thigh turned skin side up to show the browned surface.
+    video_timestamp: 18.2
+
+  - title: Simmer the glaze
+    instruction: >-
+      Whisk the glaze again to lift any settled cornstarch. Pour into the
+      same skillet and simmer for 30 seconds, stirring as it thickens.
+    duration_minutes: 0.5
+    image: images/step-4.jpg
+    image_alt: Pale lemon sauce pouring into the skillet after the chicken has been removed.
+    video_timestamp: 20.25
+
+  - title: Baste over high heat
+    instruction: >-
+      Return the chicken and turn the heat to high. Spoon the glaze over
+      the thighs for about 2 minutes until glossy. Check that the thickest
+      part of each thigh reaches 74°C. Lower the heat if more cooking is needed.
+    duration_minutes: 2
+    image: images/step-5.jpg
+    image_alt: A ribbon of thickened glaze coating the browned chicken skin.
+    video_timestamp: 24.75
+
+  - title: Slice and serve
+    instruction: >-
+      Slice the thighs and spoon the remaining glaze over them. Scatter
+      scallion rings and sesame seeds on top. Serve with lemon wedges and
+      steamed rice if you like.
+    image: images/step-6.jpg
+    image_alt: A wooden spoon drizzling glaze over sliced chicken and scallion rings.
+    video_timestamp: 1.25
+
+notes:
+  - The reel shows four thighs and names the ingredients without giving measurements.
+  - The captions specify 5 minutes per side, a 30-second simmer and 2 minutes of basting on high.
+  - The temperature check is an addition to the demonstration.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

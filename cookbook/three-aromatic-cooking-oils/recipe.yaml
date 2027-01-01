@@ -1,0 +1,159 @@
+id: three-aromatic-cooking-oils
+title: Three Aromatic Cooking Oils
+native_title: null
+romanized_title: null
+description: Make chicken oil, shrimp oil and lard in separate pans with ginger and aromatics. This
+  stovetop adaptation lets you watch each batch as it renders.
+detailed_description: |-
+  Make one small batch each of chicken oil, shrimp oil and lard, or choose just the fat
+  you need for the meal. The video microwaves three covered pots on high for 12 minutes.
+  This stovetop adaptation uses separate small saucepans so you can watch each batch.
+  Allow roughly 10 minutes to prepare and 20 minutes to cook in parallel. Batch sizes
+  and stovetop times are estimates.
+
+  For the chicken oil, chop 200 g chicken fat and skin. Put it in a small saucepan with
+  1 sliced shallot, sliced ginger, cilantro stems and 1 star anise. Heat over low heat,
+  stirring occasionally, until the skin crisps. Strain into a dry bowl and add a few
+  Sichuan peppercorns while the fat is hot.
+
+  In a second pan, combine 200 g raw shrimp heads and shells with ginger slices and
+  cilantro stems. Pour in enough neutral oil to cover. Heat gently until the shells are
+  crisp and the oil turns orange. Strain into a separate dry bowl.
+
+  Dice 200 g pork leaf fat. Render over low heat in a third pan with ginger slices and 1
+  star anise until the cracklings turn golden. Strain the lard, add a few Sichuan
+  peppercorns and let it cool to a creamy white. Use the fats separately to flavor
+  noodles or stir-fried vegetables.
+
+cuisine: Chinese
+tags:
+  - pantry
+  - cooking-oil
+  - chicken-fat
+  - shrimp-oil
+  - prawn-oil
+  - lard
+  - shrimp
+  - prawn
+  - udang
+
+source:
+  author: 东方唯尔
+  video: ScreenRecording_03-28-2026 16-49-35_1.MP4
+  url: null
+  note: Three preparations in one recording
+
+servings: null
+yield_label: 3 oils
+time:
+  prep_minutes: 10
+  cook_minutes: 20
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 20
+
+ingredients:
+  - item: Chicken trimmings
+    quantity: 200
+    unit: g
+    preparation: Fat and skin, chopped
+    group: Chicken oil
+  - item: Shallot
+    quantity: 1
+    unit: null
+    preparation: Sliced
+    group: Chicken oil
+  - item: Ginger
+    quantity: null
+    unit: null
+    preparation: Sliced
+    group: Chicken oil
+  - item: Cilantro stems
+    quantity: null
+    unit: null
+    group: Chicken oil
+  - item: Star anise
+    quantity: 1
+    unit: null
+    estimated: false
+    group: Chicken oil
+  - item: Sichuan peppercorns
+    quantity: null
+    unit: null
+    notes: A few
+    group: Chicken oil
+  - item: Shrimp trimmings
+    quantity: 200
+    unit: g
+    notes: Raw heads and shells
+    group: Shrimp oil
+  - item: Neutral oil
+    quantity: null
+    unit: null
+    notes: Enough to cover the heads and shells
+    group: Shrimp oil
+  - item: Ginger
+    quantity: null
+    unit: null
+    preparation: Sliced
+    group: Shrimp oil
+  - item: Cilantro stems
+    quantity: null
+    unit: null
+    group: Shrimp oil
+  - item: Pork leaf fat
+    quantity: 200
+    unit: g
+    preparation: Diced
+    group: Lard
+  - item: Ginger
+    quantity: null
+    unit: null
+    preparation: Sliced
+    group: Lard
+  - item: Star anise
+    quantity: 1
+    unit: null
+    estimated: false
+    group: Lard
+  - item: Sichuan peppercorns
+    quantity: null
+    unit: null
+    notes: A few
+    group: Lard
+
+steps:
+  - title: Divide the aromatics
+    instruction: Use separate small saucepans. Put ginger in each, a star anise in the chicken and
+      pork pans, and cilantro stems in the chicken and shrimp pans. Add shallot to the chicken pan.
+    image: images/step-1.jpg
+    video_timestamp: 8
+  - title: Render the chicken fat
+    instruction: Heat the chicken fat with its aromatics over low heat in a saucepan. Stir occasionally
+      until the skin is crisp. Strain and add peppercorns.
+    image: images/step-2.jpg
+    video_timestamp: 13
+  - title: Make shrimp oil
+    instruction: Cover the heads, shells and aromatics with neutral oil. Heat gently until the shells
+      are crisp and the oil turns orange. Strain into a dry bowl.
+    image: images/step-3.jpg
+    video_timestamp: 15
+  - title: Render the lard
+    instruction: Melt the diced fat gently with its aromatics. Once the cracklings are golden, strain
+      and add a few peppercorns. The lard turns creamy white as it cools. Make only what you need
+      for the meal.
+    image: images/step-4.jpg
+    video_timestamp: 22
+
+notes:
+  - Makes three small batches, one each of chicken oil, shrimp oil and lard. Yield depends on how
+    much fat renders.
+  - The clip uses separate pots in a microwave on high for 12 minutes. The stovetop method, cooking
+    time and batch sizes are adaptations.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true

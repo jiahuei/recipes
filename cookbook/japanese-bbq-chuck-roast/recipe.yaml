@@ -1,0 +1,143 @@
+id: japanese-bbq-chuck-roast
+title: Japanese BBQ Chuck Roast
+native_title: null
+romanized_title: null
+description: A whole head of garlic mellows during a long covered braise. Shred the chuck into
+  its own sauce and serve over jasmine rice.
+detailed_description: |-
+  This roast serves about six over rice. Allow roughly 10 minutes to prepare it
+  and about 4 hours in the oven. The prep time and yield are estimates. The
+  quantities for the braise and the oven instructions come from the recorded
+  recipe.
+
+  Heat the oven to 325°F (163°C). Slice one medium yellow onion. Break up a whole
+  head of garlic and peel the cloves. Put a 2½ lb beef chuck roast in a Dutch oven
+  with the onion and garlic. Add 1½ cups of beef bone broth and ½ cup of Japanese
+  barbecue sauce. Turn the meat in the liquid to coat both sides.
+
+  Cover and braise for about 4 hours. The chuck is ready when it pulls apart
+  easily with a fork. Spoon the excess fat off the surface before shredding the
+  beef and mixing it back into the juices. Taste and stir in another 2–3
+  tablespoons of barbecue sauce if you want a stronger flavor.
+
+  Spoon the beef and juices over hot cooked jasmine rice. Scatter sliced green
+  onions and sesame seeds on top and serve with lime wedges for squeezing, if
+  desired.
+
+cuisine: null
+tags:
+  - beef
+  - garlic
+  - rice
+  - braised
+
+source:
+  author: superfoodsguy
+  video: ScreenRecording_10-14-2026 14-52-25_1.MP4
+  url: null
+
+servings: 6
+time:
+  prep_minutes: 10
+  cook_minutes: 240
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 27
+
+ingredients:
+  - item: Beef chuck roast
+    quantity: 2.5
+    unit: lb
+
+  - item: Onion
+    quantity: 1
+    unit: null
+    preparation: Sliced
+    variety: Yellow
+    notes: Medium
+
+  - item: Garlic
+    quantity: 1
+    unit: head
+    preparation: Separate and peel the cloves
+
+  - item: Beef bone broth
+    quantity: 1.5
+    unit: cup
+
+  - item: Japanese barbecue sauce
+    quantity: 0.5
+    unit: cup
+    notes: The cook uses Bachan’s Original
+
+  - item: Japanese barbecue sauce
+    quantity: 2
+    unit: tbsp
+    quantity_max: 3
+    optional: true
+    group: To finish
+
+  - item: Jasmine rice
+    quantity: null
+    unit: null
+    preparation: Cooked
+    group: To serve
+
+  - item: Green onion
+    quantity: null
+    unit: null
+    preparation: Sliced
+    group: To serve
+
+  - item: Sesame seeds
+    quantity: null
+    unit: null
+    group: To serve
+
+  - item: Lime
+    quantity: null
+    unit: null
+    preparation: Cut into wedges
+    optional: true
+    group: To serve
+
+steps:
+  - title: Fill the pot
+    instruction: Heat the oven to 325°F (163°C). Combine chuck, onion, garlic, broth and barbecue
+      sauce in a Dutch oven. Turn the roast to coat.
+    image: images/step-1.jpg
+    video_timestamp: 8
+
+  - title: Braise until tender
+    instruction: Cover and bake for about 4 hours. Test with a fork. The beef should pull apart
+      easily.
+    duration_minutes: 240
+    image: images/step-2.jpg
+    video_timestamp: 16
+
+  - title: Skim and shred
+    instruction: Skim off excess fat, shred the chuck and fold it through the cooking juices.
+      Taste and stir in another 2–3 tbsp of barbecue sauce if desired.
+    image: images/step-3.jpg
+    video_timestamp: 21
+
+  - title: Serve on rice
+    instruction: Pile onto cooked jasmine rice. Top with sliced green onion, sesame seeds and
+      a squeeze of lime if desired.
+    image: images/step-4.jpg
+    video_timestamp: 24
+
+notes:
+  - The recorded recipe uses Bachan’s Original Japanese Barbecue Sauce. Taste the shredded beef
+    before adding the optional extra sauce.
+  - The video shows chopped onion, while the written recipe specifies sliced onion.
+
+estimated:
+  quantities: false
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

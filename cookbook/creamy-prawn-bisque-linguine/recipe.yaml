@@ -1,0 +1,164 @@
+id: creamy-prawn-bisque-linguine
+title: Creamy Prawn Bisque Linguine
+native_title: null
+romanized_title: null
+description: >-
+  Toast the prawn heads and shells with diced vegetables and tomato paste, then strain the stock and
+  reduce it to a silky pasta sauce.
+detailed_description: |-
+  For about 2 servings, allow 15 minutes for preparation and 40 minutes for cooking. Yield,
+  overall timing and unmeasured quantities are estimates.
+
+  Peel and devein 10 whole prawns, saving the heads and shells. Refrigerate the peeled
+  prawns. Finely dice 1 small onion and 1 carrot.
+
+  Heat 1 tablespoon each olive oil and butter in a wide pot over medium-high heat. Stir the
+  heads and shells until bright orange. Add the diced vegetables and cook for 4 minutes to
+  soften.
+
+  Stir in 2 minced garlic cloves, 1 teaspoon paprika, ½ teaspoon chili flakes and 1
+  tablespoon tomato paste. Fry for 2 minutes until brick red. Add the juice of half a lemon,
+  500 ml fish stock and 1 thyme sprig. Scrape the bottom, cover and simmer gently for 20
+  minutes.
+
+  Strain through a fine sieve, pressing the shells to catch the juices. Discard the solids.
+  Meanwhile boil 200 g linguine in salted water until just shy of al dente, then drain.
+
+  Heat the remaining tablespoon of oil in the emptied pot over medium-high heat. Sear the
+  prawns for about a minute per side until just opaque, then lift out.
+
+  Melt the remaining tablespoon of butter in the pot. Add the strained bisque and boil down
+  to about 200 ml. Lower the heat and stir in 2 tablespoons cream cheese until smooth. Toss
+  with the linguine until the strands are al dente and coated. Return the prawns, add 1
+  tablespoon chopped parsley and season with salt and black pepper. Serve immediately.
+cuisine: null
+tags:
+  - pasta
+  - linguine
+  - seafood
+  - shrimp
+  - prawn
+  - udang
+  - bisque
+  - shell-stock
+source:
+  author: '@ky.fitjourney'
+  video: 029 - Creamy Prawn Bisque Linguine - @ky.fitjourney.mp4
+  url: https://www.instagram.com/ky.fitjourney/reel/De7UA1ORQ6X/
+servings: 2
+time:
+  prep_minutes: 15
+  cook_minutes: 40
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Whole prawns
+    quantity: 10
+    unit: null
+    preparation: head and shell on
+  - item: Olive oil
+    quantity: 2
+    unit: tbsp
+  - item: Butter
+    quantity: 2
+    unit: tbsp
+  - item: Small onion
+    quantity: 1
+    unit: null
+    preparation: diced
+    estimated: false
+  - item: Carrot
+    quantity: 1
+    unit: null
+    preparation: diced
+    estimated: false
+  - item: Garlic
+    quantity: 2
+    unit: clove
+    preparation: minced
+  - item: Paprika
+    quantity: 1
+    unit: tsp
+  - item: Chili flakes
+    quantity: 0.5
+    unit: tsp
+  - item: Tomato paste
+    quantity: 1
+    unit: tbsp
+  - item: Lemon
+    quantity: 0.5
+    unit: null
+    preparation: juiced
+  - item: Fish stock
+    quantity: 500
+    unit: ml
+  - item: Thyme
+    quantity: 1
+    unit: sprig
+  - item: Linguine
+    quantity: 200
+    unit: g
+  - item: Salt
+    quantity: null
+    unit: null
+  - item: Cream cheese
+    quantity: 2
+    unit: tbsp
+  - item: Parsley
+    quantity: 1
+    unit: tbsp
+    preparation: chopped
+  - item: Black pepper
+    quantity: null
+    unit: null
+image: images/cover.jpg
+image_alt: Glossy orange linguine with curled prawns and chopped herbs.
+cover_timestamp: 55.4
+steps:
+  - title: Save the shells
+    instruction: Peel and devein 10 whole prawns, saving the heads and shells. Refrigerate the peeled
+      prawns. Finely dice 1 small onion and 1 carrot.
+    image: images/step-1.jpg
+    image_alt: A prawn being peeled over the other whole prawns.
+    video_timestamp: 3
+  - title: Toast the shells
+    instruction: Heat 1 tablespoon each olive oil and butter in a wide pot over medium-high heat.
+      Stir the heads and shells until bright orange. Add the diced vegetables and cook for 4 minutes
+      to soften.
+    image: images/step-2.jpg
+    image_alt: Orange shells interspersed with diced carrot and onion.
+    video_timestamp: 22
+  - title: Simmer the bisque
+    instruction: Stir in 2 minced garlic cloves, 1 teaspoon paprika, ½ teaspoon chili flakes and 1
+      tablespoon tomato paste. Fry for 2 minutes until brick red. Add the juice of half a lemon, 500
+      ml fish stock and 1 thyme sprig. Scrape the bottom, cover and simmer gently for 20 minutes.
+    image: images/step-3.jpg
+    image_alt: Prawn shells stained deep red with tomato paste.
+    video_timestamp: 28.4
+  - title: Strain and boil the pasta
+    instruction: Strain through a fine sieve, pressing the shells to catch the juices. Discard the
+      solids. Meanwhile boil 200 g linguine in salted water until just shy of al dente, then drain.
+    image: images/step-4.jpg
+    image_alt: Rich orange stock draining through a sieve.
+    video_timestamp: 37
+  - title: Sear the prawns
+    instruction: Heat the remaining tablespoon of oil in the emptied pot over medium-high heat. Sear
+      the prawns for about a minute per side until just opaque, then lift out.
+    image: images/step-5.jpg
+    image_alt: Prawns turning from grey to pink in the pot.
+    video_timestamp: 40
+  - title: Toss until glossy
+    instruction: Melt the remaining tablespoon of butter in the pot. Add the strained bisque and boil
+      down to about 200 ml. Lower the heat and stir in 2 tablespoons cream cheese until smooth. Toss
+      with the linguine until the strands are al dente and coated. Return the prawns, add 1 tablespoon
+      chopped parsley and season with salt and black pepper. Serve immediately.
+    image: images/step-6.jpg
+    image_alt: Prawns returning to the linguine in orange sauce.
+    video_timestamp: 48.7
+notes:
+  - The reel does not identify the spoonful of thick white dairy. Cream cheese is a suggested match,
+    as are the paprika, fish stock and thyme.

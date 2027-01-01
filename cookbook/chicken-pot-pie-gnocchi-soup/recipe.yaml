@@ -1,0 +1,201 @@
+id: chicken-pot-pie-gnocchi-soup
+title: Chicken Pot Pie Gnocchi Soup
+native_title: null
+romanized_title: null
+description: Potato gnocchi take the place of dumplings in a creamy chicken soup. Baked scraps of
+  pie crust add a crisp topping.
+detailed_description: |-
+  The recipe shown makes six servings, with 15 minutes of preparation and 30 minutes of
+  cooking. For a crisp topping, heat the oven to 350°F. Cut 1 sheet of premade pie dough
+  into small, even pieces. Arrange on a baking sheet, mist with spray oil, sprinkle with
+  sea salt and bake until golden while the soup cooks.
+
+  Dice 3 large carrots, 3 large celery stalks and 1 medium onion and mince 3 cloves of
+  garlic. Season 1–1¼ lb chicken breasts with salt and black pepper. Heat 1 tablespoon
+  oil in a large soup pot over medium-high heat. Sear the chicken until golden, about 3
+  minutes per side, then lift it out.
+
+  Melt 4 tablespoons butter in the same pot. Add the carrots, celery and onion and cook
+  until slightly softened, about 4 minutes. Stir in the garlic, ¼ cup all-purpose flour,
+  1 tablespoon Italian seasoning, 1 teaspoon each of salt and black pepper and ½
+  teaspoon red pepper flakes. Stir until the flour forms a paste with the butter, then
+  gradually stir in 5 cups chicken broth, scraping the pan to dissolve the browned bits.
+
+  Return the chicken to the soup, bring to a boil and simmer for 7–10 minutes, checking
+  that the meat reaches 74°C. Shred it with two forks and return it to the pot with 1
+  cup frozen peas or a drained 15 oz can of peas and 1 cup whole milk or heavy cream.
+
+  Bring the soup back to a gentle boil and add 16 oz potato gnocchi. Cook until the
+  gnocchi float and are tender. Ladle into bowls and add fresh parsley and the optional
+  pie crust pieces just before serving so they stay crisp.
+
+cuisine: American
+tags:
+  - soup
+  - chicken
+  - chicken-breast
+  - gnocchi
+
+source:
+  author: Forget the Takeout
+  video: ScreenRecording_10-20-2026 18-03-57_1.MP4
+  url: null
+
+servings: 6
+time:
+  prep_minutes: 15
+  cook_minutes: 30
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 87
+
+ingredients:
+  - item: Oil
+    quantity: 1
+    unit: tbsp
+    group: Chicken
+  - item: Chicken breasts
+    quantity: 1
+    unit: lb
+    quantity_max: 1.25
+    group: Chicken
+  - item: Salt
+    quantity: null
+    unit: null
+    group: Chicken
+  - item: Black pepper
+    quantity: null
+    unit: null
+    group: Chicken
+  - item: Butter
+    quantity: 4
+    unit: tbsp
+    group: Soup
+  - item: Carrot
+    quantity: 3
+    unit: null
+    preparation: Diced
+    notes: Large
+    group: Soup
+  - item: Celery
+    quantity: 3
+    unit: stalk
+    preparation: Diced
+    notes: Large
+    group: Soup
+  - item: Onion
+    quantity: 1
+    unit: null
+    preparation: Diced
+    notes: Medium
+    group: Soup
+  - item: Garlic
+    quantity: 3
+    unit: clove
+    preparation: Minced
+    group: Soup
+  - item: All-purpose flour
+    quantity: 0.25
+    unit: cup
+    group: Soup
+  - item: Italian seasoning
+    quantity: 1
+    unit: tbsp
+    group: Soup
+  - item: Salt
+    quantity: 1
+    unit: tsp
+    group: Soup
+  - item: Black pepper
+    quantity: 1
+    unit: tsp
+    group: Soup
+  - item: Red pepper flakes
+    quantity: 0.5
+    unit: tsp
+    group: Soup
+  - item: Chicken broth
+    quantity: 5
+    unit: cup
+    group: Soup
+  - item: Whole milk
+    quantity: 1
+    unit: cup
+    alternatives:
+      - Heavy cream
+    group: Soup
+  - item: Frozen peas
+    quantity: 1
+    unit: cup
+    notes: Or a drained 15 oz can of peas
+    group: Soup
+  - item: Potato gnocchi
+    quantity: 16
+    unit: oz
+    group: Soup
+  - item: Fresh parsley
+    quantity: null
+    unit: null
+    group: Soup
+    notes: For garnish
+  - item: Premade pie dough
+    quantity: 1
+    unit: sheet
+    preparation: Cut into small even pieces
+    group: Pie crust topping
+    optional: true
+  - item: Spray oil
+    quantity: null
+    unit: null
+    group: Pie crust topping
+    optional: true
+  - item: Sea salt
+    quantity: null
+    unit: null
+    group: Pie crust topping
+    optional: true
+
+steps:
+  - title: Brown the chicken
+    instruction: Season chicken and sear in oil over medium-high heat for about 3 minutes per side.
+      Set aside. For a crisp topping, cut pie dough into small pieces, mist with oil, salt and bake
+      at 350°F until golden.
+    duration_minutes: 6
+    image: images/step-1.jpg
+    video_timestamp: 78
+  - title: Soften the vegetables
+    instruction: Melt butter in the pot and stir in carrots, celery and onion. Cook for roughly
+      4 minutes.
+    duration_minutes: 4
+    image: images/step-2.jpg
+    video_timestamp: 79
+  - title: Thicken the base
+    instruction: Stir in garlic, flour, Italian seasoning, salt, pepper and chili. Cook the paste
+      briefly, stirring. Add broth gradually and scrape up the browned bits.
+    image: images/step-3.jpg
+    video_timestamp: 81
+  - title: Simmer and shred
+    instruction: Return chicken and simmer 7–10 minutes or until it reaches 74°C. Lift it out and
+      shred. Stir chicken, peas and milk or cream back into the soup.
+    duration_minutes: 10
+    image: images/step-4.jpg
+    video_timestamp: 83
+  - title: Add the gnocchi
+    instruction: Bring back to a gentle boil. Add gnocchi and cook until they float and are tender.
+      Finish with parsley and optional pie crust pieces.
+    image: images/step-5.jpg
+    video_timestamp: 84
+
+notes:
+  - Servings, timing and ingredient amounts follow the recipe card in the recording.
+  - Heavy cream gives a richer soup. A drained 15 oz can of peas can replace the frozen peas.
+
+estimated:
+  quantities: false
+  servings: false
+  time: false
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

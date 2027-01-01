@@ -1,0 +1,133 @@
+id: french-onion-soup
+title: French Onion Soup
+native_title: null
+romanized_title: null
+description: Caramelized onions, leeks and shallots give this soup its sweetness. A loose butter
+  roux gives the mixed broth a little body.
+detailed_description: |-
+  For about four bowls, allow roughly 15 minutes to prepare and 1 hour to cook.
+  Quantities and timing are estimates for this adaptation of Chef Jean-Pierre’s soup.
+
+  Slice 4 large onions evenly and slice 1 leek and 2 shallots separately. Heat 1
+  tablespoon oil and a little of the 3 tablespoons butter in a wide pan over medium
+  heat. Brown the onions in batches to give them room to caramelize. Stir often and
+  adjust the heat so they turn deeply golden without scorching.
+
+  Melt the remaining butter in a soup pot over medium-low heat. Stir in 2 tablespoons
+  flour and cook for a few minutes, stirring to keep the roux loose. Fold in the
+  caramelized onions, leek and shallots. Gradually stir in 750 ml beef broth and 750 ml
+  chicken broth so the roux blends smoothly into the liquid. Add a splash each of cream
+  sherry and ruby port, or use a little more broth instead.
+
+  Bring the soup to a boil and lower the heat to a slow simmer. Cook until the onions
+  are tender and the broth is lightly thickened. Taste before seasoning with salt and
+  black pepper. Divide the onions among four crocks, ladle the broth over them and float
+  Swiss cheese croutons on top just before serving.
+
+cuisine: French
+tags:
+  - soup
+  - onion
+  - leek
+  - shallot
+
+source:
+  author: Chef Jean-Pierre
+  video: ScreenRecording_09-01-2026 00-49-19_1.mov
+  url: null
+
+servings: 4
+time:
+  prep_minutes: 15
+  cook_minutes: 60
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 186
+
+ingredients:
+  - item: Onion
+    quantity: 4
+    unit: null
+    preparation: Evenly sliced
+    notes: Large
+  - item: Leek
+    quantity: 1
+    unit: null
+    preparation: Sliced
+  - item: Shallot
+    quantity: 2
+    unit: null
+    preparation: Sliced
+  - item: Oil
+    quantity: 1
+    unit: tbsp
+  - item: Butter
+    quantity: 3
+    unit: tbsp
+    preparation: Divided
+  - item: Flour
+    quantity: 2
+    unit: tbsp
+  - item: Beef broth
+    quantity: 750
+    unit: ml
+  - item: Chicken broth
+    quantity: 750
+    unit: ml
+  - item: Cream sherry
+    quantity: 1
+    unit: splash
+    optional: true
+  - item: Ruby port
+    quantity: 1
+    unit: splash
+    optional: true
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Black pepper
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Swiss cheese croutons
+    quantity: null
+    unit: null
+    notes: For serving
+
+steps:
+  - title: Brown the onions
+    instruction: Slice the onions evenly. Heat oil and a little butter in a wide pan and cook onions
+      in batches until deeply golden, stirring often.
+    image: images/step-1.jpg
+    video_timestamp: 13
+  - title: Make a loose roux
+    instruction: In a soup pot melt the remaining butter. Stir in flour and cook for a few minutes,
+      keeping the roux loose enough to stir.
+    image: images/step-2.jpg
+    video_timestamp: 76
+  - title: Add the alliums
+    instruction: Stir in caramelized onions, sliced leek and shallots. Pour in the broths gradually,
+      stirring well. Add sherry and port or substitute more broth.
+    image: images/step-3.jpg
+    video_timestamp: 92
+  - title: Simmer slowly
+    instruction: Bring to a boil, then reduce to a slow simmer. Cook until the onions are tender
+      and the broth lightly thickened. Taste before adding salt and pepper.
+    image: images/step-4.jpg
+    video_timestamp: 156
+  - title: Ladle into crocks
+    instruction: Divide the onions among the bowls, add broth and top with Swiss cheese croutons.
+    image: images/step-5.jpg
+    video_timestamp: 226
+
+notes:
+  - The quantities and timing are estimates. Substitute extra broth for the optional sherry and
+    port.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true

@@ -1,0 +1,122 @@
+id: abc-steamed-chicken
+title: ABC Steamed Chicken with Vegetables
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - chicken
+  - drumsticks
+  - potato
+  - carrot
+  - tomato
+  - steamed
+source:
+  author: cook.n.plate
+  video: 017 - ABC Steamed Chicken with Vegetables - @cook.n.plate.mp4
+  url: https://www.instagram.com/cook.n.plate/reel/Df6MOncxUGs/
+servings: 3
+time:
+  prep_minutes: 15
+  cook_minutes: 35
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Chicken drumsticks
+    quantity: 3
+    unit: null
+    estimated: false
+  - item: Carrot
+    quantity: 1
+    unit: null
+  - item: Potato
+    quantity: 1
+    unit: null
+  - item: Onion
+    quantity: 1
+    unit: null
+  - item: Tomato
+    quantity: 1
+    unit: null
+  - item: Soy sauce
+    quantity: 1
+    unit: tbsp
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+  - item: Cornstarch
+    quantity: 1
+    unit: tsp
+  - item: White pepper
+    quantity: 0.25
+    unit: tsp
+  - item: Sesame oil
+    quantity: 1
+    unit: tsp
+  - item: Scallion
+    quantity: 1
+    unit: null
+    preparation: Finely shredded
+  - item: Fried shallots
+    quantity: 1
+    unit: tbsp
+description: Chicken drumsticks steam over a colorful dice of carrot, potato, onion and tomato.
+  Spoon the thickened juices over the chicken before adding scallion curls and fried shallots.
+detailed_description: |-
+  For 3 servings, plan on about 15 minutes of prep and 35 minutes of cooking. Amounts and yield are estimates.
+
+  Three drumsticks are visible. The seasonings are unlabeled, so soy sauce, oyster sauce, cornstarch, pepper and sesame oil are suggested interpretations.
+
+  Cut two shallow slashes across the thickest part of each of 3 chicken drumsticks. Use a clean board and knife for the vegetables.
+
+  Peel 1 carrot, 1 potato and 1 onion. Cut them and 1 tomato into small, even dice so they soften together. Spread in a shallow heatproof dish with room for the cooking juices.
+
+  Set the drumsticks over the vegetables. Mix 1 tablespoon each of soy sauce and oyster sauce, 1 teaspoon cornstarch, ¼ teaspoon white pepper and 1 teaspoon sesame oil. Rub over the chicken and spoon some vegetables on top.
+
+  Bring water to a boil below the rack of a covered steamer. Set the dish on the rack, cover and maintain steady steam over medium heat for about 30–35 minutes. Check that the potato is tender and the chicken reaches 74°C at the thickest point away from bone. Steam longer if needed.
+
+  Lift out the dish carefully, spoon the juices over the chicken and garnish with 1 finely shredded scallion and 1 tablespoon fried shallots. Serve hot.
+image: images/cover.jpg
+image_alt: Three chicken drumsticks surrounded by vegetables and cooking juices.
+cover_timestamp: 7.5
+steps:
+  - title: Score the chicken
+    instruction: Cut two shallow slashes across the thickest part of each of 3 chicken drumsticks.
+      Use a clean board and knife for the vegetables.
+    image: images/step-1.jpg
+    image_alt: Shallow slashes cut into the skin of a drumstick.
+    video_timestamp: 10.5
+  - title: Build the vegetable bed
+    instruction: Peel 1 carrot, 1 potato and 1 onion. Cut them and 1 tomato into small, even dice
+      so they soften together. Spread in a shallow heatproof dish with room for the cooking juices.
+    image: images/step-2.jpg
+    image_alt: Carrot, potato, onion and tomato diced into small pieces.
+    video_timestamp: 16.5
+  - title: Coat the drumsticks
+    instruction: Set the drumsticks over the vegetables. Mix 1 tablespoon each of soy sauce and
+      oyster sauce, 1 teaspoon cornstarch, ¼ teaspoon white pepper and 1 teaspoon sesame oil.
+      Rub over the chicken and spoon some vegetables on top.
+    image: images/step-3.jpg
+    image_alt: Dark sauce drizzled across the drumsticks.
+    video_timestamp: 25.5
+  - title: Steam until tender
+    instruction: Bring water to a boil below the rack of a covered steamer. Set the dish on the
+      rack, cover and maintain steady steam over medium heat for about 30–35 minutes. Check that
+      the potato is tender and the chicken reaches 74°C at the thickest point away from bone.
+      Steam longer if needed.
+    image: images/step-4.jpg
+    image_alt: Seasoned drumsticks nestled in the diced vegetables.
+    video_timestamp: 31.5
+    duration_minutes: 35
+  - title: Spoon over the juices
+    instruction: Lift out the dish carefully, spoon the juices over the chicken and garnish with
+      1 finely shredded scallion and 1 tablespoon fried shallots. Serve hot.
+    image: images/step-5.jpg
+    image_alt: Crisp shallots poised above fine scallion curls.
+    video_timestamp: 36.5
+notes:
+  - Three drumsticks are visible. The seasonings are unlabeled, so soy sauce, oyster sauce, cornstarch,
+    pepper and sesame oil are suggested interpretations.

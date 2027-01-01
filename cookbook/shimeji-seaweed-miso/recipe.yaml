@@ -1,0 +1,120 @@
+id: shimeji-seaweed-miso
+title: Miso Soup with Shimeji, Seaweed and Tofu
+native_title: 菇菇海帶味噌湯
+romanized_title: Gu Gu Hai Dai Wei Ceng Tang
+description: Onion and bonito soy sauce make a quick broth for brown beech mushrooms and soft tofu.
+  Stir in the miso off the heat.
+detailed_description: |-
+  For about three bowls, allow 5 minutes of prep and about 10 minutes to cook. The reel
+  presents this as a ten-minute soup. The quantities and yield are estimates.
+
+  Soak 5 g dried seaweed such as cut wakame in a bowl of water until expanded and tender.
+  Drain. Meanwhile heat 750 ml fresh water in a saucepan.
+
+  Cut ½ onion into chunks and add to the pan with 1 tbsp mirin and 1 tbsp bonito soy
+  sauce. Bring to a boil over medium-high heat.
+
+  Thinly slice 2 scallions and set aside. Trim the base from 100 g brown shimeji mushrooms
+  and pull the clusters apart. Add the mushrooms and drained seaweed to the broth.
+
+  Spoon 150 g soft tofu into the pan in large pieces. Return to a simmer and cook for
+  about 5 minutes, until the mushrooms and onion are tender and the tofu is hot.
+
+  Turn off the heat. Scoop some broth into a ladle and stir 2 tbsp miso paste into it
+  until smooth. Gently stir the mixture back into the pan.
+
+  Scatter the reserved scallions over the soup and ladle into bowls while hot.
+cuisine: null
+tags:
+  - soup
+  - miso
+  - mushrooms
+  - seaweed
+  - tofu
+  - tauhu
+source:
+  author: suscooking2025
+  video: 038 - Mushroom, Seaweed and Tofu Miso Soup - @suscooking2025.mp4
+  url: https://www.instagram.com/suscooking2025/reel/De0nVj3yDzC/
+servings: 3
+time:
+  prep_minutes: 5
+  cook_minutes: 10
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Dried seaweed
+    quantity: 5
+    unit: g
+    notes: Try cut wakame
+  - item: Water
+    quantity: 750
+    unit: ml
+    notes: Plus extra for soaking
+  - item: Onion
+    quantity: 0.5
+    unit: null
+  - item: Mirin
+    quantity: 1
+    unit: tbsp
+  - item: Bonito soy sauce
+    quantity: 1
+    unit: tbsp
+  - item: Scallions
+    quantity: 2
+    unit: null
+  - item: Brown shimeji mushrooms
+    quantity: 100
+    unit: g
+  - item: Soft tofu
+    quantity: 150
+    unit: g
+  - item: Miso paste
+    quantity: 2
+    unit: tbsp
+image: images/cover.jpg
+image_alt: Dark seaweed and mushrooms in pale miso broth.
+cover_timestamp: 7.1
+steps:
+  - title: Soak the seaweed
+    instruction: Soak 5 g dried seaweed such as cut wakame in a bowl of water until expanded and tender.
+      Drain. Meanwhile heat 750 ml fresh water in a saucepan.
+    image: images/step-1.jpg
+    image_alt: Dried seaweed soaking in a bowl.
+    video_timestamp: 9.3
+  - title: Season the onion broth
+    instruction: Cut ½ onion into chunks and add to the pan with 1 tbsp mirin and 1 tbsp bonito soy
+      sauce. Bring to a boil over medium-high heat.
+    image: images/step-2.jpg
+    image_alt: Dark seasoning poured over onion pieces.
+    video_timestamp: 17.5
+  - title: Separate the mushrooms
+    instruction: Thinly slice 2 scallions and set aside. Trim the base from 100 g brown shimeji mushrooms
+      and pull the clusters apart. Add the mushrooms and drained seaweed to the broth.
+    image: images/step-3.jpg
+    image_alt: Clusters of brown mushrooms separated by hand.
+    video_timestamp: 31.6
+  - title: Simmer with tofu
+    instruction: Spoon 150 g soft tofu into the pan in large pieces. Return to a simmer and cook for
+      about 5 minutes, until the mushrooms and onion are tender and the tofu is hot.
+    image: images/step-4.jpg
+    image_alt: Soft tofu spooned into the pot.
+    video_timestamp: 38.6
+    duration_minutes: 5
+  - title: Dissolve the miso
+    instruction: Turn off the heat. Scoop some broth into a ladle and stir 2 tbsp miso paste into it
+      until smooth. Gently stir the mixture back into the pan.
+    image: images/step-5.jpg
+    image_alt: Miso being dissolved in a ladle of hot broth.
+    video_timestamp: 43.8
+  - title: Finish with scallions
+    instruction: Scatter the reserved scallions over the soup and ladle into bowls while hot.
+    image: images/step-6.jpg
+    image_alt: Chopped green scallions scattered over the soup.
+    video_timestamp: 46.8
+notes:
+  - The caption names seaweed without specifying the variety. Use a quick-soaking type for this timing.

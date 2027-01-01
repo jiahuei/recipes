@@ -1,0 +1,127 @@
+id: lemon-chicken-orzo-soup
+title: Lemon Chicken Orzo Soup
+native_title: null
+romanized_title: null
+description: Lemon juice and a handful of dill brighten a pot of chicken soup thickened with rice-shaped
+  pasta.
+detailed_description: |-
+  Start with cooked chicken for this four-serving soup. Allow about 10 minutes to
+  prepare the ingredients and 20 minutes to cook. The yield, quantities and times are
+  estimates based on the demonstration.
+
+  Dice 1 onion, 2 carrots and 2 celery ribs and mince 2 garlic cloves. Heat 1 tablespoon
+  olive oil in a large soup pot over medium heat. Stir in the onion, carrots and celery
+  and cook for a few minutes to soften. Add the garlic and 1 teaspoon Italian seasoning
+  and stir until fragrant.
+
+  Pour in 1.5 litres chicken broth and season with salt and black pepper. Bring to a
+  simmer, then stir in 2 cups shredded cooked chicken and ¾ cup dry orzo. Simmer until
+  the orzo is tender, stirring often to keep the little grains of pasta from sticking to
+  the bottom.
+
+  Stir in 2 handfuls of spinach and squeeze in the juice of 1 lemon. As soon as the
+  greens wilt, ladle the soup into bowls. Finish each with fresh dill and serve hot.
+
+cuisine: null
+tags:
+  - soup
+  - chicken
+  - pasta
+  - orzo
+  - lemon
+  - spinach
+
+source:
+  author: Nutrition By Kylie
+  video: ScreenRecording_03-07-2026 14-00-11_1.MP4
+  url: null
+
+servings: 4
+time:
+  prep_minutes: 10
+  cook_minutes: 20
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 45
+
+ingredients:
+  - item: Olive oil
+    quantity: 1
+    unit: tbsp
+  - item: Onion
+    quantity: 1
+    unit: null
+    preparation: Diced
+  - item: Carrot
+    quantity: 2
+    unit: null
+    preparation: Diced
+  - item: Celery
+    quantity: 2
+    unit: rib
+    preparation: Diced
+  - item: Garlic
+    quantity: 2
+    unit: clove
+    preparation: Minced
+  - item: Italian seasoning
+    quantity: 1
+    unit: tsp
+  - item: Chicken broth
+    quantity: 1.5
+    unit: l
+  - item: Cooked chicken
+    quantity: 2
+    unit: cup
+    preparation: Shredded
+  - item: Dry orzo
+    quantity: 0.75
+    unit: cup
+  - item: Spinach
+    quantity: 2
+    unit: handful
+  - item: Lemon
+    quantity: 1
+    unit: null
+    preparation: Juiced
+  - item: Fresh dill
+    quantity: null
+    unit: null
+    notes: For serving
+  - item: Salt
+    quantity: null
+    unit: null
+  - item: Black pepper
+    quantity: null
+    unit: null
+
+steps:
+  - title: Soften the vegetables
+    instruction: Cook onion, carrot and celery in oil over medium heat for a few minutes. Stir in
+      garlic and Italian seasoning until fragrant.
+    image: images/step-1.jpg
+    video_timestamp: 20
+  - title: Build the soup
+    instruction: Add the broth, salt and pepper. Once simmering, stir in the shredded chicken.
+    image: images/step-2.jpg
+    video_timestamp: 26
+  - title: Simmer the orzo
+    instruction: Pour in the pasta. Stir often to keep it off the bottom and simmer until tender.
+    image: images/step-3.jpg
+    video_timestamp: 29
+  - title: Add the greens
+    instruction: Stir spinach into the pot and squeeze in lemon juice. Once the leaves wilt, ladle
+      into bowls and finish with dill.
+    image: images/step-4.jpg
+    video_timestamp: 34
+
+notes:
+  - The timing assumes the chicken is already cooked. Add the spinach and lemon only after the orzo
+    is tender.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true

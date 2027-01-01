@@ -1,0 +1,153 @@
+id: thai-style-grilled-squid
+title: Thai-Style Grilled Squid
+native_title: 泰式烤魷魚
+romanized_title: null
+description: Blanch the squid briefly, then brown it in a skillet. The fresh chili and cilantro
+  sauce doubles as a bed for the sliced squid.
+detailed_description: |-
+  For two servings, use 2 cleaned squid with their tentacles. Estimate 15 minutes of prep
+  and 5 minutes of cooking, with a 5–10 minute marinade. The cook gives the blanching and
+  marinating times and measures the sauces in spoonfuls. This version uses tablespoons for
+  those spoonfuls and estimates the other amounts apart from the squid and cilantro.
+
+  Bring a pot of water to a boil. Lower in the squid and tentacles for 1 minute 15 seconds.
+  Lift them out, drain and pat dry. In a bowl, dissolve 1 teaspoon of sugar in 1 tablespoon
+  of soy sauce and 2 tablespoons of fish sauce. Reserve a clean spoonful for the dressing
+  before coating the squid in the rest. Marinate for 5–10 minutes.
+
+  While the squid marinates, put 2 sprigs of cilantro, 4 halved cherry tomatoes, 1 chopped
+  red chili and 2 peeled garlic cloves in a blender. Add bird’s eye chili to taste if you
+  like it hotter. Pulse with the reserved seasoning and a splash of water to make a loose,
+  textured dressing.
+
+  Lightly oil a skillet over low heat. Drain the squid and cook it with the tentacles,
+  turning until opaque and golden on both sides. Slice the bodies into rings. Spread the
+  dressing on a platter, arrange the rings and tentacles over it and spoon a little more on
+  top. Serve immediately with lime halves if desired.
+
+cuisine: Thai
+tags:
+  - seafood
+  - squid
+  - sotong
+  - chili
+  - chilli
+  - cili-padi
+  - cilantro
+  - coriander
+  - pan-seared
+
+source:
+  author: 小吉與大根
+  video: ScreenRecording_04-03-2026 11-14-13_1.mov
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 15
+  cook_minutes: 5
+  resting_minutes: 0
+  marinating_minutes: 10
+
+image: images/cover.jpg
+cover_timestamp: 28
+
+ingredients:
+  - item: Squid
+    quantity: 2
+    unit: null
+    preparation: Cleaned, tentacles kept
+    estimated: false
+  - item: Sugar
+    quantity: 1
+    unit: tsp
+    group: Marinade
+  - item: Soy sauce
+    quantity: 1
+    unit: tbsp
+    notes: The cook uses one spoonful
+    group: Marinade
+  - item: Fish sauce
+    quantity: 2
+    unit: tbsp
+    notes: The cook uses two spoonfuls
+    group: Marinade
+  - item: Cilantro
+    quantity: 2
+    unit: sprig
+    group: Dressing
+    estimated: false
+  - item: Cherry tomato
+    quantity: 4
+    unit: null
+    preparation: Halved
+    group: Dressing
+  - item: Red chili
+    quantity: 1
+    unit: null
+    preparation: Chopped
+    group: Dressing
+  - item: Bird’s eye chili
+    quantity: null
+    unit: null
+    notes: To taste
+    group: Dressing
+    optional: true
+  - item: Garlic
+    quantity: 2
+    unit: clove
+    preparation: Peeled
+    group: Dressing
+  - item: Water
+    quantity: null
+    unit: null
+    notes: A splash to loosen the dressing
+    group: Dressing
+  - item: Cooking oil
+    quantity: null
+    unit: null
+    notes: A little for the skillet
+  - item: Lime
+    quantity: null
+    unit: null
+    preparation: Halved
+    notes: For serving
+    optional: true
+
+steps:
+  - title: Blanch and drain
+    instruction: Lower the squid into boiling water for 1 minute 15 seconds. Lift out and pat dry.
+    duration_minutes: 1.25
+    image: images/step-1.jpg
+    video_timestamp: 1
+  - title: Marinate
+    instruction: Dissolve sugar in soy and fish sauces. Reserve a clean spoonful for the dressing.
+      Coat the squid with the rest and leave for 5–10 minutes.
+    duration_minutes: 10
+    image: images/step-2.jpg
+    video_timestamp: 10
+  - title: Blend the dressing
+    instruction: Pulse cilantro, halved cherry tomatoes, red chili, optional bird’s eye chili, garlic
+      and the reserved seasoning with just enough water to loosen.
+    image: images/step-3.jpg
+    video_timestamp: 19
+  - title: Brown both sides
+    instruction: Lightly oil a skillet and cook the drained squid and tentacles over low heat until
+      opaque and golden on both sides. Slice the bodies into rings and plate with the tentacles on
+      the dressing. Spoon more over the top and serve with optional lime.
+    image: images/step-4.jpg
+    video_timestamp: 24
+
+notes:
+  - The video specifies two squid, two sprigs of cilantro, one spoonful of soy sauce and two of fish
+    sauce. This version measures the sauces in tablespoons and reserves some seasoning for the dressing.
+  - The cook browns the squid in a skillet over low heat and shows an optional torch finish. This
+    version uses the skillet alone.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

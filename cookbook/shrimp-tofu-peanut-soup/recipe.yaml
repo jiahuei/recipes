@@ -1,0 +1,149 @@
+id: shrimp-tofu-peanut-soup
+title: Shrimp and Tofu Soup with Peanut Butter
+native_title: 三鮮蝦仁豆腐湯
+romanized_title: San Xian Xia Ren Dou Fu Tang
+cuisine: null
+tags:
+  - soup
+  - seafood
+  - shrimp
+  - prawn
+  - udang
+  - peanut-butter
+  - eggs
+  - tofu
+  - tauhu
+description: >-
+  Fried shrimp heads tint the stock orange. A spoonful of peanut butter makes a creamy broth for
+  shrimp, tofu, fried eggs and greens.
+detailed_description: |-
+  For about 2 servings, allow 15 minutes for prep and 20 minutes for cooking. The reel shows two
+  eggs. Other quantities and cooking times are estimates. The archive identifies the paste as
+  peanut butter. Bok choy, salt and white pepper are suggestions for the greens and seasonings.
+  Straining the stock removes small pieces of shell.
+
+  Devein and peel 8 large head-on shrimp. Reserve the heads and shells for the broth and chill
+  the meat.
+
+  Heat 1 tbsp neutral oil over medium heat in a wide saucepan. Fry 2 eggs until golden
+  underneath, then turn and cook until set. Lift out and cut into bite-size pieces.
+
+  In the same pan, fry 3 slices of ginger, 1 chopped scallion and the shrimp heads and shells
+  for 2 minutes, pressing the heads until bright orange. Add 750 ml water, bring to a boil and
+  simmer for 5 minutes. Strain and return the broth to the pan.
+
+  Stir 1 tbsp smooth peanut butter into a ladleful of hot broth until smooth, then mix it back
+  into the pot.
+
+  Add the fried eggs, 1 small zucchini cut into half-moons, 150 g sliced tofu and 1 chopped baby
+  bok choy. Simmer over medium heat for 3–4 minutes until the vegetables are just tender. Season
+  with salt and white pepper to taste.
+
+  Slide the shrimp into the simmering soup and cook for 2–3 minutes, just until opaque
+  throughout. Ladle into bowls and serve hot.
+
+source:
+  author: shishisimple
+  video: 005 - Shrimp and Tofu Soup with Peanut Butter - @shishisimple.mp4
+  url: https://www.instagram.com/shishisimple/reel/DhiGGh7q2wN/
+servings: 2
+time:
+  prep_minutes: 15
+  cook_minutes: 20
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+ingredients:
+  - item: Large shrimp
+    quantity: 8
+    unit: null
+    notes: Raw, heads and shells on
+  - item: Neutral oil
+    quantity: 1
+    unit: tbsp
+  - item: Eggs
+    quantity: 2
+    unit: null
+    estimated: false
+  - item: Ginger
+    quantity: 3
+    unit: slice
+  - item: Scallion
+    quantity: 1
+    unit: null
+  - item: Water
+    quantity: 750
+    unit: ml
+  - item: Smooth peanut butter
+    quantity: 1
+    unit: tbsp
+  - item: Small zucchini
+    quantity: 1
+    unit: null
+  - item: Tofu
+    quantity: 150
+    unit: g
+  - item: Baby bok choy
+    quantity: 1
+    unit: null
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: White pepper
+    quantity: null
+    unit: null
+    notes: To taste
+
+image: images/cover.jpg
+image_alt: Pink shrimp, golden egg and greens perched on a spoon.
+cover_timestamp: 38.5
+steps:
+  - title: Clean the shrimp
+    instruction: Devein and peel 8 large head-on shrimp. Reserve the heads and shells for the broth
+      and chill the meat.
+    image: images/step-1.jpg
+    image_alt: A toothpick lifting the vein out of a shrimp.
+    video_timestamp: 8.5
+  - title: Fry the eggs
+    instruction: Heat 1 tbsp neutral oil over medium heat in a wide saucepan. Fry 2 eggs until golden
+      underneath, then turn and cook until set. Lift out and cut into bite-size pieces.
+    image: images/step-2.jpg
+    image_alt: Two eggs frying in a deep saucepan.
+    video_timestamp: 14.8
+  - title: Build the stock
+    instruction: In the same pan, fry 3 slices of ginger, 1 chopped scallion and the shrimp heads
+      and shells for 2 minutes, pressing the heads until bright orange. Add 750 ml water, bring to
+      a boil and simmer for 5 minutes. Strain and return the broth to the pan.
+    image: images/step-3.jpg
+    image_alt: Orange shrimp heads cooking with ginger.
+    video_timestamp: 21.5
+  - title: Blend in the peanut butter
+    instruction: Stir 1 tbsp smooth peanut butter into a ladleful of hot broth until smooth, then
+      mix it back into the pot.
+    image: images/step-4.jpg
+    image_alt: Peanut butter stirred into hot stock in a ladle.
+    video_timestamp: 26.5
+  - title: Simmer the vegetables
+    instruction: Add the fried eggs, 1 small zucchini cut into half-moons, 150 g sliced tofu and 1
+      chopped baby bok choy. Simmer over medium heat for 3–4 minutes until the vegetables are just
+      tender. Season with salt and white pepper to taste.
+    duration_minutes: 4
+    image: images/step-5.jpg
+    image_alt: Slices of tofu joining zucchini in the broth.
+    video_timestamp: 30
+  - title: Poach the shrimp
+    instruction: Slide the shrimp into the simmering soup and cook for 2–3 minutes, just until opaque
+      throughout. Ladle into bowls and serve hot.
+    duration_minutes: 3
+    image: images/step-6.jpg
+    image_alt: Curled orange shrimp in the creamy soup.
+    video_timestamp: 35.5
+notes:
+  - The reel shows two eggs. Other quantities and cooking times are estimates. The archive identifies
+    the paste as peanut butter. Bok choy, salt and white pepper are suggestions for the greens and
+    seasonings. Straining the stock removes small pieces of shell.

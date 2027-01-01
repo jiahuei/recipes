@@ -1,0 +1,110 @@
+id: citrus-salt-crusted-sea-bream
+title: Citrus Salt-Crusted Sea Bream
+native_title: null
+romanized_title: null
+description: Break open the fragrant salt shell at the table. A layer of citrus and thyme perfumes
+  the whole fish as it cooks.
+detailed_description: |-
+  One whole gilt-head bream of about 500 g should serve two. Have it gutted with the scales
+  left on. Allow roughly 15 minutes for prep. The fish weight, other ingredient amounts and
+  yield are estimates. Adele gives the air fryer temperature, cooking time and rest.
+
+  Zest 1 lemon and 1 orange, then cut thin slices from both fruits. Blend the zest into
+  about 1 kg of fine sea salt. Slice 2 garlic cloves. Sprinkle a little citrus salt inside
+  the fish, then tuck in slices of lemon and orange, the garlic and 3 sprigs of thyme.
+
+  Line the air fryer basket with parchment trimmed to fit. Spread a shallow bed of citrus
+  salt the size of the fish. Lay the bream on it and pack the remaining salt over the fish
+  to seal it completely. The salt will form a crust without added water.
+
+  Air-fry at 185°C for about 20 minutes, until the thickest part of the fish reaches 63°C.
+  Let it rest in its crust for 5–7 minutes. Crack open the shell, brush away loose salt and
+  peel off the skin. Lift the fillets away from the bones and divide them between two
+  plates.
+
+cuisine: Italian
+tags:
+  - seafood
+  - fish
+  - sea-bream
+  - citrus
+  - air-fryer
+  - salt-crust
+
+source:
+  author: Adele
+  video: ScreenRecording_02-22-2026 12-27-48_1.mov
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 15
+  cook_minutes: 20
+  resting_minutes: 7
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 84
+
+ingredients:
+  - item: Gilt-head bream
+    quantity: 1
+    unit: null
+    preparation: Whole and gutted with scales intact
+    notes: About 500 g
+    estimated: false
+  - item: Lemon
+    quantity: 1
+    unit: null
+    preparation: Zested and thinly sliced
+  - item: Orange
+    quantity: 1
+    unit: null
+    preparation: Zested and thinly sliced
+  - item: Garlic
+    quantity: 2
+    unit: clove
+    preparation: Sliced
+  - item: Thyme
+    quantity: 3
+    unit: sprig
+  - item: Sea salt
+    quantity: 1
+    unit: kg
+    variety: Fine
+
+steps:
+  - title: Make citrus salt
+    instruction: Zest both fruits and blend the zest with the fine salt. Cut thin slices from each
+      fruit.
+    image: images/step-1.jpg
+    video_timestamp: 9
+  - title: Fill the fish
+    instruction: Leave the scales on the gutted bream. Arrange a little citrus salt, orange, lemon,
+      garlic and thyme inside the cavity.
+    image: images/step-2.jpg
+    video_timestamp: 39
+  - title: Seal the crust
+    instruction: Line the air fryer basket with parchment, trim the edges and spread a bed of salt.
+      Lay down the fish and pack the rest of the salt over it. No water needed.
+    image: images/step-3.jpg
+    video_timestamp: 64
+  - title: Bake and crack
+    instruction: Air-fry at 185°C for about 20 minutes, until the thickest part reaches 63°C. Rest
+      5–7 minutes. Crack the shell, lift off the skin and separate the fillets from the bones.
+    duration_minutes: 20
+    image: images/step-4.jpg
+    video_timestamp: 72
+
+notes:
+  - Adele specifies 185°C, about 20 minutes of cooking and a 5–7 minute rest. The prep time is an
+    estimate.
+  - The salt forms a shell. Remove it before serving.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

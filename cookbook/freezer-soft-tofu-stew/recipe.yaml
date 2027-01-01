@@ -1,0 +1,112 @@
+id: freezer-soft-tofu-stew
+title: Korean Soft Tofu Stew Freezer Kits
+native_title: null
+romanized_title: null
+cuisine: Korean
+tags:
+  - stew
+  - tofu
+  - tauhu
+  - eggs
+  - gochugaru
+  - make-ahead
+source:
+  author: joexfitness
+  video: 013 - Spicy Korean Soft Tofu Stew Meal Prep - @joexfitness.mp4
+  url: https://www.instagram.com/joexfitness/reel/DgTHdPuCGmG/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 15
+  resting_minutes: null
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Onion
+    quantity: 1
+    unit: null
+    preparation: Thinly sliced
+  - item: Scallions
+    quantity: 2
+    unit: null
+    preparation: Sliced
+  - item: Gochugaru
+    quantity: 2
+    unit: tbsp
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+  - item: Sesame seeds
+    quantity: 2
+    unit: tsp
+  - item: Sesame oil
+    quantity: 2
+    unit: tsp
+  - item: Soft tofu
+    quantity: 600
+    unit: g
+  - item: Beef bone broth
+    quantity: 600
+    unit: ml
+  - item: Eggs
+    quantity: 2
+    unit: null
+description: Freeze soft tofu, sliced onion and a spoonful of chili paste in individual portions.
+  Simmer a portion in beef bone broth and crack in an egg just before serving.
+detailed_description: |-
+  Allow about 10 minutes to assemble two single-serving kits, plus time to freeze solid and around 15 minutes to cook each portion. Quantities and times are estimates.
+
+  The reel shows a stack of kits. This version makes two and uses one egg per bowl, as shown. Freezing gives the tofu a more porous texture.
+
+  Thinly slice 1 onion and chop 2 scallions. Divide them between two freezer containers.
+
+  Combine 2 tablespoons gochugaru with 1 tablespoon oyster sauce, 2 teaspoons sesame seeds and 2 teaspoons sesame oil in a small bowl. Spoon half into each container.
+
+  Divide 600 g soft tofu between the containers in large spoonfuls. Leave space for expansion, seal and freeze until solid. Keep 600 ml beef bone broth and 2 eggs separate for cooking.
+
+  For each bowl, bring 300 ml beef bone broth to a boil in a small saucepan. Slide in one frozen portion and return to a simmer over medium heat. Cook for about 10–12 minutes, stirring gently to dissolve the paste, until the onions are tender and the tofu is hot throughout.
+
+  Crack 1 egg into the bubbling stew. Cover and simmer for about 3 minutes or until the egg is set. Serve hot.
+image: images/cover.jpg
+image_alt: Soft tofu coated in red broth on a wooden spoon.
+cover_timestamp: 5.5
+steps:
+  - title: Chop the vegetables
+    instruction: Thinly slice 1 onion and chop 2 scallions. Divide them between two freezer containers.
+    image: images/step-1.jpg
+    image_alt: A knife slicing green scallion tops.
+    video_timestamp: 19.5
+  - title: Mix the seasoning
+    instruction: Combine 2 tablespoons gochugaru with 1 tablespoon oyster sauce, 2 teaspoons sesame
+      seeds and 2 teaspoons sesame oil in a small bowl. Spoon half into each container.
+    image: images/step-2.jpg
+    image_alt: A spoonful of thick red chili seasoning.
+    video_timestamp: 24.5
+  - title: Pack the kits
+    instruction: Divide 600 g soft tofu between the containers in large spoonfuls. Leave space
+      for expansion, seal and freeze until solid. Keep 600 ml beef bone broth and 2 eggs separate
+      for cooking.
+    image: images/step-3.jpg
+    image_alt: Soft tofu dropping into a container with onion and chili paste.
+    video_timestamp: 32.5
+  - title: Simmer one portion
+    instruction: For each bowl, bring 300 ml beef bone broth to a boil in a small saucepan. Slide
+      in one frozen portion and return to a simmer over medium heat. Cook for about 10–12 minutes,
+      stirring gently to dissolve the paste, until the onions are tender and the tofu is hot throughout.
+    image: images/step-4.jpg
+    image_alt: Onion slices and tofu simmering in red broth.
+    video_timestamp: 43.5
+    duration_minutes: 12
+  - title: Finish with an egg
+    instruction: Crack 1 egg into the bubbling stew. Cover and simmer for about 3 minutes or until
+      the egg is set. Serve hot.
+    image: images/step-5.jpg
+    image_alt: An egg falling into the simmering stew.
+    video_timestamp: 48.5
+    duration_minutes: 3
+notes:
+  - The reel shows a stack of kits. This version makes two and uses one egg per bowl, as shown.
+    Freezing gives the tofu a more porous texture.

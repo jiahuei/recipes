@@ -1,0 +1,121 @@
+id: kombu-fish-soup
+title: Kombu Fish Soup
+native_title: 昆布鮮魚湯
+romanized_title: null
+description: A gentle simmer keeps the broth clear and the fish delicate. Thick fish steaks go in
+  ahead of the thin slices.
+detailed_description: |-
+  For about four bowls, allow 20 minutes for preparation and 15 minutes for cooking.
+  These quantities, times and the yield are estimates. The recording uses thick
+  threadfin steaks and thin slices of sea bass, which go into the broth at different
+  times.
+
+  Bring 1.5 litres water to a boil in a soup pot. Turn off the heat and steep a piece of
+  dried kombu about 10 cm long while preparing the fish. Clean 400 g threadfin steaks
+  and 200 g sliced sea bass, removing any remaining scales and blood near the backbone.
+  Rub with a little salt and rice wine, rinse gently and drain.
+
+  Lift the kombu from the pot and cut it into slivers for serving. Bring the broth back
+  to just below a simmer. Add the thick threadfin steaks and a splash of rice wine.
+  Lower the heat to keep the surface barely bubbling so the broth stays clear.
+
+  Trim a handful of golden needle mushrooms and add them to the pot, followed by the
+  thin sea bass slices. Season with salt, white pepper and a pinch of rock sugar. Gently
+  cook until the fish flakes readily. Ladle the soup into bowls and finish with the
+  kombu slivers, sliced scallion and shredded ginger.
+
+cuisine: null
+tags:
+  - soup
+  - seafood
+  - fish
+  - kombu
+  - sea-bass
+  - mushrooms
+
+source:
+  author: 阿慶師
+  video: ScreenRecording_08-28-2026 17-57-25_1.mov
+  url: null
+
+servings: 4
+time:
+  prep_minutes: 20
+  cook_minutes: 15
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 55
+
+ingredients:
+  - item: Water
+    quantity: 1.5
+    unit: l
+  - item: Dried kombu
+    quantity: 1
+    unit: piece
+    notes: About 10 cm long
+  - item: Threadfin
+    quantity: 400
+    unit: g
+    preparation: Cut into thick steaks
+  - item: Sea bass
+    quantity: 200
+    unit: g
+    preparation: Thinly sliced
+  - item: Salt
+    quantity: null
+    unit: null
+  - item: Rice wine
+    quantity: null
+    unit: null
+  - item: Golden needle mushrooms
+    quantity: 1
+    unit: handful
+    preparation: Trimmed
+  - item: White pepper
+    quantity: null
+    unit: null
+  - item: Rock sugar
+    quantity: 1
+    unit: pinch
+  - item: Scallion
+    quantity: null
+    unit: null
+    preparation: Sliced
+  - item: Ginger
+    quantity: null
+    unit: null
+    preparation: Shredded
+
+steps:
+  - title: Steep the kombu
+    instruction: Bring water to a boil. Turn off the heat and steep kombu while you prepare the
+      fish. Lift out and reserve.
+    image: images/step-1.jpg
+    video_timestamp: 10
+  - title: Prepare the fish
+    instruction: Clean the fish and remove scales and blood along the backbone. Rub with salt and
+      rice wine. Rinse gently and drain.
+    image: images/step-2.jpg
+    video_timestamp: 32
+  - title: Start with the steaks
+    instruction: Bring the broth almost to a simmer. Add thick steaks and a splash of rice wine.
+      Keep the surface barely bubbling.
+    image: images/step-3.jpg
+    video_timestamp: 35
+  - title: Add mushrooms and fillets
+    instruction: Add mushrooms, then sea bass slices. Season with salt, pepper and a little rock
+      sugar. Cook until the fish flakes. Finish with slivered kombu, scallion and ginger.
+    image: images/step-4.jpg
+    video_timestamp: 48
+
+notes:
+  - Start the thicker threadfin steaks before the thin sea bass slices. The recording suggests adapting
+    the choice of fresh fish.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true

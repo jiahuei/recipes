@@ -1,0 +1,108 @@
+id: cheesy-garlic-bread
+title: Cheesy Garlic Bread
+native_title: null
+romanized_title: null
+description: Soft garlic mashed with butter and parsley gets tucked under a bubbling layer of mozzarella.
+detailed_description: |-
+  One large loaf of ciabatta or whole wheat bread makes about four servings. Plan on 10
+  minutes of prep and 20 minutes of cooking. These times and the yield are estimates,
+  apart from the 15-minute bake specified in the recording.
+
+  Preheat the oven to 230°C. Peel the cloves from 1 head of garlic. Gently sauté them in
+  3 tablespoons olive oil in a small pan over low heat, stirring often so the cloves
+  soften without scorching. Cool slightly and mash with 2 tablespoons softened butter,
+  salt, black pepper, paprika and a pinch of finely chopped parsley.
+
+  Split the loaf lengthwise and set both halves cut side up on a baking tray. Spread the
+  garlic butter to the edges and add enough grated mozzarella to cover the bread. Dust
+  with more paprika if you like. Bake for about 15 minutes until the edges are crisp and
+  the cheese is bubbling and golden. Cut across the loaf and serve warm.
+
+cuisine: null
+tags:
+  - side-dish
+  - bread
+  - garlic
+  - mozzarella
+  - baked
+
+source:
+  author: Ferahkitchen
+  video: ScreenRecording_08-28-2026 14-48-29_1.mov
+  url: null
+
+servings: 4
+time:
+  prep_minutes: 10
+  cook_minutes: 20
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 11
+
+ingredients:
+  - item: Ciabatta
+    quantity: 1
+    unit: loaf
+    notes: Large
+    alternatives:
+      - Whole wheat bread
+  - item: Garlic
+    quantity: 1
+    unit: head
+    preparation: Peeled
+  - item: Olive oil
+    quantity: 3
+    unit: tbsp
+  - item: Butter
+    quantity: 2
+    unit: tbsp
+    preparation: Softened
+  - item: Salt
+    quantity: null
+    unit: null
+  - item: Black pepper
+    quantity: null
+    unit: null
+  - item: Paprika
+    quantity: null
+    unit: null
+  - item: Parsley
+    quantity: 1
+    unit: pinch
+    preparation: Finely chopped
+  - item: Mozzarella
+    quantity: null
+    unit: null
+    preparation: Grated
+    notes: Enough to cover both halves
+
+steps:
+  - title: Mash the garlic
+    instruction: Preheat the oven to 230°C. Gently sauté peeled garlic in olive oil until soft,
+      stirring often. Cool slightly and mash with butter, salt, pepper, paprika and parsley.
+    image: images/step-1.jpg
+    video_timestamp: 2
+  - title: Spread and top
+    instruction: Split the loaf lengthwise and set both halves cut side up on a tray. Spread the
+      garlic butter to the edges and cover with mozzarella.
+    image: images/step-2.jpg
+    video_timestamp: 5
+  - title: Bake until golden
+    instruction: Dust with paprika if you like. Bake about 15 minutes, watching for browned cheese
+      and crisp edges. Slice and serve warm.
+    duration_minutes: 15
+    image: images/step-3.jpg
+    video_timestamp: 8
+
+notes:
+  - The ingredient quantities and 15-minute bake at 230°C come from the recipe text in the recording.
+
+estimated:
+  quantities: false
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

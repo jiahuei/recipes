@@ -1,0 +1,179 @@
+id: seafood-bisque-risotto
+title: Seafood Bisque Risotto
+native_title: Risotto ai Frutti di Mare
+romanized_title: null
+description: Prawn shells, brandy and tomato make a deeply colored bisque for Carnaroli rice. The
+  mussel juices go in before the first ladle of bisque.
+detailed_description: |-
+  Allow roughly 25 minutes to prepare and 1 hour 40 minutes to cook this risotto for
+  two. The recording specifies 120 g of rice and an hour for the bisque. The yield,
+  overall timings and other amounts are estimates.
+
+  Peel 300 g whole prawns and save the heads and shells. Dice 1 small onion, 1 carrot
+  and 1 celery rib. Sweat them in olive oil over medium-low heat in a deep saucepan for
+  5 minutes. Stir in the prawn heads, shells and 1 chopped tomato and cook another 5
+  minutes. Take the pan off the heat to add a splash of brandy, then return to the heat
+  and cook off the alcohol. Stir in 1 tablespoon tomato paste and a little salt.
+
+  Off the heat, add a handful of ice, black pepper and 1 litre of water. Simmer gently
+  for about an hour. Cool slightly, blend carefully and strain through a fine sieve.
+  Keep the bisque hot.
+
+  Divide ½ cup white wine between the mussels, prawns and rice. In a covered pan, steam
+  400 g cleaned mussels with 1 garlic clove, olive oil and a splash of the wine until
+  they open. Discard any closed mussels, strain and save the juices and remove the meat,
+  leaving a few in their shells for garnish. Sear the prawns in a hot skillet with oil
+  and a second garlic clove, deglaze with a splash of wine and remove. Flash-cook 150 g
+  sliced squid separately for less than a minute. Chop the prawns and squid.
+
+  Toast 120 g Carnaroli rice in olive oil in a wide pan over medium heat. Pour in the
+  remaining wine, followed by the strained mussel juices. Stir in hot bisque a ladle at
+  a time for about 14 minutes, tasting for a tender grain with a little bite. Return the
+  prawns and squid for the final 1–2 minutes to finish cooking without toughening them.
+  Once opaque, add the mussels and turn off the heat. Stir in olive oil and chopped
+  parsley and serve with the reserved mussels.
+
+cuisine: Italian
+tags:
+  - rice
+  - risotto
+  - seafood
+  - shrimp
+  - prawn
+  - udang
+  - mussels
+  - squid
+  - sotong
+  - bisque
+
+source:
+  author: Mauro Bortignon
+  video: ScreenRecording_09-21-2026 00-57-27_1.MP4
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 25
+  cook_minutes: 100
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 1
+
+ingredients:
+  - item: Rice
+    quantity: 120
+    unit: g
+    estimated: false
+    variety: Carnaroli
+  - item: Whole prawns
+    quantity: 300
+    unit: g
+    preparation: Peeled, heads and shells reserved
+  - item: Mussels
+    quantity: 400
+    unit: g
+    preparation: Cleaned
+  - item: Squid
+    quantity: 150
+    unit: g
+    preparation: Sliced
+  - item: Onion
+    quantity: 1
+    unit: null
+    preparation: Diced
+    notes: Small
+  - item: Carrot
+    quantity: 1
+    unit: null
+    preparation: Diced
+  - item: Celery
+    quantity: 1
+    unit: rib
+    preparation: Diced
+  - item: Garlic
+    quantity: 2
+    unit: clove
+  - item: Olive oil
+    quantity: null
+    unit: null
+  - item: Parsley
+    quantity: null
+    unit: null
+    preparation: Chopped
+  - item: Tomato
+    quantity: 1
+    unit: null
+    preparation: Chopped
+  - item: Tomato paste
+    quantity: 1
+    unit: tbsp
+  - item: Brandy
+    quantity: 1
+    unit: splash
+  - item: White wine
+    quantity: 0.5
+    unit: cup
+    preparation: Divided
+  - item: Ice
+    quantity: 1
+    unit: handful
+  - item: Water
+    quantity: 1
+    unit: l
+  - item: Salt
+    quantity: null
+    unit: null
+  - item: Black pepper
+    quantity: null
+    unit: null
+
+steps:
+  - title: Start the bisque
+    instruction: Sweat onion, celery and carrot in oil for 5 minutes. Stir in prawn heads, shells
+      and tomato for another 5 minutes. Add brandy off the heat, then cook it off. Stir in tomato
+      paste and a little salt.
+    duration_minutes: 10
+    image: images/step-1.jpg
+    video_timestamp: 41
+  - title: Simmer and strain
+    instruction: Remove the pot from the heat, add ice, then pepper and 1 L water. Simmer about
+      an hour. Cool slightly, blend carefully, strain through a fine sieve and keep hot.
+    duration_minutes: 60
+    image: images/step-2.jpg
+    video_timestamp: 63
+  - title: Steam the mussels
+    instruction: Cover and cook the mussels with garlic, oil and a splash of white wine until open.
+      Discard any closed shells. Shell the mussels, saving a few to garnish, and strain the juices.
+    image: images/step-3.jpg
+    video_timestamp: 80
+  - title: Sear the seafood
+    instruction: Sear prawns with garlic and oil, deglaze with wine and remove. Flash-cook squid
+      separately for under a minute. Set aside.
+    image: images/step-4.jpg
+    video_timestamp: 100
+  - title: Cook the rice
+    instruction: Toast the rice in olive oil. Add white wine, then mussel liquor. Stir in hot bisque
+      a ladle at a time for about 14 minutes, tasting as the rice softens.
+    duration_minutes: 14
+    image: images/step-5.jpg
+    video_timestamp: 139
+  - title: Finish off heat
+    instruction: Chop and return prawns and squid for the final 1–2 minutes. Cook until opaque,
+      add mussels and turn off the heat. Stir in olive oil and parsley.
+    duration_minutes: 2
+    image: images/step-6.jpg
+    video_timestamp: 153
+
+notes:
+  - Strain the mussel juices and add them to the rice before the first ladle of bisque.
+  - The demonstration uses 120 g of rice and simmers the bisque for an hour.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

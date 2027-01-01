@@ -1,0 +1,140 @@
+id: caramel-braised-pork-belly-and-eggs
+title: Caramel-Braised Pork Belly and Eggs
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - pork
+  - pork-belly
+  - eggs
+  - caramel
+  - soy-sauce
+  - kicap
+  - braised
+description: >-
+  Deep amber caramel colors small cubes of pork belly and whole boiled eggs. Mushroom oyster
+  sauce adds a savory edge to the glossy braising liquid.
+detailed_description: |-
+  For about 6 servings, allow 20 minutes for prep and 90 minutes for cooking. The cook stresses
+  deep amber caramel and omits shallots and star anise. This smaller batch uses estimated
+  amounts and times. Soy sauce, rice wine and rock sugar are suggested for the unlabeled
+  seasonings.
+
+  Pat 1 kg skin-on pork belly dry and cut into 2 cm cubes. Smash 20 g ginger with the flat of a
+  cleaver. Have 6 peeled hard-boiled eggs ready.
+
+  Heat 2 tsp neutral oil and 2 tbsp sugar in a wide heavy pan over medium-low heat. Stir until
+  the sugar melts and turns deep amber, about 5 minutes. Have the pork close by so the caramel
+  does not burn.
+
+  Carefully slide the pork into the pan, watching for spatters. Add the ginger, raise the heat
+  to medium and stir for about 8 minutes, until the pork takes on color and some fat renders.
+
+  Stir in 3 tbsp soy sauce and 2 tbsp vegetarian mushroom oyster sauce. Roll the eggs gently
+  among the pork. Add 1 tbsp rice wine, 10 g crushed rock sugar, 400 ml water and 1 knotted
+  scallion.
+
+  Bring to a simmer, cover and cook on low for 60–70 minutes, turning the eggs occasionally. Add
+  a splash of water if the pan looks dry. When the pork yields easily to a fork, remove the
+  scallion and ginger. Uncover and simmer until the sauce coats a spoon. Serve over cooked rice.
+
+source:
+  author: jasmine_cozyhome
+  video: 004 - Braised Pork Belly and Eggs - @jasmine_cozyhome.mp4
+  url: https://www.instagram.com/jasmine_cozyhome/reel/DhhQoZlBn6W/
+servings: 6
+time:
+  prep_minutes: 20
+  cook_minutes: 90
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+ingredients:
+  - item: Skin-on pork belly
+    quantity: 1
+    unit: kg
+  - item: Eggs
+    quantity: 6
+    unit: null
+    preparation: Hard-boiled and peeled
+  - item: Neutral oil
+    quantity: 2
+    unit: tsp
+  - item: Sugar
+    quantity: 2
+    unit: tbsp
+  - item: Ginger
+    quantity: 20
+    unit: g
+  - item: Soy sauce
+    quantity: 3
+    unit: tbsp
+  - item: Vegetarian mushroom oyster sauce
+    quantity: 2
+    unit: tbsp
+  - item: Rice wine
+    quantity: 1
+    unit: tbsp
+  - item: Rock sugar
+    quantity: 10
+    unit: g
+  - item: Water
+    quantity: 400
+    unit: ml
+  - item: Scallion
+    quantity: 1
+    unit: null
+  - item: Cooked rice
+    quantity: null
+    unit: null
+    notes: For serving
+
+image: images/cover.jpg
+image_alt: A glossy brown egg lifted from the caramelized pork.
+cover_timestamp: 71.5
+steps:
+  - title: Prepare the pork and eggs
+    instruction: Pat 1 kg skin-on pork belly dry and cut into 2 cm cubes. Smash 20 g ginger with the
+      flat of a cleaver. Have 6 peeled hard-boiled eggs ready.
+    image: images/step-1.jpg
+    image_alt: Small cubes of pork belly showing alternating fat and lean.
+    video_timestamp: 10.5
+  - title: Caramelize the sugar
+    instruction: Heat 2 tsp neutral oil and 2 tbsp sugar in a wide heavy pan over medium-low heat.
+      Stir until the sugar melts and turns deep amber, about 5 minutes. Have the pork close by so
+      the caramel does not burn.
+    duration_minutes: 5
+    image: images/step-2.jpg
+    image_alt: Deep amber caramel pooling in a stainless steel pan.
+    video_timestamp: 26.5
+  - title: Brown the meat
+    instruction: Carefully slide the pork into the pan, watching for spatters. Add the ginger, raise
+      the heat to medium and stir for about 8 minutes, until the pork takes on color and some fat
+      renders.
+    duration_minutes: 8
+    image: images/step-3.jpg
+    image_alt: Pork cubes turning golden in the caramel.
+    video_timestamp: 35.5
+  - title: Coat the eggs
+    instruction: Stir in 3 tbsp soy sauce and 2 tbsp vegetarian mushroom oyster sauce. Roll the eggs
+      gently among the pork. Add 1 tbsp rice wine, 10 g crushed rock sugar, 400 ml water and 1 knotted
+      scallion.
+    image: images/step-4.jpg
+    image_alt: Whole eggs mixed into the browned pork.
+    video_timestamp: 47.5
+  - title: Braise until tender
+    instruction: Bring to a simmer, cover and cook on low for 60–70 minutes, turning the eggs occasionally.
+      Add a splash of water if the pan looks dry. When the pork yields easily to a fork, remove the
+      scallion and ginger. Uncover and simmer until the sauce coats a spoon. Serve over cooked rice.
+    duration_minutes: 70
+    image: images/step-5.jpg
+    image_alt: A knotted scallion resting on the braising pork and eggs.
+    video_timestamp: 64.5
+notes:
+  - The cook stresses deep amber caramel and omits shallots and star anise. This smaller batch uses
+    estimated amounts and times. Soy sauce, rice wine and rock sugar are suggested for the unlabeled
+    seasonings.

@@ -1,0 +1,163 @@
+id: clay-pot-black-bean-fish
+title: Clay Pot Black Bean Fish
+native_title: 薑蔥豉汁魚腩煲
+romanized_title: null
+description: A hot oil dressing of fermented black beans, ginger and garlic flavors the fish belly.
+  Shallots protect the bottom of the clay pot.
+detailed_description: |-
+  For two servings, start with about 450 g of fresh, meaty fish belly. Plan on 20 minutes
+  for prep including a 10-minute marinade, then about 10 minutes at the stove. The video
+  specifies the sugar, starch, marinating time and covered cooking time. The yield and
+  remaining amounts are estimates.
+
+  Clean the fish belly, scraping off any dark membrane. Make shallow cuts beside the bones
+  without cutting through. In a heatproof bowl, combine 1 tablespoon each of minced ginger,
+  minced garlic and chopped fermented black beans. Slice 2 scallions and add them, reserving
+  some greens for serving. Heat 2 tablespoons of cooking oil in a small pan until
+  shimmering. Pour it over the aromatics, then stir in 1 tablespoon each of light soy sauce
+  and oyster sauce, ½ teaspoon of sugar and 1 teaspoon of cornstarch. Coat both sides of the
+  fish and marinate for 10 minutes.
+
+  Warm a little oil in a stovetop-safe clay pot over medium heat. Sauté 4 halved shallots, a
+  few pieces of ginger and some peeled garlic cloves until fragrant. Lay the fish on this
+  bed of aromatics and scrape in the remaining dressing. Pour about 2 tablespoons of
+  Cantonese rice wine around the edge and cover. The fish releases its own juices, so leave
+  out water.
+
+  Cook over medium-low heat for about 8 minutes, until the fish flakes easily. Scatter the
+  reserved scallion greens over the fish and spoon the black bean sauce over each serving.
+
+cuisine: Cantonese
+tags:
+  - seafood
+  - fish
+  - black-beans
+  - ginger
+  - clay-pot
+  - braised
+
+source:
+  author: 粤语厨房
+  video: ScreenRecording_09-12-2026 01-35-08_1.MP4
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 10
+  resting_minutes: 0
+  marinating_minutes: 10
+
+image: images/cover.jpg
+cover_timestamp: 7
+
+ingredients:
+  - item: Fish belly
+    quantity: 450
+    unit: g
+    preparation: Cleaned
+    notes: Choose a fresh, meaty piece
+  - item: Ginger
+    quantity: 1
+    unit: tbsp
+    preparation: Minced
+    group: Dressing
+  - item: Garlic
+    quantity: 1
+    unit: tbsp
+    preparation: Minced
+    group: Dressing
+  - item: Fermented black beans
+    quantity: 1
+    unit: tbsp
+    preparation: Chopped
+    group: Dressing
+  - item: Scallion
+    quantity: 2
+    unit: null
+    preparation: Sliced
+    notes: Reserve some greens for serving
+    group: Dressing
+  - item: Cooking oil
+    quantity: 2
+    unit: tbsp
+    preparation: Heated
+    group: Dressing
+  - item: Light soy sauce
+    quantity: 1
+    unit: tbsp
+    group: Dressing
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+    group: Dressing
+  - item: Sugar
+    quantity: 0.5
+    unit: tsp
+    group: Dressing
+    estimated: false
+  - item: Cornstarch
+    quantity: 1
+    unit: tsp
+    group: Dressing
+    estimated: false
+  - item: Cooking oil
+    quantity: null
+    unit: null
+    notes: A little for sautéing
+    group: Clay pot
+  - item: Shallot
+    quantity: 4
+    unit: null
+    preparation: Halved
+    group: Clay pot
+  - item: Ginger
+    quantity: null
+    unit: null
+    preparation: Cut into pieces
+    group: Clay pot
+  - item: Garlic
+    quantity: null
+    unit: null
+    preparation: Peeled
+    group: Clay pot
+  - item: Cantonese rice wine
+    quantity: 2
+    unit: tbsp
+    group: Clay pot
+
+steps:
+  - title: Make the dressing
+    instruction: Scrape any dark membrane from the fish and lightly score near the bones. In a heatproof
+      bowl, combine minced ginger and garlic, black beans and sliced scallion, reserving some greens.
+      Pour 2 tbsp hot oil over them, then mix in both sauces, sugar and starch.
+    image: images/step-1.jpg
+    video_timestamp: 31
+  - title: Marinate both sides
+    instruction: Coat the fish all over with the dressing and marinate for 10 minutes.
+    duration_minutes: 10
+    image: images/step-2.jpg
+    video_timestamp: 44
+  - title: Cook in the clay pot
+    instruction: Warm a little oil in a stovetop-safe clay pot. Sauté the shallots, ginger pieces
+      and garlic cloves over medium heat until fragrant. Add the fish with all its marinade. Pour
+      wine around the edge and cover without adding water.
+    image: images/step-3.jpg
+    video_timestamp: 51
+  - title: Finish with scallions
+    instruction: Cook over medium-low for about 8 minutes, until the flesh flakes easily. Sprinkle
+      with the remaining scallion.
+    duration_minutes: 8
+    image: images/step-4.jpg
+    video_timestamp: 59
+
+notes:
+  - The demonstration uses ½ teaspoon of sugar, 1 teaspoon of starch, a 10-minute marinade and about
+    8 minutes of covered cooking.
+  - The video shows extra ginger and garlic under the fish with the shallots. The cook pours wine
+    twice around the rim. Two tablespoons is an estimate.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true

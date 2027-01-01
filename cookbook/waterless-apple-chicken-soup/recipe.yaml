@@ -1,0 +1,100 @@
+id: waterless-apple-chicken-soup
+title: Waterless Apple Chicken Soup
+native_title: null
+romanized_title: null
+description: Apple and red onion soften beneath the chicken. A tight lid holds the steam so the
+  cabbage and fruit can supply the broth.
+detailed_description: |-
+  Use a deep, heavy pot with a tight lid and enough room for 4 chicken leg quarters in a
+  single layer. This makes about four portions. Estimate 10 minutes for preparation,
+  then cook for about 35 minutes as shown in the recording. The amounts of fruit and
+  vegetables and the yield are estimates.
+
+  Separate the leaves of 1 small napa cabbage. Core and dice 2 apples and chop 2 small
+  red onions. Line the bottom and sides of the pot with the cabbage, then scatter the
+  apple and onion over it. Lay the chicken on top, skin side up. Leave out added water
+  and seasoning. The cabbage, apples and onions soften beneath the chicken and release
+  their juices into the pot.
+
+  Cover tightly to trap the steam. Cook gently over low heat for about 35 minutes,
+  checking that the thickest part of each leg reaches 74°C and continuing if needed.
+  Divide the chicken and soft cabbage among bowls. Spoon in the apple and onion and pour
+  the broth over the top.
+
+cuisine: null
+tags:
+  - soup
+  - chicken
+  - apple
+  - cabbage
+  - chinese-cabbage
+  - one-pot
+
+source:
+  author: densonccc
+  video: ScreenRecording_04-11-2026 21-19-13_1.MP4
+  url: null
+
+servings: 4
+time:
+  prep_minutes: 10
+  cook_minutes: 35
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 31
+
+ingredients:
+  - item: Chicken leg quarter
+    quantity: 4
+    unit: null
+    estimated: false
+  - item: Napa cabbage
+    quantity: 1
+    unit: null
+    preparation: Leaves separated
+    notes: Small
+  - item: Apple
+    quantity: 2
+    unit: null
+    preparation: Cored and diced
+  - item: Red onion
+    quantity: 2
+    unit: null
+    preparation: Chopped
+    notes: Small
+
+steps:
+  - title: Prepare the produce
+    instruction: Separate the cabbage leaves and cut the apples and onions into small pieces.
+    image: images/step-1.jpg
+    video_timestamp: 7
+  - title: Layer the pot
+    instruction: Line a deep heavy pot with cabbage and scatter in the apples and onions. Arrange
+      chicken skin side up in one layer. The fruit and vegetables supply all the liquid.
+    image: images/step-2.jpg
+    video_timestamp: 13
+  - title: Trap the steam
+    instruction: Fit the lid tightly. Cook gently over low heat for about 35 minutes. Check the
+      thickest part of the chicken reaches 74°C and continue if needed.
+    duration_minutes: 35
+    image: images/step-3.jpg
+    video_timestamp: 24
+  - title: Serve with the juices
+    instruction: Transfer the chicken and softened cabbage to bowls. Ladle the apple and onion broth
+      over them.
+    image: images/step-4.jpg
+    video_timestamp: 27
+
+notes:
+  - The recording uses four ingredients with no added water or seasoning. The 35-minute cooking
+    time is a guide.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
