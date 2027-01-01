@@ -19,6 +19,14 @@ npx --yes prettier@3.8.3 --write QUICKSTART.md docs/CONVENTIONS.md
 
 [Prettier](.prettierrc) preserves prose wrapping. [EditorConfig](.editorconfig) sets two spaces for YAML and four for Python. [Prettier’s exclusions](.prettierignore) keep local task records and generated cookbook pages out of formatting checks.
 
+## GitHub Pages
+
+Select **GitHub Actions** under **Settings → Pages → Build and deployment → Source**. The `github-pages` environment must allow deployments from `main` and same-repository pull requests.
+
+The [deployment workflow](.github/workflows/deploy.yml) publishes `main` at the site root and each open same-repository PR at `pr-preview/<number>/`. After deployment, it updates one comment per PR with the preview link and commit. Closing the PR removes the preview and updates the comment. Video links still require a local copy of the cookbook and recordings.
+
+Run `node --test tests/pages-preview.test.cjs` to check packaging and comment updates locally.
+
 ## Working with the cookbook
 
 Open [index.html](index.html) from disk to browse the recipes. The pages and stills work offline. Original recordings and import archives stay on your machine. See the [cookbook conventions](docs/CONVENTIONS.md) before working with source material.

@@ -1,0 +1,13 @@
+{
+  "root": "",
+  "paths": [
+    "index.html",
+    "catalog.md",
+    "recipe.html",
+    "recipe.md",
+    "recipe-images/*.jpg",
+    "cookbook/*/recipe.html",
+    "cookbook/*/recipe.md",
+    "cookbook/*/images/*.jpg"
+  ]
+}
