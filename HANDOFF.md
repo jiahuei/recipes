@@ -4,7 +4,7 @@ For a worked example of reviewing a video, choosing titles and extracting stills
 
 ## Using the cookbook
 
-Open [index.html](index.html) directly in a browser. Each recipe includes an ingredient checklist, cook mode, a printable layout and a collapsible full method. Its HTML embeds the JPEGs and fonts for offline use. The [catalog](catalog.md) lists 107 recordings, one for each of the 96 recipes and 11 other recordings.
+Open [index.html](index.html) directly in a browser. Each recipe includes an ingredient checklist, cook mode, a printable layout and a collapsible full method. Its HTML embeds the JPEGs and fonts for offline use. The [catalog](catalog.md) lists 416 recordings, one for each of the 399 recipes and 17 other recordings.
 
 Each `recipe.yaml` is the editable source for its HTML page, Markdown file and catalog entries. Edit [collection.yaml](collection.yaml) for the featured recipe order and the titles and categories of recordings without recipes. The remaining recipes appear alphabetically. Keep one recording per demonstration, using the capture that supplied the stills.
 

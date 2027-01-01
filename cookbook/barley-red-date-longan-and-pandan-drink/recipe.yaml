@@ -1,0 +1,73 @@
+id: barley-red-date-longan-and-pandan-drink
+title: Barley, Red Date, Longan and Pandan Drink
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - drinks
+source:
+  author: georgen_cooking
+  video: 150 - Barley, Red Date, Longan and Pandan Drink - @georgen_cooking.mp4
+  url: https://www.instagram.com/georgen_cooking/reel/DYO_r3rCTLd/
+servings: 4
+time:
+  prep_minutes: 5
+  cook_minutes: 25
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Pearl barley
+    quantity: 50
+    unit: g
+  - item: Red dates
+    quantity: 8
+    unit: null
+  - item: Dried longan
+    quantity: 30
+    unit: g
+  - item: Pandan leaves
+    quantity: 3
+    unit: null
+  - item: Water
+    quantity: 1.5
+    unit: l
+image: images/cover.jpg
+cover_timestamp: 61.031
+image_alt: Glass of amber barley tea
+steps:
+  - title: Rinse
+    instruction: Rinse the barley, dried longan and dates. Split and pit the dates. Wash the pandan
+      leaves and knot them to release their aroma.
+    image: images/step-1.jpg
+    image_alt: Dried fruit rinsed in a metal sieve
+    video_timestamp: 37.406
+  - title: Brew
+    instruction: Put everything in a pot with water. Bring to a boil and simmer 20 minutes until
+      fragrant.
+    image: images/step-2.jpg
+    image_alt: Red dates and pandan in water
+    video_timestamp: 41.344
+    duration_minutes: 20
+  - title: Pour
+    instruction: Serve warm or cool and transfer to a glass jar. Refrigerate for a few hours to
+      serve chilled.
+    image: images/step-3.jpg
+    image_alt: Amber tea poured into a mug
+    video_timestamp: 53.156
+notes:
+  - Amounts marked “about” are estimates.
+description: Pandan perfumes a barley drink sweetened by red dates and dried longan.
+detailed_description: |-
+  For 4 servings, allow 5 minutes for prep and 25 minutes for cooking. The yield and timing are estimates.
+
+  Gather about 50 g pearl barley, about 8 red dates, about 30 g dried longan, about 3 pandan leaves and about 1½ l water.
+
+  Rinse the barley, dried longan and dates. Split and pit the dates. Wash the pandan leaves and knot them to release their aroma.
+
+  Put everything in a pot with water. Bring to a boil and simmer 20 minutes until fragrant.
+
+  Serve warm or cool and transfer to a glass jar. Refrigerate for a few hours to serve chilled.

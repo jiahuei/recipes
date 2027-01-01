@@ -1,0 +1,79 @@
+id: apple-red-date-and-egg-soup-with-goji-berries
+title: Apple, Red Date and Egg Soup with Goji Berries
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - soup
+  - apple
+  - goji-berries
+  - wolfberries
+  - eggs
+  - dessert
+source:
+  author: food_tracklife
+  video: 349 - Apple, Red Date and Egg Soup with Goji Berries - @food_tracklife.mp4
+  url: https://www.instagram.com/food_tracklife/reel/CrpOmGDp_I3/
+servings: 2
+time:
+  prep_minutes: 5
+  cook_minutes: 20
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Apple
+    quantity: 1
+    unit: null
+  - item: Red dates
+    quantity: 6
+    unit: null
+  - item: Goji berries
+    quantity: 1
+    unit: tbsp
+  - item: Dark brown sugar
+    quantity: 15
+    unit: g
+  - item: Hard-boiled eggs
+    quantity: 2
+    unit: null
+  - item: Water
+    quantity: 600
+    unit: ml
+image: images/cover.jpg
+cover_timestamp: 11.165
+image_alt: Apple slices and brown eggs in broth
+steps:
+  - title: Slice
+    instruction: Core and slice apple and pit the dates. Add both to a saucepan.
+    image: images/step-1.jpg
+    image_alt: Sliced apple with red dates
+    video_timestamp: 3.722
+  - title: Combine
+    instruction: Add berries, sugar, peeled eggs and water to cover.
+    image: images/step-2.jpg
+    image_alt: Peeled egg beside berries and sugar
+    video_timestamp: 6.203
+  - title: Simmer
+    instruction: Cover and simmer gently for 20 minutes until apples are soft and eggs lightly
+      stained. Serve warm.
+    image: images/step-3.jpg
+    image_alt: Fruit and eggs simmering together
+    video_timestamp: 10.338
+    duration_minutes: 20
+notes:
+  - The ingredient amounts are estimates based on the sampled frames.
+description: Apple slices and red dates sweeten a warm broth with goji berries and whole eggs.
+detailed_description: |-
+  For about 2 servings, allow 5 minutes to prepare and 20 minutes to cook. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 1 apple, 6 red dates, 1 tbsp goji berries, 15 g dark brown sugar, 2 hard-boiled eggs and 600 ml water.
+
+  Core and slice apple and pit the dates. Add both to a saucepan.
+
+  Add berries, sugar, peeled eggs and water to cover.
+
+  Cover and simmer gently for 20 minutes until apples are soft and eggs lightly stained. Serve warm.

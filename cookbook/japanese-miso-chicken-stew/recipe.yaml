@@ -1,0 +1,92 @@
+id: japanese-miso-chicken-stew
+title: Japanese Miso Chicken Stew
+native_title: 日式味噌炖鸡
+romanized_title: Ri Shi Wei Ceng Dun Ji
+cuisine: Japanese
+tags:
+  - stew
+  - chicken
+  - miso
+  - chicken-thighs
+  - dashi
+source:
+  author: carrieathomee
+  video: 195 - Japanese Miso Chicken Stew - @carrieathomee.mp4
+  url: https://www.instagram.com/carrieathomee/reel/DIYzEZqPf_I/
+servings: 3
+time:
+  prep_minutes: 10
+  cook_minutes: 30
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Chicken thighs
+    quantity: 400
+    unit: g
+  - item: Oil
+    quantity: 1
+    unit: tbsp
+  - item: Garlic
+    quantity: 2
+    unit: clove
+  - item: Potatoes
+    quantity: 2
+    unit: null
+  - item: Carrot
+    quantity: 1
+    unit: null
+  - item: Dashi
+    quantity: 750
+    unit: ml
+  - item: Snap peas
+    quantity: 100
+    unit: g
+  - item: Miso
+    quantity: 3
+    unit: tbsp
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+image: images/cover.jpg
+cover_timestamp: 1.96
+image_alt: Miso stew with bright green snap peas
+steps:
+  - title: Sauté
+    instruction: Fry bite-sized chicken in oil over medium heat until lightly browned. Add garlic
+      and stir until fragrant.
+    image: images/step-1.jpg
+    image_alt: Chicken pieces stirred with a spatula
+    video_timestamp: 21.564
+  - title: Simmer
+    instruction: Add peeled chunks of potato and carrot and pour in dashi. Skim and simmer 20
+      minutes until tender and chicken cooked through.
+    image: images/step-2.jpg
+    image_alt: Dashi poured over chicken and potatoes
+    video_timestamp: 33.327
+    duration_minutes: 20
+  - title: Dissolve miso
+    instruction: Cook peas for 2 minutes. Lower heat and dissolve miso a ladleful at a time. Adjust
+      salt to taste.
+    image: images/step-3.jpg
+    image_alt: Miso dissolved in a ladle of broth
+    video_timestamp: 45.089
+    duration_minutes: 2
+notes:
+  - The ingredient amounts are estimates based on the sampled frames.
+description: Potatoes and carrots simmer with chicken in dashi before a final spoonful of miso
+  and crisp snap peas.
+detailed_description: |-
+  For about 3 servings, allow 10 minutes to prepare and 30 minutes to cook. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 400 g chicken thighs, 1 tbsp oil, 2 cloves garlic, 2 potatoes, 1 carrot, 750 ml dashi, 100 g snap peas, 3 tbsp miso and salt.
+
+  Fry bite-sized chicken in oil over medium heat until lightly browned. Add garlic and stir until fragrant.
+
+  Add peeled chunks of potato and carrot and pour in dashi. Skim and simmer 20 minutes until tender and chicken cooked through.
+
+  Cook peas for 2 minutes. Lower heat and dissolve miso a ladleful at a time. Adjust salt to taste.

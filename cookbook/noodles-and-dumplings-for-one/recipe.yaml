@@ -1,0 +1,87 @@
+id: noodles-and-dumplings-for-one
+title: Noodles and Dumplings for One
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - noodles
+  - scallion
+  - spring-onion
+  - peanut-butter
+  - chilli
+  - chili
+source:
+  author: andyhearnden
+  video: 167 - Noodles and Dumplings for One - @andyhearnden.mp4
+  url: https://www.instagram.com/andyhearnden/reel/DYMfCPNTinQ/
+servings: 1
+time:
+  prep_minutes: 3
+  cook_minutes: 7
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Frozen dumplings
+    quantity: 6
+    unit: null
+    estimated: false
+  - item: Water
+    quantity: 550
+    unit: ml
+  - item: Instant ramen packet
+    quantity: 1
+    unit: null
+    estimated: false
+  - item: Scallion
+    quantity: 1
+    unit: null
+    estimated: false
+  - item: Peanut butter
+    quantity: 1
+    unit: tbsp
+    estimated: false
+  - item: Chilli crisp
+    quantity: 1
+    unit: tsp
+image: images/cover.jpg
+cover_timestamp: 26.595
+image_alt: Scallion garnish on dumplings in broth
+steps:
+  - title: Boil dumplings
+    instruction: Bring water to a boil in a saucepan. Add frozen dumplings and all the ramen seasoning
+      packets, reserving the noodles. Stir to prevent sticking and boil for 3 minutes. Allow extra
+      time if the dumpling package calls for longer cooking.
+    image: images/step-1.jpg
+    image_alt: Dumplings bubbling in a small pot
+    video_timestamp: 6.895
+  - title: Season
+    instruction: Finely slice the scallion. Stir the whites and peanut butter into the pot until
+      the peanut butter dissolves.
+    image: images/step-2.jpg
+    image_alt: Peanut butter added to the seasoned cooking liquid
+    video_timestamp: 18.715
+  - title: Add noodles
+    instruction: Add the noodles and cook another 2 minutes. Check that dumplings are cooked through.
+      Serve with the scallion greens and chilli crisp.
+    image: images/step-3.jpg
+    image_alt: Dry noodle block lowered into saucepan
+    video_timestamp: 22.655
+    duration_minutes: 2
+notes:
+  - Amounts marked “about” are estimates.
+description: A spoonful of peanut butter turns seasoned ramen broth creamy around the dumplings.
+  Finish with scallion greens and chilli crisp.
+detailed_description: |-
+  For 1 serving, allow 3 minutes for prep and 7 minutes for cooking. The yield and timing are estimates.
+
+  Gather 6 frozen dumplings, about 550 ml water, 1 instant ramen packet, 1 scallion, 1 tbsp peanut butter and about 1 tsp chilli crisp.
+
+  Bring water to a boil in a saucepan. Add frozen dumplings and all the ramen seasoning packets, reserving the noodles. Stir to prevent sticking and boil for 3 minutes. Allow extra time if the dumpling package calls for longer cooking.
+
+  Finely slice the scallion. Stir the whites and peanut butter into the pot until the peanut butter dissolves.
+
+  Add the noodles and cook another 2 minutes. Check that dumplings are cooked through. Serve with the scallion greens and chilli crisp.

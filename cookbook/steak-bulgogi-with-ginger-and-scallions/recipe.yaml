@@ -1,0 +1,85 @@
+id: steak-bulgogi-with-ginger-and-scallions
+title: Steak Bulgogi with Ginger and Scallions
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - steak
+  - ginger
+  - scallion
+  - spring-onion
+  - beef
+source:
+  author: __cookim_
+  video: 260 - Beef Bulgogi - @__cookim_.mp4
+  url: https://www.instagram.com/__cookim_/reel/C-VHIRNyFXE/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 10
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Beef steak
+    quantity: 300
+    unit: g
+  - item: Scallions
+    quantity: 3
+    unit: null
+  - item: Garlic
+    quantity: 3
+    unit: clove
+  - item: Ginger
+    quantity: 10
+    unit: g
+  - item: Soy sauce
+    quantity: 3
+    unit: tbsp
+  - item: Sugar
+    quantity: 1
+    unit: tbsp
+  - item: Water
+    quantity: 100
+    unit: ml
+  - item: Onion
+    quantity: 1
+    unit: null
+image: images/cover.jpg
+cover_timestamp: 34.531
+image_alt: Beef strips and scallions in brown sauce
+steps:
+  - title: Brown the steak
+    instruction: Sear beef in a hot skillet until browned outside. Rest briefly and slice across
+      the grain.
+    image: images/step-1.jpg
+    image_alt: Steak laid into a steel skillet
+    video_timestamp: 9.669
+  - title: Make the sauce
+    instruction: Simmer minced garlic and sliced ginger with soy, sugar and water until fragrant.
+    image: images/step-2.jpg
+    image_alt: Ginger slices floating in soy sauce
+    video_timestamp: 17.956
+  - title: Stir-fry together
+    instruction: Strain sauce over beef, sliced onion and scallion lengths. Toss in a very hot
+      pan until beef is cooked and sauce lightly reduced.
+    image: images/step-3.jpg
+    image_alt: Hot beef tossed in a steaming pan
+    video_timestamp: 26.244
+notes:
+  - The ingredient amounts are estimates based on the sampled frames.
+description: Seared steak slices and thick scallion lengths simmer briefly in strained ginger
+  soy sauce.
+detailed_description: |-
+  For about 2 servings, allow 10 minutes to prepare and 10 minutes to cook. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 300 g beef steak, 3 scallions, 3 cloves garlic, 10 g ginger, 3 tbsp soy sauce, 1 tbsp sugar, 100 ml water and 1 onion.
+
+  Sear beef in a hot skillet until browned outside. Rest briefly and slice across the grain.
+
+  Simmer minced garlic and sliced ginger with soy, sugar and water until fragrant.
+
+  Strain sauce over beef, sliced onion and scallion lengths. Toss in a very hot pan until beef is cooked and sauce lightly reduced.

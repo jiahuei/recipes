@@ -1,0 +1,89 @@
+id: kimchi-jjigae-korean-pork-and-kimchi-stew
+title: Kimchi Jjigae - Korean Pork and Kimchi Stew
+native_title: null
+romanized_title: null
+cuisine: Korean
+tags:
+  - stew
+  - pork
+  - kimchi
+  - pork-belly
+  - scallion
+  - spring-onion
+  - tofu
+  - tauhu
+source:
+  author: __cookim_
+  video: 267 - Kimchi Jjigae - Korean Pork and Kimchi Stew - @__cookim_.mp4
+  url: https://www.instagram.com/__cookim_/reel/C95JuOASFIC/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 20
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Oil
+    quantity: 1
+    unit: tbsp
+  - item: Pork belly
+    quantity: 180
+    unit: g
+    preparation: Thinly sliced
+  - item: Kimchi
+    quantity: 200
+    unit: g
+  - item: Water
+    quantity: 500
+    unit: ml
+  - item: Tofu
+    quantity: 150
+    unit: g
+  - item: Onion
+    quantity: 0.5
+    unit: null
+  - item: Anchovy sauce
+    quantity: 1
+    unit: tsp
+  - item: Scallion
+    quantity: 1
+    unit: null
+image: images/cover.jpg
+cover_timestamp: 44.584
+image_alt: Sliced tofu and scallions over kimchi stew
+steps:
+  - title: Fry the kimchi
+    instruction: Brown pork in oil over medium heat in a deep pot. Add chopped kimchi and fry
+      until softened.
+    image: images/step-1.jpg
+    image_alt: Kimchi frying in a deep saucepan
+    video_timestamp: 16.05
+  - title: Simmer the stew
+    instruction: Add water and simmer 10 minutes. Layer sliced tofu and onion on top.
+    image: images/step-2.jpg
+    image_alt: Onion slices lowered into red broth
+    video_timestamp: 26.75
+    duration_minutes: 10
+  - title: Season and cover
+    instruction: Stir in anchovy sauce and chopped scallion. Cover and simmer until onion is tender
+      and pork cooked through.
+    image: images/step-3.jpg
+    image_alt: Chopped scallions piled over bubbling stew
+    video_timestamp: 37.45
+notes:
+  - The ingredient amounts are estimates based on the sampled frames.
+description: Pork and kimchi form the base of a stew finished with sliced tofu and anchovy sauce.
+detailed_description: |-
+  For about 2 servings, allow 10 minutes to prepare and 20 minutes to cook. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 1 tbsp oil, 180 g thinly sliced pork belly, 200 g kimchi, 500 ml water, 150 g tofu, ½ onion, 1 tsp anchovy sauce and 1 scallion.
+
+  Brown pork in oil over medium heat in a deep pot. Add chopped kimchi and fry until softened.
+
+  Add water and simmer 10 minutes. Layer sliced tofu and onion on top.
+
+  Stir in anchovy sauce and chopped scallion. Cover and simmer until onion is tender and pork cooked through.

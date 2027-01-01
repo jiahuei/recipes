@@ -1,0 +1,112 @@
+id: enoki-beef-rolls-over-rice
+title: Enoki Beef Rolls over Rice
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - rice
+  - beef
+  - scallion
+  - spring-onion
+  - mushrooms
+  - eggs
+  - dashi
+source:
+  author: tiffy.cooks
+  video: 368 - Enoki Beef Rolls and Egg Rice Bowl - @tiffy.cooks.mp4
+  url: https://www.instagram.com/tiffy.cooks/reel/CnFLItlhsYe/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 10
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Beef
+    quantity: 200
+    unit: g
+  - item: Enoki mushrooms
+    quantity: 150
+    unit: g
+  - item: Onion
+    quantity: 1
+    unit: null
+  - item: Oil
+    quantity: 1
+    unit: tbsp
+  - item: Dashi
+    quantity: 100
+    unit: ml
+  - item: Soy sauce
+    quantity: 2
+    unit: tbsp
+  - item: Sugar
+    quantity: 1
+    unit: pinch
+    estimated: false
+    alternatives:
+      - Honey
+  - item: Black pepper
+    quantity: null
+    unit: null
+  - item: Egg
+    quantity: 1
+    unit: null
+    estimated: false
+    optional: true
+  - item: Scallion
+    quantity: 1
+    unit: null
+  - item: Cooked rice
+    quantity: 2
+    unit: cup
+image: images/cover.jpg
+cover_timestamp: 24.348
+image_alt: Enoki beef rolls with egg and scallions
+steps:
+  - title: Roll
+    instruction: Trim enoki and divide into small bundles. Wrap each in a thin beef slice. Mix
+      soy, black pepper, a pinch of sugar and dashi.
+    image: images/step-1.jpg
+    image_alt: Thin beef wrapped around enoki stems
+    video_timestamp: 7.556
+  - title: Soften onion
+    instruction: Sauté sliced onion in oil over medium heat for 3–4 minutes until soft.
+    image: images/step-2.jpg
+    image_alt: Onion slices softening in pan
+    video_timestamp: 15.952
+  - title: Simmer
+    instruction: Arrange rolls seam down over onion. Stir and pour in sauce and simmer covered
+      for 3 minutes.
+    image: images/step-3.jpg
+    image_alt: Beef rolls simmering side by side
+    video_timestamp: 19.311
+    duration_minutes: 3
+  - title: Finish over rice
+    instruction: If using egg, beat it and drizzle around rolls. Cover and cook for another 3
+      minutes until the egg has set and beef is cooked through. Serve over rice with sliced scallion.
+    image: images/step-4.jpg
+    image_alt: Egg poured between the rolls
+    video_timestamp: 20.99
+    duration_minutes: 3
+notes:
+  - The cook suggests honey in place of sugar and recommends the optional egg.
+description: Beef-wrapped enoki simmer over sweet onions with egg drizzled between the rolls.
+detailed_description: |-
+  For 2 servings, allow 10 minutes for prep and 10 minutes for cooking. The yield and timing are estimates.
+
+  Gather about 200 g beef, about 150 g enoki mushrooms, about 1 onion, about 1 tbsp oil, about 100 ml dashi, about 2 tbsp soy sauce, 1 pinch sugar or Honey, black pepper, 1 egg (optional), about 1 scallion and about 2 cups cooked rice.
+
+  Trim enoki and divide into small bundles. Wrap each in a thin beef slice. Mix soy, black pepper, a pinch of sugar and dashi.
+
+  Sauté sliced onion in oil over medium heat for 3–4 minutes until soft.
+
+  Arrange rolls seam down over onion. Stir and pour in sauce and simmer covered for 3 minutes.
+
+  If using egg, beat it and drizzle around rolls. Cover and cook for another 3 minutes until the egg has set and beef is cooked through. Serve over rice with sliced scallion.
+
+  The cook suggests honey in place of sugar and recommends the optional egg.

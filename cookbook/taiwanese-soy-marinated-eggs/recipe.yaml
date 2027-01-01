@@ -1,0 +1,89 @@
+id: taiwanese-soy-marinated-eggs
+title: Taiwanese Soy-Marinated Eggs
+native_title: null
+romanized_title: null
+cuisine: Taiwanese
+tags:
+  - eggs
+  - marinated
+source:
+  author: tiffy.cooks
+  video: 353 - Taiwanese Soy-Marinated Eggs - @tiffy.cooks.mp4
+  url: https://www.instagram.com/tiffy.cooks/reel/Cuj_sX7pyRd/
+servings: 6
+time:
+  prep_minutes: 10
+  cook_minutes: 17
+  resting_minutes: 480
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Eggs
+    quantity: 6
+    unit: null
+  - item: Garlic
+    quantity: 5
+    unit: clove
+  - item: Cinnamon stick
+    quantity: 1
+    unit: null
+  - item: Star anise
+    quantity: 2
+    unit: null
+  - item: Dark soy sauce
+    quantity: 60
+    unit: ml
+  - item: Bay leaves
+    quantity: 2
+    unit: null
+  - item: Sugar
+    quantity: 1
+    unit: tbsp
+  - item: Water
+    quantity: 400
+    unit: ml
+  - item: Soy sauce
+    quantity: 80
+    unit: ml
+image: images/cover.jpg
+cover_timestamp: 19.375
+image_alt: Halved egg with orange center
+steps:
+  - title: Boil
+    instruction: Gently lower eggs into boiling water, cook for 7 minutes and chill immediately
+      in ice water. Peel.
+    image: images/step-1.jpg
+    image_alt: Boiled eggs cooling in ice
+    video_timestamp: 6.875
+    duration_minutes: 7
+  - title: Infuse
+    instruction: Add garlic, star anise, cinnamon, both soy sauces, bay leaves, sugar and water
+      to a small pot. Simmer for 10 minutes and cool completely.
+    image: images/step-2.jpg
+    image_alt: Garlic and spices in soy
+    video_timestamp: 13.125
+    duration_minutes: 10
+  - title: Marinate
+    instruction: Submerge eggs in cooled marinade and refrigerate overnight. Halve to serve.
+    image: images/step-3.jpg
+    image_alt: Peeled eggs submerged in dark marinade
+    video_timestamp: 15.625
+notes:
+  - Water is suggested to dilute the two soy sauces for the overnight soak.
+description: An overnight soak in spiced dark soy stains the whites of soft-boiled eggs a deep
+  brown.
+detailed_description: |-
+  For 6 servings, allow 10 minutes for prep, 17 minutes for cooking and 480 minutes for resting or soaking. The yield and timing are estimates.
+
+  Gather about 6 eggs, about 5 cloves garlic, about 1 cinnamon stick, about 2 star anise, about 60 ml dark soy sauce, about 2 bay leaves, about 1 tbsp sugar, about 400 ml water and about 80 ml soy sauce.
+
+  Gently lower eggs into boiling water, cook for 7 minutes and chill immediately in ice water. Peel.
+
+  Add garlic, star anise, cinnamon, both soy sauces, bay leaves, sugar and water to a small pot. Simmer for 10 minutes and cool completely.
+
+  Submerge eggs in cooled marinade and refrigerate overnight. Halve to serve.
+
+  Water is suggested to dilute the two soy sauces for the overnight soak.

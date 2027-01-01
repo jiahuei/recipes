@@ -1,0 +1,71 @@
+id: kimchi-jjim-braised-pork-and-kimchi
+title: Kimchi Jjim - Braised Pork and Kimchi
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - pork
+  - kimchi
+  - braised
+  - pork-belly
+source:
+  author: __cookim_
+  video: 211 - Kimchi Jjim - Braised Pork and Kimchi - @__cookim_.mp4
+  url: https://www.instagram.com/__cookim_/reel/DGQaPCtSNMk/
+servings: 3
+time:
+  prep_minutes: 5
+  cook_minutes: 245
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Pork belly
+    quantity: 450
+    unit: g
+  - item: Sour kimchi
+    quantity: 400
+    unit: g
+  - item: Water
+    quantity: 400
+    unit: ml
+image: images/cover.jpg
+cover_timestamp: 35.645
+image_alt: Dark braised pork under softened kimchi
+steps:
+  - title: Sear the belly
+    instruction: Cut into thick blocks. Brown all sides in a heavy pot over medium heat.
+    image: images/step-1.jpg
+    image_alt: Thick pork belly blocks searing
+    video_timestamp: 16.884
+  - title: Add sour kimchi
+    instruction: Drape the leaves over the pork. Add their juice and enough water to almost cover.
+    image: images/step-2.jpg
+    image_alt: Water poured over folded kimchi leaves
+    video_timestamp: 20.636
+  - title: Braise slowly
+    instruction: Cover the pot and keep at a gentle simmer for 4 hours. Check occasionally and
+      top up with water if needed. Once the kimchi tears easily and the pork is fork-tender, spoon
+      over the braising juices and serve.
+    image: images/step-3.jpg
+    image_alt: Kimchi softening in red broth
+    video_timestamp: 31.893
+    duration_minutes: 240
+notes:
+  - The long simmer mellows very sour kimchi. The cook uses kimchi aged for six months.
+description: Long, sour kimchi leaves soften over blocks of pork belly as the two braise together.
+detailed_description: |-
+  For 3 servings, allow 5 minutes for prep and 245 minutes for cooking. The yield and timing are estimates.
+
+  Gather about 450 g pork belly, about 400 g sour kimchi and about 400 ml water.
+
+  Cut into thick blocks. Brown all sides in a heavy pot over medium heat.
+
+  Drape the leaves over the pork. Add their juice and enough water to almost cover.
+
+  Cover the pot and keep at a gentle simmer for 4 hours. Check occasionally and top up with water if needed. Once the kimchi tears easily and the pork is fork-tender, spoon over the braising juices and serve.
+
+  The long simmer mellows very sour kimchi. The cook uses kimchi aged for six months.

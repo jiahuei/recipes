@@ -1,0 +1,118 @@
+id: chicken-chow-mein
+title: Chicken Chow Mein
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - chicken
+  - noodles
+  - chicken-thighs
+  - onion
+  - mushrooms
+source:
+  author: tiffy.cooks
+  video: 335 - Chicken Chow Mein - @tiffy.cooks.mp4
+  url: https://www.instagram.com/tiffy.cooks/reel/Cw0MNyXrAMZ/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 12
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: false
+  time: true
+ingredients:
+  - item: Chicken thighs
+    quantity: 300
+    unit: g
+  - item: Soy sauce
+    quantity: 2
+    unit: tbsp
+  - item: Oyster sauce
+    quantity: 2
+    unit: tbsp
+  - item: Sesame oil
+    quantity: 1
+    unit: tsp
+  - item: Sugar
+    quantity: 1
+    unit: tsp
+  - item: Cooking oil
+    quantity: 1
+    unit: tbsp
+  - item: Cabbage
+    quantity: 150
+    unit: g
+  - item: Carrot
+    quantity: 1
+    unit: null
+  - item: Celery stalks
+    quantity: 2
+    unit: null
+  - item: Chow mein noodles
+    quantity: 300
+    unit: g
+  - item: Black pepper
+    quantity: null
+    unit: null
+  - item: Cornstarch
+    quantity: 1
+    unit: tsp
+  - item: Black vinegar
+    quantity: 1
+    unit: tbsp
+  - item: Onion
+    quantity: 1
+    unit: null
+    estimated: false
+  - item: Mushrooms
+    quantity: 100
+    unit: g
+image: images/cover.jpg
+cover_timestamp: 36.781
+image_alt: Chicken and thin noodles with greens
+steps:
+  - title: Marinate
+    instruction: Slice chicken and toss with half the soy and oyster sauces, pepper and cornstarch.
+      Mix remaining sauces with black vinegar, sesame oil, pepper and sugar. Prepare noodles according
+      to the package and drain.
+    image: images/step-1.jpg
+    image_alt: Oyster sauce poured over chicken
+    video_timestamp: 8.305
+  - title: Sear
+    instruction: Stir-fry chicken in hot oil for 2–3 minutes until browned.
+    image: images/step-2.jpg
+    image_alt: Chicken browning in the wok
+    video_timestamp: 20.17
+    duration_minutes: 3
+  - title: Add vegetables
+    instruction: Sauté sliced onion and mushrooms with chicken for 1–2 minutes. Add sliced celery,
+      carrot sticks and shredded cabbage. Toss for 3–4 minutes until crisp-tender and chicken
+      is cooked through.
+    image: images/step-3.jpg
+    image_alt: Bright carrot strips beside cabbage
+    video_timestamp: 27.289
+    duration_minutes: 6
+  - title: Toss
+    instruction: Add noodles and sauce. Toss over high heat for 2–3 minutes until evenly coated.
+    image: images/step-4.jpg
+    image_alt: Dark sauce drizzled over noodles
+    video_timestamp: 32.035
+    duration_minutes: 3
+notes:
+  - Amounts marked “about” are estimates.
+description: A hot wok keeps shredded cabbage and carrot crisp among the glossy chicken noodles.
+detailed_description: |-
+  For 2 servings, allow 10 minutes for prep and 12 minutes for cooking. Timing is estimated.
+
+  Gather about 300 g chicken thighs, about 2 tbsp soy sauce, about 2 tbsp oyster sauce, about 1 tsp sesame oil, about 1 tsp sugar, about 1 tbsp cooking oil, about 150 g cabbage, about 1 carrot, about 2 celery stalks, about 300 g chow mein noodles, black pepper, about 1 tsp cornstarch, about 1 tbsp black vinegar, 1 onion and about 100 g mushrooms.
+
+  Slice chicken and toss with half the soy and oyster sauces, pepper and cornstarch. Mix remaining sauces with black vinegar, sesame oil, pepper and sugar. Prepare noodles according to the package and drain.
+
+  Stir-fry chicken in hot oil for 2–3 minutes until browned.
+
+  Sauté sliced onion and mushrooms with chicken for 1–2 minutes. Add sliced celery, carrot sticks and shredded cabbage. Toss for 3–4 minutes until crisp-tender and chicken is cooked through.
+
+  Add noodles and sauce. Toss over high heat for 2–3 minutes until evenly coated.

@@ -1,0 +1,97 @@
+id: honey-miso-shredded-chicken
+title: Honey Miso Shredded Chicken
+native_title: 蜂蜜味噌雞絲
+romanized_title: Feng Mi Wei Ceng Ji Si
+cuisine: null
+tags:
+  - chicken
+  - miso
+  - honey
+  - chicken-breast
+  - eggplant
+  - brinjal
+  - eggs
+  - capsicum
+source:
+  author: lisalin.chun
+  video: 063 - Honey Miso Shredded Chicken - @lisalin.chun.mp4
+  url: https://www.instagram.com/lisalin.chun/reel/DcaIKbzx1_t/
+servings: 2
+time:
+  prep_minutes: 15
+  cook_minutes: 20
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Chicken breast
+    quantity: 300
+    unit: g
+  - item: Soy sauce
+    quantity: 1
+    unit: tbsp
+  - item: Honey
+    quantity: 1
+    unit: tbsp
+  - item: Miso
+    quantity: 1
+    unit: tbsp
+  - item: Garlic
+    quantity: 2
+    unit: clove
+  - item: Water
+    quantity: 60
+    unit: ml
+  - item: Sesame seeds
+    quantity: 1
+    unit: tbsp
+  - item: Eggplant
+    quantity: 1
+    unit: null
+  - item: Bell peppers
+    quantity: 2
+    unit: null
+  - item: Oil
+    quantity: 1
+    unit: tbsp
+  - item: Boiled eggs
+    quantity: 2
+    unit: null
+image: images/cover.jpg
+cover_timestamp: 26.281
+image_alt: Sesame dressing spooned over chicken and eggs
+steps:
+  - title: Make dressing
+    instruction: Boil minced garlic, soy, honey and water briefly. Turn off heat, dissolve miso
+      and sprinkle with sesame.
+    image: images/step-1.jpg
+    image_alt: Miso stirred into warm dressing
+    video_timestamp: 8.156
+  - title: Shred
+    instruction: Poach chicken gently in water for 15–20 minutes until cooked throughout. Drain
+      and shred.
+    image: images/step-2.jpg
+    image_alt: Red tongs over poaching chicken
+    video_timestamp: 15.406
+  - title: Toss
+    instruction: Fry diced eggplant and peppers in oil over medium-high heat until tender. Combine
+      with chicken, peeled halved eggs and dressing.
+    image: images/step-3.jpg
+    image_alt: Diced red and yellow peppers in skillet
+    video_timestamp: 22.656
+notes:
+  - The ingredient amounts are estimates based on the sampled frames.
+description: A honey and miso dressing brings together shredded chicken, eggs, eggplant and peppers.
+detailed_description: |-
+  For about 2 servings, allow 15 minutes to prepare and 20 minutes to cook. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 300 g chicken breast, 1 tbsp soy sauce, 1 tbsp honey, 1 tbsp miso, 2 cloves garlic, 60 ml water, 1 tbsp sesame seeds, 1 eggplant, 2 bell peppers, 1 tbsp oil and 2 boiled eggs.
+
+  Boil minced garlic, soy, honey and water briefly. Turn off heat, dissolve miso and sprinkle with sesame.
+
+  Poach chicken gently in water for 15–20 minutes until cooked throughout. Drain and shred.
+
+  Fry diced eggplant and peppers in oil over medium-high heat until tender. Combine with chicken, peeled halved eggs and dressing.

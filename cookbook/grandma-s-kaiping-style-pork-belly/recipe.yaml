@@ -1,0 +1,83 @@
+id: grandma-s-kaiping-style-pork-belly
+title: Grandma's Kaiping-Style Pork Belly
+native_title: 燒肉
+romanized_title: Siu Yuk
+cuisine: null
+tags:
+  - pork
+  - pork-belly
+  - air-fryer
+source:
+  author: andrew.buoy
+  video: 174 - Grandma's Kaiping-Style Pork Belly - @andrew.buoy.mp4
+  url: https://www.instagram.com/andrew.buoy/reel/DVCcq6rDVX1/
+servings: 4
+time:
+  prep_minutes: 10
+  cook_minutes: 60
+  resting_minutes: 10
+  marinating_minutes: 180
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Skin-on pork belly
+    quantity: 1
+    unit: kg
+  - item: Apple cider vinegar
+    quantity: 1
+    unit: tbsp
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Chinese cooking wine
+    quantity: 1
+    unit: tbsp
+  - item: Ground pepper
+    quantity: null
+    unit: null
+image: images/cover.jpg
+cover_timestamp: 1.913
+image_alt: Thick roast pork slices with crisp rind
+steps:
+  - title: Prepare skin
+    instruction: Prick the rind all over with a knife tip, then pat both sides dry. Rub apple
+      cider vinegar and salt into the skin. Turn over and rub the meat side with cooking wine
+      and ground pepper.
+    image: images/step-1.jpg
+    image_alt: Knife tip piercing the pork skin
+    video_timestamp: 13.388
+  - title: Dry the skin
+    instruction: Curl the belly so it stands upright and air can circulate. Refrigerate uncovered
+      for 3 hours as shown, or 8 hours as the cook’s grandmother recommends.
+    image: images/step-2.jpg
+    image_alt: Pork belly curled upright on cutting board
+    video_timestamp: 32.513
+    duration_minutes: 180
+  - title: Roast
+    instruction: Preheat the oven on air-fry mode to 425°F. Roast the pork skin side up for 30
+      minutes. Lower to 350°F and roast another 30 minutes until the skin is crisp and meat cooked
+      through. Rest 10 minutes before chopping.
+    image: images/step-3.jpg
+    image_alt: Pork belly roasting on a lined tray
+    video_timestamp: 43.988
+    duration_minutes: 60
+notes:
+  - The timing here follows the three-hour chill shown in the reel. The family recipe calls for
+    eight hours.
+description: Air circulates around an upright curl of pork belly as it dries in the fridge. A
+  hot start in the oven blisters the skin.
+detailed_description: |-
+  For 4 servings, allow 10 minutes for prep, 60 minutes for cooking, 10 minutes for resting or soaking and 180 minutes for marinating. The yield and timing are estimates.
+
+  Gather about 1 kg skin-on pork belly, about 1 tbsp apple cider vinegar, salt (To taste), about 1 tbsp Chinese cooking wine and ground pepper.
+
+  Prick the rind all over with a knife tip, then pat both sides dry. Rub apple cider vinegar and salt into the skin. Turn over and rub the meat side with cooking wine and ground pepper.
+
+  Curl the belly so it stands upright and air can circulate. Refrigerate uncovered for 3 hours as shown, or 8 hours as the cook’s grandmother recommends.
+
+  Preheat the oven on air-fry mode to 425°F. Roast the pork skin side up for 30 minutes. Lower to 350°F and roast another 30 minutes until the skin is crisp and meat cooked through. Rest 10 minutes before chopping.
+
+  The timing here follows the three-hour chill shown in the reel. The family recipe calls for eight hours.

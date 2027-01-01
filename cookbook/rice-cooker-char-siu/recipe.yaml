@@ -1,0 +1,87 @@
+id: rice-cooker-char-siu
+title: Rice Cooker Char Siu
+native_title: 电饭锅叉烧
+romanized_title: Dian Fan Guo Cha Shao
+cuisine: null
+tags:
+  - rice
+  - rice-cooker
+  - pork
+  - scallion
+  - spring-onion
+source:
+  author: cook.n.plate
+  video: 181 - Rice Cooker Char Siu - @cook.n.plate.mp4
+  url: https://www.instagram.com/cook.n.plate/reel/DTHXcOaES8n/
+servings: 4
+time:
+  prep_minutes: 10
+  cook_minutes: null
+  resting_minutes: 0
+  marinating_minutes: 480
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Pork shoulder
+    quantity: 700
+    unit: g
+  - item: Char siu sauce
+    quantity: 3
+    unit: tbsp
+  - item: Soy sauce
+    quantity: 1
+    unit: tbsp
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+  - item: Honey
+    quantity: 2
+    unit: tbsp
+  - item: Rose liquor
+    quantity: 1
+    unit: tbsp
+  - item: Dark soy sauce
+    quantity: 1
+    unit: tsp
+  - item: Scallions
+    quantity: 2
+    unit: null
+cook_label: 1 cycle
+image: images/cover.jpg
+cover_timestamp: 9.807
+image_alt: Sliced char siu with dark caramelized edges
+steps:
+  - title: Marinate
+    instruction: Pierce thick pork strips. Coat with barbecue sauce, both soy sauces, oyster sauce,
+      honey, rose liquor and scallion lengths. Chill overnight.
+    image: images/step-1.jpg
+    image_alt: Dark sauce drizzled over pork and scallions
+    video_timestamp: 17.653
+  - title: Cook
+    instruction: Place pork and marinade in rice cooker. Run one regular rice cycle until cooked
+      through.
+    image: images/step-2.jpg
+    image_alt: Glazed pork inside rice cooker
+    video_timestamp: 37.268
+  - title: Caramelize
+    instruction: Transfer to skillet with some juices. Turn over medium heat until sticky and
+      lightly charred. Slice and serve with boiled down sauce.
+    image: images/step-3.jpg
+    image_alt: Glossy red pork browning in skillet
+    video_timestamp: 49.037
+notes:
+  - Allow another 8 hours for marinating.
+description: Cook marinated pork shoulder in a rice cooker and finish in a skillet for sticky
+  charred edges.
+detailed_description: |-
+  For about 4 servings, allow 10 minutes to prepare, one rice cooker cycle and 8 hours for marinating. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 700 g pork shoulder, 3 tbsp char siu sauce, 1 tbsp soy sauce, 1 tbsp oyster sauce, 2 tbsp honey, 1 tbsp rose liquor, 1 tsp dark soy sauce and 2 scallions.
+
+  Pierce thick pork strips. Coat with barbecue sauce, both soy sauces, oyster sauce, honey, rose liquor and scallion lengths. Chill overnight.
+
+  Place pork and marinade in rice cooker. Run one regular rice cycle until cooked through.
+
+  Transfer to skillet with some juices. Turn over medium heat until sticky and lightly charred. Slice and serve with boiled down sauce.

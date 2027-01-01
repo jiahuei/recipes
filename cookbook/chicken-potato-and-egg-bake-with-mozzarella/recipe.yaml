@@ -1,0 +1,81 @@
+id: chicken-potato-and-egg-bake-with-mozzarella
+title: Chicken, Potato and Egg Bake with Mozzarella
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - chicken
+  - potato
+  - eggs
+  - mozzarella
+source:
+  author: hera_performance
+  video: 136 - Chicken, Potato and Egg Bake with Mozzarella - @hera_performance.mp4
+  url: https://www.instagram.com/hera_performance/reel/Da1u_mcz3Nk/
+servings: 1
+time:
+  prep_minutes: 5
+  cook_minutes: 40
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Cooked potato
+    quantity: 1
+    unit: null
+    estimated: false
+  - item: Eggs
+    quantity: 2
+    unit: null
+    estimated: false
+  - item: Cooked chicken
+    quantity: 100
+    unit: g
+    estimated: false
+  - item: Cherry tomatoes
+    quantity: 5
+    unit: null
+  - item: Red onion
+    quantity: 0.25
+    unit: null
+  - item: Light mozzarella
+    quantity: 30
+    unit: g
+image: images/cover.jpg
+cover_timestamp: 23.766
+image_alt: Golden chicken and potato bake
+steps:
+  - title: Mash potato
+    instruction: Heat oven to 165°C. Mash potato into a small ovenproof dish and add beaten eggs.
+    image: images/step-1.jpg
+    image_alt: Potato mashed in a glass dish
+    video_timestamp: 1.828
+  - title: Add toppings
+    instruction: Mix in the chopped chicken, diced onion and halved cherry tomatoes. Top with
+      grated light mozzarella.
+    image: images/step-2.jpg
+    image_alt: Grated mozzarella over chicken and tomatoes
+    video_timestamp: 12.797
+  - title: Bake
+    instruction: Bake for 40 minutes until the egg sets in the middle and the cheese browns.
+    image: images/step-3.jpg
+    image_alt: Baked egg and potato in a glass dish
+    video_timestamp: 16.453
+    duration_minutes: 40
+notes:
+  - Amounts marked “about” are estimates.
+description: A mashed potato base holds eggs, chopped chicken and cherry tomatoes under a golden
+  mozzarella crust.
+detailed_description: |-
+  For 1 serving, allow 5 minutes for prep and 40 minutes for cooking. The yield and timing are estimates.
+
+  Gather 1 cooked potato, 2 eggs, 100 g cooked chicken, about 5 cherry tomatoes, about ¼ red onion and about 30 g light mozzarella.
+
+  Heat oven to 165°C. Mash potato into a small ovenproof dish and add beaten eggs.
+
+  Mix in the chopped chicken, diced onion and halved cherry tomatoes. Top with grated light mozzarella.
+
+  Bake for 40 minutes until the egg sets in the middle and the cheese browns.

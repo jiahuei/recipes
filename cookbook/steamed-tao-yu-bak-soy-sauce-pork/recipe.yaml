@@ -1,0 +1,87 @@
+id: steamed-tao-yu-bak-soy-sauce-pork
+title: Steamed Tao Yu Bak Soy Sauce Pork
+native_title: 酱油蒸肉
+romanized_title: Jiang You Zheng Rou
+cuisine: null
+tags:
+  - pork
+  - steamed
+  - pork-belly
+  - scallion
+  - spring-onion
+  - eggs
+source:
+  author: cook.n.plate
+  video: 062 - Steamed Tao Yu Bak Soy Sauce Pork - @cook.n.plate.mp4
+  url: https://www.instagram.com/cook.n.plate/reel/DeYWub5xe-n/
+servings: 4
+time:
+  prep_minutes: 15
+  cook_minutes: 85
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Pork belly
+    quantity: 500
+    unit: g
+  - item: Scallions
+    quantity: 2
+    unit: null
+  - item: Soy sauce
+    quantity: 2
+    unit: tbsp
+  - item: Dark soy sauce
+    quantity: 1
+    unit: tbsp
+  - item: Garlic
+    quantity: 3
+    unit: clove
+  - item: Sugar
+    quantity: 1
+    unit: tsp
+  - item: Fried bean curd sheets
+    quantity: 50
+    unit: g
+  - item: Boiled quail eggs
+    quantity: 10
+    unit: null
+image: images/cover.jpg
+cover_timestamp: 42.884
+image_alt: Glazed pork belly with eggs and scallion curls
+steps:
+  - title: Parboil
+    instruction: Simmer pork with a tied scallion in water for 25 minutes. Drain and slice thickly.
+    image: images/step-1.jpg
+    image_alt: Pork belly strips simmering in water
+    video_timestamp: 9.683
+    duration_minutes: 25
+  - title: Coat
+    instruction: Mix slices with soy sauces, chopped garlic and sugar.
+    image: images/step-2.jpg
+    image_alt: Dark soy streaked over pork slices
+    video_timestamp: 17.983
+  - title: Steam
+    instruction: Line a heatproof plate with bean curd sheets, ring with pork and fill center
+      with peeled eggs. Pour over marinade. Steam covered over boiling water for an hour until
+      tender and garnish with shredded scallion.
+    image: images/step-3.jpg
+    image_alt: Quail eggs inside a ring of pork
+    video_timestamp: 29.05
+notes:
+  - The ingredient amounts are estimates based on the sampled frames.
+description: Fried bean curd sheets catch the soy-rich juices from steamed pork belly and quail
+  eggs.
+detailed_description: |-
+  For about 4 servings, allow 15 minutes to prepare and 1 hour 25 minutes to cook. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 500 g pork belly, 2 scallions, 2 tbsp soy sauce, 1 tbsp dark soy sauce, 3 cloves garlic, 1 tsp sugar, 50 g fried bean curd sheets and 10 boiled quail eggs.
+
+  Simmer pork with a tied scallion in water for 25 minutes. Drain and slice thickly.
+
+  Mix slices with soy sauces, chopped garlic and sugar.
+
+  Line a heatproof plate with bean curd sheets, ring with pork and fill center with peeled eggs. Pour over marinade. Steam covered over boiling water for an hour until tender and garnish with shredded scallion.

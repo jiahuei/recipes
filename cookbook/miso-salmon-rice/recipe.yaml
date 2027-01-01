@@ -10,6 +10,7 @@ tags:
   - salmon
   - miso
   - rice-cooker
+  - edamame
 source:
   author: joexfitness
   video: 011 - Rice Cooker Miso Salmon with Edamame and Cabbage - @joexfitness.mp4
@@ -29,7 +30,10 @@ ingredients:
   - item: White rice
     quantity: 1
     unit: cup
-  - item: Bone broth
+  - item: Shelled edamame
+    quantity: 60
+    unit: g
+  - item: Beef bone broth
     quantity: 1
     unit: cup
     notes: Adjust to the rice line
@@ -71,16 +75,16 @@ ingredients:
   - item: Neutral oil
     quantity: 1
     unit: tsp
-description: Salmon steams under a garlicky miso glaze while the rice absorbs bone broth and the
+description: Salmon steams under a garlicky miso glaze while the rice absorbs beef bone broth and the
   juices from napa cabbage. Top each bowl with a fried egg.
 detailed_description: |-
   For 2 servings, plan on about 10 minutes of prep and one rice cooker cycle. Amounts and yield are estimates.
 
-  The filename mentions edamame, but the ingredient labels show green onion and enoki. This version uses those and adds a little oil to fry the eggs.
+  The cook names edamame and beef bone broth in a second recording of this dish. The on-screen labels also identify scallions and enoki.
 
   Mix 1 tablespoon each of miso and mirin with 1 teaspoon each of soy sauce and sesame oil and 1 grated garlic clove.
 
-  Wash 1 cup of white rice in several changes of water. Drain and put it in a rice cooker with enough bone broth to reach the corresponding rice line, about 1 cup.
+  Wash 1 cup of white rice in several changes of water. Drain and put it in a rice cooker with enough beef bone broth to reach the corresponding rice line, about 1 cup. Stir in 60 g shelled edamame.
 
   Scatter 150 g chopped napa cabbage, most of 2 sliced scallions and 100 g trimmed enoki over the rice. Set a 250 g boneless, skinless salmon fillet on top and spread with the glaze.
 
@@ -99,7 +103,7 @@ steps:
     video_timestamp: 32.5
   - title: Rinse and drain
     instruction: Wash 1 cup of white rice in several changes of water. Drain and put it in a rice
-      cooker with enough bone broth to reach the corresponding rice line, about 1 cup.
+      cooker with enough beef bone broth to reach the corresponding rice line, about 1 cup. Stir in 60 g shelled edamame.
     image: images/step-2.jpg
     image_alt: Bone broth pouring onto rinsed rice.
     video_timestamp: 19.5
@@ -125,5 +129,4 @@ steps:
     image_alt: An egg sliding off a board onto the rice.
     video_timestamp: 36.5
 notes:
-  - The filename mentions edamame, but the ingredient labels show green onion and enoki. This
-    version uses those and adds a little oil to fry the eggs.
+  - The cook names edamame and beef bone broth in a second recording of this dish. The on-screen labels also identify scallions and enoki.

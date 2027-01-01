@@ -1,6 +1,6 @@
 # Recipes
 
-Download or clone this repository and open [index.html](index.html) in a browser. The 96 recipes include photos, ingredient checklists, cook mode and printable instructions. The [catalog](catalog.md) lists 107 recordings. Video links and regeneration require the original files in `raw_videos/`. Recordings and ZIP archives stay local.
+Download or clone this repository and open [index.html](index.html) in a browser. The 399 recipes include photos, ingredient checklists, cook mode and printable instructions. The [catalog](catalog.md) lists 416 recordings. Video links and regeneration require the original files in `raw_videos/`. Recordings and ZIP archives stay local.
 
 See [QUICKSTART.md](QUICKSTART.md) for development checks, [cookbook conventions](docs/CONVENTIONS.md) for source handling and [AGENTS.md](AGENTS.md) for agent guidelines. The repository setup follows [Lulo’s foundation commit](https://github.com/jiahuei/lulo/commit/1f9d5cda5673e9c77a1e162972a82547a78c1f6e).
 
@@ -216,11 +216,12 @@ python3 -B -m unittest -v
 
 ## Recipe tag list
 
-These are the 169 distinct tags in the recipe YAML files, grouped here for easy lookup. A recipe’s `tags` list can include terms from any row. The cookbook builds its filter options from the YAML and displays hyphens as spaces.
+These are the 173 distinct tags in the recipe YAML files, grouped here for easy lookup. A recipe’s `tags` list can include terms from any row. The cookbook builds its filter options from the YAML and displays hyphens as spaces.
 
 | Group | YAML tags |
 | --- | --- |
-| Meals and dish types | `bisque`, `breakfast`, `curry`, `fried-rice`, `laksa`, `meatballs`, `pantry`, `salad`, `side-dish`, `soup`, `stew` |
+| Meals and dish types | `bisque`, `breakfast`, `curry`, `dessert`, `fried-rice`, `laksa`, `meatballs`, `pantry`, `salad`, `side-dish`, `soup`, `stew` |
+| Drinks | `coffee`, `drinks`, `tea` |
 | Pasta | `calamarata`, `gnocchi`, `linguine`, `mafaldine`, `orzo`, `pasta`, `spaghetti`, `tagliatelle` |
 | Rice, noodles and bread | `bread`, `buckwheat`, `glass-noodles`, `noodles`, `rice`, `rice-cakes`, `rice-paper`, `risotto`, `suhun`, `tang-hoon`, `udon` |
 | Meat and poultry | `beef`, `brisket`, `chicken`, `chicken-breast`, `chicken-thighs`, `chorizo`, `drumsticks`, `lamb`, `pork`, `pork-belly`, `pork-fillet`, `pork-tenderloin`, `short-ribs`, `steak`, `tendon` |

@@ -1,0 +1,83 @@
+id: chinese-steamed-trio-eggs
+title: Chinese Steamed Trio Eggs
+native_title: 三黃蒸蛋
+romanized_title: San Huang Zheng Dan
+cuisine: Chinese
+tags:
+  - eggs
+  - steamed
+  - scallion
+  - spring-onion
+source:
+  author: carrieathomee
+  video: 161 - Chinese Steamed Trio Eggs - @carrieathomee.mp4
+  url: https://www.instagram.com/carrieathomee/reel/C8E7ATGJiH7/
+servings: 2
+time:
+  prep_minutes: 8
+  cook_minutes: 12
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Eggs
+    quantity: 3
+    unit: null
+  - item: Water
+    quantity: 225
+    unit: ml
+  - item: Cooked salted duck egg yolk
+    quantity: 1
+    unit: null
+  - item: Century egg
+    quantity: 1
+    unit: null
+  - item: Soy sauce
+    quantity: 1
+    unit: tbsp
+  - item: Fried shallots
+    quantity: 1
+    unit: tbsp
+  - item: Scallion
+    quantity: 1
+    unit: null
+image: images/cover.jpg
+cover_timestamp: 6.956
+image_alt: Steamed egg custard topped with scallions
+steps:
+  - title: Strain
+    instruction: Beat eggs gently with water. Strain into a shallow heatproof bowl and cover with
+      foil.
+    image: images/step-1.jpg
+    image_alt: Beaten egg poured through a sieve
+    video_timestamp: 25.506
+  - title: Steam
+    instruction: Place in a steamer over simmering water for about 9 minutes until almost set.
+    image: images/step-2.jpg
+    image_alt: Lid lowered onto the steamer
+    video_timestamp: 39.419
+    duration_minutes: 9
+  - title: Add toppings
+    instruction: Dot with diced salted yolk and century egg. Cover and steam another 3 minutes
+      until set. Finish with soy, shallots and sliced scallion.
+    image: images/step-3.jpg
+    image_alt: Salted yolk and century egg on custard
+    video_timestamp: 48.694
+    duration_minutes: 3
+notes:
+  - The ingredient amounts are estimates based on the sampled frames.
+description: A silky steamed custard holds pieces of salted yolk and century egg beneath a crisp
+  shallot garnish.
+detailed_description: |-
+  For about 2 servings, allow 8 minutes to prepare and 12 minutes to cook. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 3 eggs, 225 ml water, 1 cooked salted duck egg yolk, 1 century egg, 1 tbsp soy sauce, 1 tbsp fried shallots and 1 scallion.
+
+  Beat eggs gently with water. Strain into a shallow heatproof bowl and cover with foil.
+
+  Place in a steamer over simmering water for about 9 minutes until almost set.
+
+  Dot with diced salted yolk and century egg. Cover and steam another 3 minutes until set. Finish with soy, shallots and sliced scallion.

@@ -1,0 +1,97 @@
+id: salted-egg-and-shrimp-congee
+title: Salted Egg and Shrimp Congee
+native_title: 咸蛋虾仁粥
+romanized_title: Xian Dan Xia Ren Zhou
+cuisine: null
+tags:
+  - shrimp
+  - rice
+  - seafood
+  - prawn
+  - udang
+  - eggs
+  - lettuce
+source:
+  author: ahkiatkitchen
+  video: 253 - Salted Egg and Shrimp Congee - @ahkiatkitchen.mp4
+  url: https://www.instagram.com/ahkiatkitchen/reel/C9JXdiuyFZe/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 45
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Whole shrimp
+    quantity: 8
+    unit: null
+  - item: Oil
+    quantity: 1
+    unit: tbsp
+  - item: Ginger
+    quantity: 3
+    unit: slice
+  - item: Water
+    quantity: 1000
+    unit: ml
+  - item: Rice
+    quantity: 90
+    unit: g
+  - item: Cooked salted duck egg
+    quantity: 1
+    unit: null
+    estimated: false
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Lettuce leaves
+    quantity: 3
+    unit: null
+  - item: White pepper
+    quantity: null
+    unit: null
+image: images/cover.jpg
+cover_timestamp: 0.836
+image_alt: Whole shrimp in thick orange congee
+steps:
+  - title: Fry the heads
+    instruction: Peel and devein shrimp, saving heads. Fry heads and ginger in oil over medium
+      heat until orange.
+    image: images/step-1.jpg
+    image_alt: Shrimp heads frying in oil
+    video_timestamp: 5.855
+  - title: Cook the rice
+    instruction: Add boiling water and boil until cloudy. Strain out heads and ginger. Add rinsed
+      rice and simmer over low heat for 30 minutes, stirring occasionally.
+    image: images/step-2.jpg
+    image_alt: Wooden spoon stirring golden broth
+    video_timestamp: 12.547
+    duration_minutes: 30
+  - title: Finish the congee
+    instruction: Snip peeled salted egg into the rice. Add shrimp and simmer 5 minutes until opaque.
+      Season with salt and pepper and fold in shredded lettuce.
+    image: images/step-3.jpg
+    image_alt: Peeled shrimp added to thick porridge
+    video_timestamp: 17.566
+    duration_minutes: 5
+notes:
+  - The cook uses just under half a bowl of rice. The weight here is an estimate.
+description: Fried shrimp heads give the rice porridge its orange color before salted egg and
+  shrimp go in.
+detailed_description: |-
+  For 2 servings, allow 10 minutes for prep and 45 minutes for cooking. The yield and timing are estimates.
+
+  Gather about 8 whole shrimp, about 1 tbsp oil, about 3 slices ginger, about 1000 ml water, about 90 g rice, 1 cooked salted duck egg, salt (To taste), about 3 lettuce leaves and white pepper.
+
+  Peel and devein shrimp, saving heads. Fry heads and ginger in oil over medium heat until orange.
+
+  Add boiling water and boil until cloudy. Strain out heads and ginger. Add rinsed rice and simmer over low heat for 30 minutes, stirring occasionally.
+
+  Snip peeled salted egg into the rice. Add shrimp and simmer 5 minutes until opaque. Season with salt and pepper and fold in shredded lettuce.
+
+  The cook uses just under half a bowl of rice. The weight here is an estimate.

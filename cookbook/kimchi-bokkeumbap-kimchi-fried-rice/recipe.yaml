@@ -1,0 +1,97 @@
+id: kimchi-bokkeumbap-kimchi-fried-rice
+title: Kimchi Fried Rice
+native_title: 김치볶음밥
+romanized_title: Kimchi Bokkeumbap
+cuisine: Korean
+tags:
+  - rice
+  - kimchi
+  - fried
+  - fried-rice
+  - scallion
+  - spring-onion
+  - eggs
+  - gochugaru
+source:
+  author: __cookim_
+  video: 231 - Kimchi Bokkeumbap - Kimchi Fried Rice - @__cookim_.mp4
+  url: https://www.instagram.com/__cookim_/reel/C_3Mkr8SDAC/
+servings: 2
+time:
+  prep_minutes: 5
+  cook_minutes: 8
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Kimchi
+    quantity: 1
+    unit: cup
+    estimated: false
+  - item: Sugar
+    quantity: 1
+    unit: tbsp
+    estimated: false
+  - item: Soy sauce
+    quantity: 1
+    unit: tbsp
+    estimated: false
+  - item: Gochugaru
+    quantity: 1
+    unit: tsp
+  - item: Sesame oil
+    quantity: 1
+    unit: tsp
+  - item: Mayonnaise
+    quantity: 1
+    unit: tbsp
+  - item: Scallion
+    quantity: 1
+    unit: null
+  - item: Cold cooked rice
+    quantity: 300
+    unit: g
+  - item: Fried egg
+    quantity: 1
+    unit: null
+image: images/cover.jpg
+cover_timestamp: 30.338
+image_alt: Fried egg topping red kimchi rice
+steps:
+  - title: Season the kimchi
+    instruction: Chop kimchi and scallion. Stir in sugar, soy, gochugaru, sesame oil and mayonnaise.
+    image: images/step-1.jpg
+    image_alt: Kimchi and seasonings stirred in a container
+    video_timestamp: 15.776
+  - title: Fry the rice
+    instruction: In a nonstick skillet over medium-high heat, stir-fry the kimchi mixture for
+      1 minute. Break up cold rice into the pan.
+    image: images/step-2.jpg
+    image_alt: Kimchi frying in a skillet
+    video_timestamp: 20.63
+    duration_minutes: 1
+  - title: Toast the grains
+    instruction: Stir-fry for 3 minutes until hot and evenly coated. Slide a fried egg on top.
+    image: images/step-3.jpg
+    image_alt: Orange grains frying in the skillet
+    video_timestamp: 27.911
+    duration_minutes: 3
+notes:
+  - The red seasoning in the mixing bowl is gochugaru. The cook uses it for color.
+description: Mayonnaise helps a spicy kimchi dressing coat the rice before a fried egg goes on
+  top.
+detailed_description: |-
+  For 2 servings, allow 5 minutes for prep and 8 minutes for cooking. The yield and timing are estimates.
+
+  Gather 1 cup kimchi, 1 tbsp sugar, 1 tbsp soy sauce, about 1 tsp gochugaru, about 1 tsp sesame oil, about 1 tbsp mayonnaise, about 1 scallion, about 300 g cold cooked rice and about 1 fried egg.
+
+  Chop kimchi and scallion. Stir in sugar, soy, gochugaru, sesame oil and mayonnaise.
+
+  In a nonstick skillet over medium-high heat, stir-fry the kimchi mixture for 1 minute. Break up cold rice into the pan.
+
+  Stir-fry for 3 minutes until hot and evenly coated. Slide a fried egg on top.
+
+  The red seasoning in the mixing bowl is gochugaru. The cook uses it for color.

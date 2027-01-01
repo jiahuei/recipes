@@ -1,0 +1,106 @@
+id: salted-egg-chicken
+title: Salted Egg Chicken
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - chicken
+  - chicken-breast
+  - curry-leaves
+  - daun-kari
+  - eggs
+  - chilli
+  - chili
+  - garlic
+source:
+  author: teefoodd
+  video: 303 - Salted Egg Chicken - @teefoodd.mp4
+  url: https://www.instagram.com/teefoodd/reel/C5KtTf3vP4S/
+servings: 3
+time:
+  prep_minutes: 10
+  cook_minutes: 15
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Chicken breast
+    quantity: 350
+    unit: g
+  - item: Cornstarch
+    quantity: 60
+    unit: g
+  - item: Oil
+    quantity: null
+    unit: null
+    notes: For frying
+  - item: Butter
+    quantity: 30
+    unit: g
+  - item: Cooked salted egg yolks
+    quantity: 3
+    unit: null
+  - item: Chillies
+    quantity: 2
+    unit: null
+  - item: Curry leaves
+    quantity: 12
+    unit: null
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Sugar
+    quantity: 1
+    unit: tsp
+  - item: White pepper
+    quantity: null
+    unit: null
+  - item: Egg
+    quantity: 1
+    unit: null
+    estimated: false
+  - item: Garlic
+    quantity: 2
+    unit: clove
+  - item: Milk
+    quantity: 2
+    unit: tbsp
+image: images/cover.jpg
+cover_timestamp: 2.975
+image_alt: Golden chicken with curry leaves and chillies
+steps:
+  - title: Coat chicken
+    instruction: Toss bite-size chicken pieces with salt, white pepper, the beaten egg and cornstarch
+      until evenly coated.
+    image: images/step-1.jpg
+    image_alt: Starch over diced chicken
+    video_timestamp: 8.925
+  - title: Fry
+    instruction: Deep-fry in batches over medium-high heat until golden and cooked through. Drain.
+    image: images/step-2.jpg
+    image_alt: Chicken frying in bubbling oil
+    video_timestamp: 12.892
+  - title: Foam the yolks
+    instruction: Melt butter over medium heat, mash in salted yolks and fry until foaming. Stir
+      in minced garlic, sliced chillies, curry leaves and a splash of milk. Season with salt and
+      sugar, then toss in fried chicken to coat.
+    image: images/step-3.jpg
+    image_alt: Curry leaves added to foaming yolks
+    video_timestamp: 22.808
+notes:
+  - Amounts marked “about” are estimates.
+description: Salted yolks foam in butter with curry leaves and chilli to coat crisp bites of chicken.
+detailed_description: |-
+  For 3 servings, allow 10 minutes for prep and 15 minutes for cooking. The yield and timing are estimates.
+
+  Gather about 350 g chicken breast, about 60 g cornstarch, oil (For frying), about 30 g butter, about 3 cooked salted egg yolks, about 2 chillies, about 12 curry leaves, salt (To taste), about 1 tsp sugar, white pepper, 1 egg, about 2 cloves garlic and about 2 tbsp milk.
+
+  Toss bite-size chicken pieces with salt, white pepper, the beaten egg and cornstarch until evenly coated.
+
+  Deep-fry in batches over medium-high heat until golden and cooked through. Drain.
+
+  Melt butter over medium heat, mash in salted yolks and fry until foaming. Stir in minced garlic, sliced chillies, curry leaves and a splash of milk. Season with salt and sugar, then toss in fried chicken to coat.

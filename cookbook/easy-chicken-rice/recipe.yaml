@@ -1,0 +1,124 @@
+id: easy-chicken-rice
+title: Easy Chicken Rice
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - rice
+  - chicken
+  - chicken-thighs
+  - scallion
+  - spring-onion
+  - rice-cooker
+source:
+  author: ananacookbook
+  video: 272 - Easy Chicken Rice - @ananacookbook.mp4
+  url: https://www.instagram.com/ananacookbook/reel/C6tlBfYP2Fr/
+servings: 3
+time:
+  prep_minutes: 15
+  cook_minutes: 50
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Boneless chicken thighs
+    quantity: 3
+    unit: null
+  - item: Ginger
+    quantity: 50
+    unit: g
+  - item: Scallions
+    quantity: 5
+    unit: null
+  - item: Light soy sauce
+    quantity: 1
+    unit: tbsp
+  - item: Cooking wine
+    quantity: 1
+    unit: tbsp
+  - item: Shallots
+    quantity: 3
+    unit: null
+  - item: Garlic
+    quantity: 4
+    unit: clove
+    estimated: false
+  - item: Oil
+    quantity: 4
+    unit: tbsp
+  - item: Rice
+    quantity: 1
+    unit: cup
+  - item: Sugar
+    quantity: 1
+    unit: tsp
+  - item: Salt
+    quantity: 1
+    unit: tsp
+  - item: Sesame oil
+    quantity: 0.5
+    unit: tsp
+  - item: Water
+    quantity: null
+    unit: null
+  - item: Cilantro roots
+    quantity: 2
+    unit: null
+    optional: true
+image: images/cover.jpg
+cover_timestamp: 40.009
+image_alt: Sliced chicken circling a mound of rice
+steps:
+  - title: Poach the chicken
+    instruction: Cover chicken with cold water. Add half the ginger sliced, scallion greens, light
+      soy and wine. Bring to a boil, skim and cook on the lowest heat for 20 minutes until cooked
+      through. Turn off the heat and leave in broth while preparing the rice.
+    image: images/step-1.jpg
+    image_alt: Chicken thighs with ginger and scallion
+    video_timestamp: 9.034
+  - title: Toast the rice
+    instruction: Fry minced shallots and garlic in a tablespoon of oil until fragrant. Add rinsed
+      drained rice and stir over medium heat for 3–4 minutes.
+    image: images/step-2.jpg
+    image_alt: Rice tossed in a hot wok
+    video_timestamp: 16.778
+    duration_minutes: 4
+  - title: Steam the rice
+    instruction: Transfer to a rice cooker. Measure 1.4 cups chicken broth for each cup of dry
+      rice. Add the broth and optional washed cilantro roots. Run a normal cycle until tender.
+      Remove roots.
+    image: images/step-3.jpg
+    image_alt: Seasoned rice in rice cooker bowl
+    video_timestamp: 24.522
+  - title: Make ginger sauce
+    instruction: Combine remaining chopped scallions and minced ginger with sugar, salt and sesame
+      oil. Pour remaining oil heated until shimmering over them. Serve with sliced chicken and
+      rice.
+    image: images/step-4.jpg
+    image_alt: Hot oil poured over minced ginger
+    video_timestamp: 27.103
+notes:
+  - Spoon sizes for seasonings are estimates.
+  - The cook suggests garlic chilli sauce or a little soy alongside the ginger sauce.
+description: Ginger-poached chicken shares a plate with rice cooked in its broth and a sizzling
+  scallion sauce.
+detailed_description: |-
+  For 3 servings, allow 15 minutes for prep and 50 minutes for cooking. The yield and timing are estimates.
+
+  Gather about 3 boneless chicken thighs, about 50 g ginger, about 5 scallions, about 1 tbsp light soy sauce, about 1 tbsp cooking wine, about 3 shallots, 4 cloves garlic, about 4 tbsp oil, about 1 cup rice, about 1 tsp sugar, about 1 tsp salt, about ½ tsp sesame oil, water and about 2 cilantro roots (optional).
+
+  Cover chicken with cold water. Add half the ginger sliced, scallion greens, light soy and wine. Bring to a boil, skim and cook on the lowest heat for 20 minutes until cooked through. Turn off the heat and leave in broth while preparing the rice.
+
+  Fry minced shallots and garlic in a tablespoon of oil until fragrant. Add rinsed drained rice and stir over medium heat for 3–4 minutes.
+
+  Transfer to a rice cooker. Measure 1.4 cups chicken broth for each cup of dry rice. Add the broth and optional washed cilantro roots. Run a normal cycle until tender. Remove roots.
+
+  Combine remaining chopped scallions and minced ginger with sugar, salt and sesame oil. Pour remaining oil heated until shimmering over them. Serve with sliced chicken and rice.
+
+  Spoon sizes for seasonings are estimates.
+
+  The cook suggests garlic chilli sauce or a little soy alongside the ginger sauce.

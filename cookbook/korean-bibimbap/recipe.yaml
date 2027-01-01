@@ -1,0 +1,182 @@
+id: korean-bibimbap
+title: Korean Bibimbap
+native_title: null
+romanized_title: null
+cuisine: Korean
+tags:
+  - rice
+  - mushrooms
+  - shiitake
+  - taugeh
+  - eggs
+  - chilli
+  - chili
+  - beef
+  - sesame
+source:
+  author: nomnom.mummum
+  video: 241 - Korean Bibimbap - @nomnom.mummum.mp4
+  url: https://www.instagram.com/nomnom.mummum/reel/C8E1zFdhpcY/
+servings: 4
+time:
+  prep_minutes: 25
+  cook_minutes: 20
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Garlic
+    quantity: 20
+    unit: g
+    estimated: false
+    group: Sauce
+  - item: Onion
+    quantity: 130
+    unit: g
+    estimated: false
+    group: Sauce
+  - item: Soybean paste
+    quantity: 80
+    unit: g
+    estimated: false
+    group: Sauce
+  - item: Apple
+    quantity: 80
+    unit: g
+    estimated: false
+    group: Sauce
+  - item: Pear
+    quantity: 100
+    unit: g
+    estimated: false
+    group: Sauce
+  - item: Sugar
+    quantity: 20
+    unit: g
+    estimated: false
+    group: Sauce
+  - item: Light soy sauce
+    quantity: 60
+    unit: ml
+    estimated: false
+    group: Sauce
+  - item: Black vinegar
+    quantity: 20
+    unit: ml
+    estimated: false
+    group: Sauce
+  - item: Cooking wine
+    quantity: 30
+    unit: ml
+    estimated: false
+    group: Sauce
+  - item: Sweet paprika
+    quantity: 15
+    unit: g
+    estimated: false
+    group: Sauce
+  - item: Glutinous rice flour
+    quantity: 15
+    unit: g
+    estimated: false
+    group: Sauce
+  - item: Sesame seeds
+    quantity: 1
+    unit: tbsp
+    group: Sauce
+  - item: Carrot
+    quantity: 1
+    unit: null
+  - item: Zucchini
+    quantity: 1
+    unit: null
+  - item: Bean sprouts
+    quantity: 150
+    unit: g
+  - item: Shiitake mushrooms
+    quantity: 5
+    unit: null
+  - item: Spinach
+    quantity: 150
+    unit: g
+  - item: Beef
+    quantity: 250
+    unit: g
+    preparation: Sliced
+  - item: Cooked rice
+    quantity: 600
+    unit: g
+  - item: Fried eggs
+    quantity: 2
+    unit: null
+    estimated: false
+    notes: Cooked with soft centers
+  - item: Oil
+    quantity: 1
+    unit: tbsp
+    group: Sauce
+  - item: Water
+    quantity: 100
+    unit: ml
+    group: Sauce
+  - item: Sesame oil
+    quantity: 1
+    unit: tsp
+    group: Sauce
+  - item: Chilli flakes
+    quantity: 1
+    unit: tsp
+    group: Sauce
+    optional: true
+image: images/cover.jpg
+cover_timestamp: 58.613
+image_alt: Red sauce spooned over egg and vegetables
+steps:
+  - title: Blend the sauce
+    instruction: Purée garlic, onion, soybean paste, cored apple and pear with sugar. Stir in
+      soy sauce, vinegar, cooking wine, sweet paprika and glutinous rice flour. Add chilli flakes
+      only for a hotter sauce.
+    image: images/step-1.jpg
+    image_alt: Rice flour stirred into red paste
+    video_timestamp: 19.538
+  - title: Cook the paste
+    instruction: Heat cooking oil in a skillet. Add the sauce and stir over medium-low heat for
+      about 10 minutes, gradually adding water to keep it spoonable. Finish with sesame oil and
+      sesame seeds.
+    image: images/step-2.jpg
+    image_alt: Thick red paste bubbling in a skillet
+    video_timestamp: 32.563
+    duration_minutes: 10
+  - title: Prepare the toppings
+    instruction: Blanch shredded carrot and zucchini, sprouts, sliced mushrooms and spinach separately
+      until tender. Drain well and pan-fry beef until browned and cooked.
+    image: images/step-3.jpg
+    image_alt: Shredded vegetables going into boiling water
+    video_timestamp: 45.588
+  - title: Assemble bowls
+    instruction: Arrange vegetables, beef and soft-centered fried eggs over rice. Spoon sauce
+      to taste over each bowl and mix thoroughly.
+    image: images/step-4.jpg
+    image_alt: Vegetables placed over rice with tongs
+    video_timestamp: 54.271
+notes:
+  - The full sauce batch makes extra.
+description: Apple, pear and sweet paprika give this mild bibimbap sauce its red color and sweetness.
+  Mix it through rice with blanched vegetables, beef and soft-centered fried eggs.
+detailed_description: |-
+  For 4 servings, allow 25 minutes for prep and 20 minutes for cooking. The yield and timing are estimates.
+
+  Gather 20 g garlic (Sauce), 130 g onion (Sauce), 80 g soybean paste (Sauce), 80 g apple (Sauce), 100 g pear (Sauce), 20 g sugar (Sauce), 60 ml light soy sauce (Sauce), 20 ml black vinegar (Sauce), 30 ml cooking wine (Sauce), 15 g sweet paprika (Sauce), 15 g glutinous rice flour (Sauce), about 1 tbsp sesame seeds (Sauce), about 1 carrot, about 1 zucchini, about 150 g bean sprouts, about 5 shiitake mushrooms, about 150 g spinach, about 250 g beef (Sliced), about 600 g cooked rice, 2 fried eggs with soft centers, about 1 tbsp oil (Sauce), about 100 ml water (Sauce), about 1 tsp sesame oil (Sauce) and about 1 tsp chilli flakes (optional, Sauce).
+
+  Purée garlic, onion, soybean paste, cored apple and pear with sugar. Stir in soy sauce, vinegar, cooking wine, sweet paprika and glutinous rice flour. Add chilli flakes only for a hotter sauce.
+
+  Heat cooking oil in a skillet. Add the sauce and stir over medium-low heat for about 10 minutes, gradually adding water to keep it spoonable. Finish with sesame oil and sesame seeds.
+
+  Blanch shredded carrot and zucchini, sprouts, sliced mushrooms and spinach separately until tender. Drain well and pan-fry beef until browned and cooked.
+
+  Arrange vegetables, beef and soft-centered fried eggs over rice. Spoon sauce to taste over each bowl and mix thoroughly.
+
+  The full sauce batch makes extra.

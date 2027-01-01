@@ -1,0 +1,98 @@
+id: chinese-tea-eggs
+title: Chinese Tea Eggs
+native_title: 茶葉蛋
+romanized_title: Cha Ye Dan
+cuisine: Chinese
+tags:
+  - eggs
+  - tea
+source:
+  author: bansun_tomi
+  video: 290 - Chinese Tea Eggs - @bansun_tomi.mp4
+  url: https://www.instagram.com/bansun_tomi/reel/C5szlFFSmNh/
+servings: 6
+time:
+  prep_minutes: 5
+  cook_minutes: 135
+  resting_minutes: 480
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Eggs
+    quantity: 6
+    unit: null
+  - item: Water
+    quantity: 600
+    unit: ml
+  - item: Soy sauce
+    quantity: 60
+    unit: ml
+  - item: Star anise
+    quantity: 2
+    unit: null
+  - item: Cinnamon stick
+    quantity: 1
+    unit: null
+  - item: Sichuan peppercorns
+    quantity: 0.5
+    unit: tsp
+  - item: Bay leaves
+    quantity: 2
+    unit: null
+  - item: Whole cloves
+    quantity: 2
+    unit: null
+  - item: Fennel seeds
+    quantity: 0.5
+    unit: tsp
+  - item: Salt
+    quantity: 0.25
+    unit: tsp
+  - item: Loose black tea
+    quantity: 6
+    unit: g
+image: images/cover.jpg
+cover_timestamp: 70.567
+image_alt: Tea eggs served in a clay pot
+steps:
+  - title: Start in cold water
+    instruction: Cover eggs with cold water in a saucepan and heat to a boil, about 8 minutes.
+      Drain and rinse under cool water, leaving the shells intact.
+    image: images/step-1.jpg
+    image_alt: Pot of boiled eggs being drained
+    video_timestamp: 21.9
+    duration_minutes: 8
+  - title: Brew the spices
+    instruction: Fill a snug pot with the measured fresh hot water. Stir in soy sauce, star anise,
+      cinnamon, Sichuan peppercorns, bay leaves, cloves, fennel, salt and black tea. Add the eggs
+      and bring to a boil.
+    image: images/step-2.jpg
+    image_alt: Bay leaves on dark tea
+    video_timestamp: 26.767
+  - title: Crack, braise and steep
+    instruction: Lift out each egg, tap the shell all over to make fine cracks and return to the
+      tea. Cover and simmer on low for 2 hours. Cool promptly, refrigerate in the liquid overnight
+      and peel before serving.
+    image: images/step-3.jpg
+    image_alt: Cracked shells stained brown
+    video_timestamp: 46.234
+    duration_minutes: 120
+notes:
+  - The cook starts with partially cooked eggs so the yolks stay moist during the long braise.
+    Overnight steeping deepens the flavor.
+description: Fine cracks let spiced black tea draw a marbled pattern across each egg white.
+detailed_description: |-
+  For 6 servings, allow 5 minutes for prep, 135 minutes for cooking and 480 minutes for resting or soaking. The yield and timing are estimates.
+
+  Gather about 6 eggs, about 600 ml water, about 60 ml soy sauce, about 2 star anise, about 1 cinnamon stick, about ½ tsp Sichuan peppercorns, about 2 bay leaves, about 2 whole cloves, about ½ tsp fennel seeds, about ¼ tsp salt and about 6 g loose black tea.
+
+  Cover eggs with cold water in a saucepan and heat to a boil, about 8 minutes. Drain and rinse under cool water, leaving the shells intact.
+
+  Fill a snug pot with the measured fresh hot water. Stir in soy sauce, star anise, cinnamon, Sichuan peppercorns, bay leaves, cloves, fennel, salt and black tea. Add the eggs and bring to a boil.
+
+  Lift out each egg, tap the shell all over to make fine cracks and return to the tea. Cover and simmer on low for 2 hours. Cool promptly, refrigerate in the liquid overnight and peel before serving.
+
+  The cook starts with partially cooked eggs so the yolks stay moist during the long braise. Overnight steeping deepens the flavor.

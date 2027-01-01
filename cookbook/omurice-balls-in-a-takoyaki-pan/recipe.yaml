@@ -1,0 +1,76 @@
+id: omurice-balls-in-a-takoyaki-pan
+title: Omurice Balls in a Takoyaki Pan
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - eggs
+  - rice
+source:
+  author: bienbento
+  video: 338 - Omurice Balls in a Takoyaki Pan - @bienbento.mp4
+  url: https://www.instagram.com/bienbento/reel/Cul3uVOulMe/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 8
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Cooked rice
+    quantity: 2
+    unit: cup
+  - item: Ham
+    quantity: 50
+    unit: g
+    preparation: Diced
+  - item: Corn
+    quantity: 50
+    unit: g
+  - item: Ketchup
+    quantity: 2
+    unit: tbsp
+  - item: Eggs
+    quantity: 2
+    unit: null
+  - item: Oil
+    quantity: 1
+    unit: tsp
+image: images/cover.jpg
+cover_timestamp: 23.594
+image_alt: Yellow rice balls packed in a lunchbox
+steps:
+  - title: Shape rice
+    instruction: Mix warm rice with ham, corn and ketchup. Press into balls small enough to fit
+      a takoyaki pan.
+    image: images/step-1.jpg
+    image_alt: Corn and ketchup stirred through rice
+    video_timestamp: 6.606
+  - title: Add egg
+    instruction: Lightly grease wells over medium-low heat and pour a little beaten egg into each.
+    image: images/step-2.jpg
+    image_alt: Beaten egg poured into round wells
+    video_timestamp: 10.381
+  - title: Roll
+    instruction: Place a rice ball in each and turn with skewers as egg sets, adding egg to cover
+      bare patches. Cook until set throughout and dot with ketchup.
+    image: images/step-3.jpg
+    image_alt: Rice balls turned with skewers
+    video_timestamp: 16.044
+notes:
+  - The ingredient amounts are estimates based on the sampled frames.
+description: A takoyaki pan wraps little balls of ketchup rice in a thin layer of egg.
+detailed_description: |-
+  For about 2 servings, allow 10 minutes to prepare and 8 minutes to cook. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 2 cups cooked rice, 50 g diced ham, 50 g corn, 2 tbsp ketchup, 2 eggs and 1 tsp oil.
+
+  Mix warm rice with ham, corn and ketchup. Press into balls small enough to fit a takoyaki pan.
+
+  Lightly grease wells over medium-low heat and pour a little beaten egg into each.
+
+  Place a rice ball in each and turn with skewers as egg sets, adding egg to cover bare patches. Cook until set throughout and dot with ketchup.

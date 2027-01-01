@@ -1,0 +1,90 @@
+id: pumpkin-and-corn-chicken-soup
+title: Pumpkin and Corn Chicken Soup
+native_title: 南瓜玉米鸡汤
+romanized_title: Nan Gua Yu Mi Ji Tang
+cuisine: null
+tags:
+  - soup
+  - chicken
+  - goji-berries
+  - wolfberries
+source:
+  author: mendy.tan
+  video: 043 - Pumpkin Chicken Soup - @mendy.tan.mp4
+  url: https://www.instagram.com/mendy.tan/reel/Dbk9Akyt-NL/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 45
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Chicken
+    quantity: 400
+    unit: g
+    estimated: false
+  - item: Pumpkin
+    quantity: 200
+    unit: g
+    estimated: false
+  - item: Corn cob
+    quantity: 1
+    unit: null
+    estimated: false
+  - item: Red dates
+    quantity: 6
+    unit: null
+    estimated: false
+  - item: Ginger
+    quantity: 4
+    unit: slice
+    estimated: false
+  - item: Water
+    quantity: 600
+    unit: ml
+    estimated: false
+  - item: Goji berries
+    quantity: 1
+    unit: handful
+    estimated: false
+image: images/cover.jpg
+cover_timestamp: 42.7
+image_alt: Golden chicken broth with rounds of corn
+steps:
+  - title: Fill the pot
+    instruction: Blanch bone-in chicken pieces in boiling water and drain. Add peeled pumpkin
+      chunks, sliced corn, dates and ginger to the chicken in a pot.
+    image: images/step-1.jpg
+    image_alt: Pumpkin, ginger and corn over chicken
+    video_timestamp: 15.151
+  - title: Simmer
+    instruction: Add hot water, bring to a boil and cover. Simmer over medium-low heat for 40
+      minutes until chicken is cooked and pumpkin soft.
+    image: images/step-2.jpg
+    image_alt: Corn stirred into bubbling broth
+    video_timestamp: 20.661
+    duration_minutes: 40
+  - title: Thicken
+    instruction: Press the pumpkin through a sieve back into the broth. Stir in goji berries and
+      serve hot.
+    image: images/step-3.jpg
+    image_alt: Soft pumpkin pressed through a sieve
+    video_timestamp: 31.68
+notes:
+  - Amounts marked “about” are estimates. The other measurements come from the video.
+description: Press tender pumpkin through a sieve to turn chicken broth golden and thick around
+  sweet corn rounds.
+detailed_description: |-
+  For about 2 servings, allow 10 minutes to prepare and 45 minutes to cook. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 400 g chicken, 200 g pumpkin, 1 corn cob, 6 red dates, 4 slices ginger, 600 ml water and 1 handful goji berries.
+
+  Blanch bone-in chicken pieces in boiling water and drain. Add peeled pumpkin chunks, sliced corn, dates and ginger to the chicken in a pot.
+
+  Add hot water, bring to a boil and cover. Simmer over medium-low heat for 40 minutes until chicken is cooked and pumpkin soft.
+
+  Press the pumpkin through a sieve back into the broth. Stir in goji berries and serve hot.

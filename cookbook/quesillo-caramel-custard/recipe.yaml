@@ -1,0 +1,85 @@
+id: quesillo-caramel-custard
+title: Quesillo Caramel Custard
+native_title: Quesillo
+romanized_title: null
+cuisine: null
+tags:
+  - eggs
+  - dessert
+source:
+  author: handsonworkshopmy
+  video: 176 - Quesillo Caramel Custard - @handsonworkshopmy.mp4
+  url: https://www.instagram.com/handsonworkshopmy/reel/DWCALFvDfba/
+servings: 6
+time:
+  prep_minutes: 15
+  cook_minutes: 60
+  resting_minutes: 240
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Sugar
+    quantity: 100
+    unit: g
+  - item: Water
+    quantity: 2
+    unit: tbsp
+  - item: Vanilla bean
+    quantity: 1
+    unit: null
+  - item: Milk
+    quantity: 350
+    unit: ml
+  - item: Condensed milk
+    quantity: 300
+    unit: g
+  - item: Eggs
+    quantity: 5
+    unit: null
+image: images/cover.jpg
+cover_timestamp: 22.443
+image_alt: Custard wedge with dark caramel top
+steps:
+  - title: Make caramel
+    instruction: Heat sugar and water until amber. Swirl into a round metal cake pan.
+    image: images/step-1.jpg
+    image_alt: Amber caramel bubbling in a saucepan
+    video_timestamp: 5.068
+  - title: Mix custard
+    instruction: Warm milk with scraped vanilla seeds and condensed milk. Gradually whisk into
+      beaten eggs. Strain over set caramel.
+    image: images/step-2.jpg
+    image_alt: Pale custard poured through a fine sieve
+    video_timestamp: 13.755
+  - title: Bake
+    instruction: Set pan in a roasting tray of hot water reaching halfway up its sides. Bake at
+      160°C about 50 minutes until set with a slight wobble.
+    image: images/step-3.jpg
+    image_alt: Round custard pan in a water bath
+    video_timestamp: 16.651
+    duration_minutes: 50
+  - title: Unmould
+    instruction: Cool and chill 4 hours. Loosen edges and invert over a plate.
+    image: images/step-4.jpg
+    image_alt: Dark caramel topping on inverted custard
+    video_timestamp: 19.547
+notes:
+  - Condensed milk and baking settings are inferred for this custard.
+description: Vanilla custard bakes in a water bath, then turns out under a layer of amber caramel.
+detailed_description: |-
+  For about 6 servings, allow 15 minutes to prepare, 1 hour to cook and 4 hours for chilling. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 100 g sugar, 2 tbsp water, 1 vanilla bean, 350 ml milk, 300 g condensed milk and 5 eggs.
+
+  Heat sugar and water until amber. Swirl into a round metal cake pan.
+
+  Warm milk with scraped vanilla seeds and condensed milk. Gradually whisk into beaten eggs. Strain over set caramel.
+
+  Set pan in a roasting tray of hot water reaching halfway up its sides. Bake at 160°C about 50 minutes until set with a slight wobble.
+
+  Cool and chill 4 hours. Loosen edges and invert over a plate.
+
+  Condensed milk and baking settings are inferred for this custard.

@@ -1,0 +1,104 @@
+id: miso-mushroom-pasta
+title: Miso Mushroom Pasta
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - pasta
+  - miso
+  - spaghetti
+  - mushrooms
+  - shiitake
+  - garlic
+  - cream
+source:
+  author: food52
+  video: 365 - Miso Mushroom Pasta - @food52.mp4
+  url: https://www.instagram.com/food52/reel/Cn5WsMogI3d/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 15
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Shiitake
+    quantity: 100
+    unit: g
+  - item: Button mushrooms
+    quantity: 100
+    unit: g
+  - item: Shimeji mushrooms
+    quantity: 100
+    unit: g
+  - item: Oil
+    quantity: 1
+    unit: tbsp
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Pepper
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Butter
+    quantity: 30
+    unit: g
+  - item: Miso
+    quantity: 1
+    unit: tbsp
+  - item: Spaghetti
+    quantity: 180
+    unit: g
+  - item: Cream
+    quantity: 60
+    unit: ml
+  - item: Sherry vinegar
+    quantity: 1
+    unit: tbsp
+  - item: Garlic
+    quantity: 2
+    unit: clove
+image: images/cover.jpg
+cover_timestamp: 0.936
+image_alt: Spaghetti lifted over mushroom sauce
+steps:
+  - title: Sear
+    instruction: Slice large mushrooms and separate clusters. Sauté in small batches in oil over
+      high heat with salt and pepper. Finish each batch with a dash of sherry vinegar and remove.
+    image: images/step-1.jpg
+    image_alt: Mushroom strips in a steel skillet
+    video_timestamp: 8.428
+  - title: Blend
+    instruction: Mash softened butter with miso. Meanwhile boil spaghetti until al dente and drain,
+      saving some water.
+    image: images/step-2.jpg
+    image_alt: Miso and butter in a small bowl
+    video_timestamp: 17.793
+  - title: Make sauce
+    instruction: Sauté minced garlic in the pan until fragrant. Return mushrooms over low heat
+      and stir in miso butter and cream. Toss in pasta with a splash of pasta water until coated.
+    image: images/step-3.jpg
+    image_alt: Cream poured over sautéed mushrooms
+    video_timestamp: 23.412
+notes:
+  - The cook sears the mushrooms in batches so they brown without steaming.
+description: Three kinds of mushroom brown over high heat before joining spaghetti in a creamy
+  miso sauce.
+detailed_description: |-
+  For 2 servings, allow 10 minutes for prep and 15 minutes for cooking. The yield and timing are estimates.
+
+  Gather about 100 g shiitake, about 100 g button mushrooms, about 100 g shimeji mushrooms, about 1 tbsp oil, salt (To taste), pepper (To taste), about 30 g butter, about 1 tbsp miso, about 180 g spaghetti, about 60 ml cream, about 1 tbsp sherry vinegar and about 2 cloves garlic.
+
+  Slice large mushrooms and separate clusters. Sauté in small batches in oil over high heat with salt and pepper. Finish each batch with a dash of sherry vinegar and remove.
+
+  Mash softened butter with miso. Meanwhile boil spaghetti until al dente and drain, saving some water.
+
+  Sauté minced garlic in the pan until fragrant. Return mushrooms over low heat and stir in miso butter and cream. Toss in pasta with a splash of pasta water until coated.
+
+  The cook sears the mushrooms in batches so they brown without steaming.

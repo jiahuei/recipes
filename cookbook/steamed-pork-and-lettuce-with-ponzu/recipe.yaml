@@ -1,0 +1,84 @@
+id: steamed-pork-and-lettuce-with-ponzu
+title: Steamed Pork and Lettuce with Ponzu
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - pork
+  - steamed
+  - mushrooms
+  - lettuce
+source:
+  author: easyjapanesecooking
+  video: 147 - Steamed Pork and Lettuce with Ponzu - @easyjapanesecooking.mp4
+  url: https://www.instagram.com/easyjapanesecooking/reel/DaWUuMCuotK/
+servings: 2
+time:
+  prep_minutes: 5
+  cook_minutes: 12
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Iceberg lettuce
+    quantity: 1
+    unit: null
+    estimated: false
+  - item: Shimeji mushrooms
+    quantity: 100
+    unit: g
+  - item: Pork
+    quantity: 200
+    unit: g
+    preparation: Thinly sliced
+  - item: Sake
+    quantity: 2
+    unit: tbsp
+  - item: Ponzu
+    quantity: 3
+    unit: tbsp
+  - item: Sesame seeds
+    quantity: 1
+    unit: tbsp
+  - item: Garlic
+    quantity: 1
+    unit: tsp
+    preparation: Grated
+image: images/cover.jpg
+cover_timestamp: 1.286
+image_alt: Lettuce and pork coated in sesame dressing
+steps:
+  - title: Layer
+    instruction: Core and tear lettuce into a wide skillet. Scatter over trimmed mushrooms.
+    image: images/step-1.jpg
+    image_alt: Torn iceberg lettuce piled in a skillet
+    video_timestamp: 6.432
+  - title: Steam
+    instruction: Alternate slices of pork with remaining leaves. Sprinkle with sake, cover and
+      steam over medium-low heat about 10 minutes until pork is cooked and lettuce wilted.
+    image: images/step-2.jpg
+    image_alt: Thin pork draped over lettuce leaves
+    video_timestamp: 21.87
+    duration_minutes: 10
+  - title: Dress
+    instruction: Stir ponzu, crushed sesame and garlic together. Spoon over the hot stack.
+    image: images/step-3.jpg
+    image_alt: Sesame dressing stirred in a bowl
+    video_timestamp: 32.162
+notes:
+  - Amounts marked “about” are estimates. The other measurements come from the video.
+description: Lettuce leaves wilt beneath thin pork slices and mushrooms, ready for a sesame ponzu
+  dressing.
+detailed_description: |-
+  For about 2 servings, allow 5 minutes to prepare and 12 minutes to cook. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 1 iceberg lettuce, 100 g shimeji mushrooms, 200 g thinly sliced pork, 2 tbsp sake, 3 tbsp ponzu, 1 tbsp sesame seeds and 1 tsp grated garlic.
+
+  Core and tear lettuce into a wide skillet. Scatter over trimmed mushrooms.
+
+  Alternate slices of pork with remaining leaves. Sprinkle with sake, cover and steam over medium-low heat about 10 minutes until pork is cooked and lettuce wilted.
+
+  Stir ponzu, crushed sesame and garlic together. Spoon over the hot stack.

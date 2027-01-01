@@ -1,0 +1,104 @@
+id: instant-pot-chicken-bibimbap
+title: Instant Pot Chicken Bibimbap
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - chicken
+  - rice
+  - chicken-breast
+  - mushrooms
+  - gochujang
+  - seaweed
+source:
+  author: ricezhangg
+  video: 257 - Instant Pot Chicken Bibimbap - @ricezhangg.mp4
+  url: https://www.instagram.com/ricezhangg/reel/C-oEqffyJ7t/
+servings: 3
+time:
+  prep_minutes: 10
+  cook_minutes: null
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: White rice
+    quantity: 240
+    unit: g
+  - item: Water
+    quantity: 300
+    unit: ml
+  - item: Shimeji mushrooms
+    quantity: 100
+    unit: g
+  - item: Frozen spinach
+    quantity: 100
+    unit: g
+  - item: Carrot
+    quantity: 1
+    unit: null
+  - item: Frozen sweetcorn
+    quantity: 80
+    unit: g
+  - item: Chicken breast
+    quantity: 250
+    unit: g
+  - item: Ginger
+    quantity: 1
+    unit: tsp
+    preparation: Grated
+  - item: Gochujang
+    quantity: 2
+    unit: tbsp
+  - item: Nori
+    quantity: 1
+    unit: sheet
+  - item: Button mushrooms
+    quantity: 50
+    unit: g
+  - item: Sesame oil
+    quantity: 1
+    unit: tbsp
+image: images/cover.jpg
+cover_timestamp: 30.354
+image_alt: Bowl of rice mixed with spicy chicken
+steps:
+  - title: Layer the vegetables
+    instruction: Rinse rice and put in the cooker with the usual amount of water for your rice.
+      Add trimmed shimeji, sliced button mushrooms, frozen spinach, grated carrot and frozen corn.
+    image: images/step-1.jpg
+    image_alt: Frozen spinach and mushrooms on rice
+    video_timestamp: 16.646
+  - title: Cook under pressure
+    instruction: Top with finely diced chicken and freshly grated ginger. Close the lid and run
+      the normal rice program. Follow the appliance instructions for opening the pot.
+    image: images/step-2.jpg
+    image_alt: Chicken pieces laid over vegetables
+    video_timestamp: 22.521
+  - title: Mix the bibimbap
+    instruction: Check the chicken is cooked through and the rice tender. Continue cooking if
+      needed. Mix in gochujang and sesame oil and serve with seaweed on the side.
+    image: images/step-3.jpg
+    image_alt: Red chilli paste stirred through rice
+    video_timestamp: 28.396
+notes:
+  - The cook uses two types of mushrooms and the normal rice setting. Mushroom varieties and water
+    quantity are suggestions.
+description: A pressure cooker steams chicken and vegetables over rice before a final stir with
+  gochujang.
+detailed_description: |-
+  For 3 servings, allow 10 minutes for prep and one rice cooker cycle. The yield and timing are estimates.
+
+  Gather about 240 g white rice, about 300 ml water, about 100 g shimeji mushrooms, about 100 g frozen spinach, about 1 carrot, about 80 g frozen sweetcorn, about 250 g chicken breast, about 1 tsp ginger (Grated), about 2 tbsp gochujang, about 1 sheet nori, about 50 g button mushrooms and about 1 tbsp sesame oil.
+
+  Rinse rice and put in the cooker with the usual amount of water for your rice. Add trimmed shimeji, sliced button mushrooms, frozen spinach, grated carrot and frozen corn.
+
+  Top with finely diced chicken and freshly grated ginger. Close the lid and run the normal rice program. Follow the appliance instructions for opening the pot.
+
+  Check the chicken is cooked through and the rice tender. Continue cooking if needed. Mix in gochujang and sesame oil and serve with seaweed on the side.
+
+  The cook uses two types of mushrooms and the normal rice setting. Mushroom varieties and water quantity are suggestions.
+cook_label: 1 cycle

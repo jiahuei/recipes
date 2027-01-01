@@ -1,0 +1,84 @@
+id: beef-and-napa-cabbage-mille-feuille-nabe
+title: Beef and Napa Cabbage Mille-Feuille Nabe
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - beef
+  - cabbage
+  - scallion
+  - spring-onion
+  - mushrooms
+  - chinese-cabbage
+  - dashi
+source:
+  author: chubs.eat.drink
+  video: 097 - Beef and Napa Cabbage Mille-Feuille Nabe - @chubs.eat.drink.mp4
+  url: https://www.instagram.com/chubs.eat.drink/reel/DdN3gattSge/
+servings: 3
+time:
+  prep_minutes: 15
+  cook_minutes: 15
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Napa cabbage
+    quantity: 500
+    unit: g
+  - item: Beef
+    quantity: 300
+    unit: g
+    preparation: Shaved
+  - item: Enoki
+    quantity: 150
+    unit: g
+  - item: Dashi
+    quantity: 700
+    unit: ml
+  - item: Soy sauce
+    quantity: 2
+    unit: tbsp
+  - item: Scallion
+    quantity: 1
+    unit: null
+image: images/cover.jpg
+cover_timestamp: 3.615
+image_alt: Layers of tender beef and cabbage lifted together
+steps:
+  - title: Alternate layers
+    instruction: Stack cabbage leaves with beef between them. Slice stacks across into sections
+      as tall as the pot.
+    image: images/step-1.jpg
+    image_alt: Raw beef layered between green cabbage leaves
+    video_timestamp: 9.398
+  - title: Pack upright
+    instruction: Stand stacks around pot edge in concentric rings. Fill center with trimmed enoki.
+    image: images/step-2.jpg
+    image_alt: Enoki packed between upright cabbage stacks
+    video_timestamp: 18.073
+  - title: Simmer
+    instruction: Pour in dashi and soy and bring to a boil. Cover and simmer for 15 minutes until
+      cabbage is soft and beef cooked. Top with sliced scallion.
+    image: images/step-3.jpg
+    image_alt: Broth poured over enoki and beef
+    video_timestamp: 20.964
+    duration_minutes: 15
+notes:
+  - Dashi and soy are suggested for the amber broth.
+description: Upright layers of beef and napa cabbage surround a cluster of enoki in seasoned broth.
+detailed_description: |-
+  For about 3 servings, allow 15 minutes to prepare and 15 minutes to cook. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 500 g napa cabbage, 300 g shaved beef, 150 g enoki, 700 ml dashi, 2 tbsp soy sauce and 1 scallion.
+
+  Stack cabbage leaves with beef between them. Slice stacks across into sections as tall as the pot.
+
+  Stand stacks around pot edge in concentric rings. Fill center with trimmed enoki.
+
+  Pour in dashi and soy and bring to a boil. Cover and simmer for 15 minutes until cabbage is soft and beef cooked. Top with sliced scallion.
+
+  Dashi and soy are suggested for the amber broth.

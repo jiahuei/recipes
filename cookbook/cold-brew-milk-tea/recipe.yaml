@@ -1,0 +1,67 @@
+id: cold-brew-milk-tea
+title: Cold Brew Milk Tea
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - tea
+  - drinks
+source:
+  author: ohhowcivilized
+  video: 124 - Cold Brew Milk Tea - @ohhowcivilized.mp4
+  url: https://www.instagram.com/ohhowcivilized/reel/DbLvEc7t7E1/
+servings: 1
+time:
+  prep_minutes: 5
+  cook_minutes: 0
+  resting_minutes: 1440
+  marinating_minutes: 0
+estimated:
+  quantities: false
+  servings: true
+  time: true
+ingredients:
+  - item: Earl Grey tea
+    quantity: 1
+    unit: tbsp
+    estimated: false
+  - item: Milk
+    quantity: 1
+    unit: cup
+    estimated: false
+image: images/cover.jpg
+cover_timestamp: 57.181
+image_alt: Two jars of cold milk tea
+steps:
+  - title: Combine
+    instruction: Put the loose tea in a clean glass jar and pour in cold milk of your choice.
+    image: images/step-1.jpg
+    image_alt: Milk streaming into a glass jar
+    video_timestamp: 9.859
+  - title: Steep
+    instruction: Stir or shake until all the leaves are wet. Cover and refrigerate for 12–24 hours.
+    image: images/step-2.jpg
+    image_alt: Tea leaves suspended in pale milk
+    video_timestamp: 25.633
+  - title: Strain
+    instruction: Strain through a fine sieve. Serve chilled, with or without ice.
+    image: images/step-3.jpg
+    image_alt: Strained tea pouring into a clean jar
+    video_timestamp: 49.294
+notes:
+  - The other jars use jasmine green tea and chamomile in the same proportions. The creator stores
+    the strained tea in an airtight container in the fridge for up to two days.
+description: Cold milk slowly takes on the fragrance of Earl Grey, jasmine or chamomile in the
+  fridge.
+detailed_description: |-
+  For 1 serving, allow 5 minutes for prep and 12–24 hours for cold brewing. The yield and timing are estimates.
+
+  Gather 1 tbsp Earl Grey tea and 1 cup milk.
+
+  Put the loose tea in a clean glass jar and pour in cold milk of your choice.
+
+  Stir or shake until all the leaves are wet. Cover and refrigerate for 12–24 hours.
+
+  Strain through a fine sieve. Serve chilled, with or without ice.
+
+  The other jars use jasmine green tea and chamomile in the same proportions. The creator stores the strained tea in an airtight container in the fridge for up to two days.

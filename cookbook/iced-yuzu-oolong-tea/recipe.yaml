@@ -1,0 +1,69 @@
+id: iced-yuzu-oolong-tea
+title: Iced Yuzu Oolong Tea
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - tea
+  - citrus
+  - drinks
+source:
+  author: matcha_active
+  video: 042 - Iced Yuzu Oolong Tea - @matcha_active.mp4
+  url: https://www.instagram.com/matcha_active/reel/DfHr7Z9hJ1w/
+servings: 1
+time:
+  prep_minutes: 5
+  cook_minutes: 0
+  resting_minutes: 240
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Oolong leaves
+    quantity: 5
+    unit: g
+  - item: Water
+    quantity: 250
+    unit: ml
+  - item: Yuzu purée
+    quantity: 2
+    unit: tbsp
+  - item: Ice
+    quantity: null
+    unit: null
+image: images/cover.jpg
+cover_timestamp: 1.205
+image_alt: Golden iced yuzu oolong in a tall jar
+steps:
+  - title: Cold brew
+    instruction: Combine tea and cold water in a filter bottle and refrigerate for four hours
+      or until fragrant.
+    image: images/step-1.jpg
+    image_alt: Loose tea steeping in a filter bottle
+    video_timestamp: 27.72
+  - title: Layer the glass
+    instruction: Spoon purée into a tall jar and fill with crushed ice.
+    image: images/step-2.jpg
+    image_alt: Crushed ice in a glass jar
+    video_timestamp: 15.668
+  - title: Shake
+    instruction: Strain tea over ice, cover tightly and shake until evenly golden. Serve immediately.
+    image: images/step-3.jpg
+    image_alt: Iced tea shaken in a tilted jar
+    video_timestamp: 37.362
+notes:
+  - Allow another 4 hours for cold brewing.
+description: Shake cold-brewed oolong with crushed ice and yuzu purée for a fragrant citrus tea.
+detailed_description: |-
+  For one serving, allow 5 minutes to prepare and 4 hours for cold brewing. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 5 g oolong leaves, 250 ml water, 2 tbsp yuzu purée and ice.
+
+  Combine tea and cold water in a filter bottle and refrigerate for four hours or until fragrant.
+
+  Spoon purée into a tall jar and fill with crushed ice.
+
+  Strain tea over ice, cover tightly and shake until evenly golden. Serve immediately.

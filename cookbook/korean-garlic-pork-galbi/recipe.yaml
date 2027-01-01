@@ -1,0 +1,84 @@
+id: korean-garlic-pork-galbi
+title: Korean Garlic Pork Galbi
+native_title: null
+romanized_title: null
+cuisine: Korean
+tags:
+  - pork
+  - garlic
+source:
+  author: eatwellscarlett
+  video: 061 - Korean Grilled Garlic Pork - @eatwellscarlett.mp4
+  url: https://www.instagram.com/eatwellscarlett/reel/DejYOmEpfsK/
+servings: 2
+time:
+  prep_minutes: 5
+  cook_minutes: 10
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Pork shoulder
+    quantity: 350
+    unit: g
+  - item: Garlic
+    quantity: 4
+    unit: clove
+  - item: Soy sauce
+    quantity: 2
+    unit: tbsp
+  - item: Sugar
+    quantity: 1
+    unit: tbsp
+  - item: Sesame oil
+    quantity: 1
+    unit: tsp
+  - item: Black pepper
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Sesame seeds
+    quantity: 1
+    unit: tsp
+image: images/cover.jpg
+cover_timestamp: 24.084
+image_alt: Pork slices with crisp caramelized edges
+steps:
+  - title: Mix sauce
+    instruction: Stir minced garlic, soy, sugar, sesame oil, pepper and seeds together.
+    image: images/step-1.jpg
+    image_alt: Seasonings in a metal mixing bowl
+    video_timestamp: 10.322
+  - title: Coat pork
+    instruction: Massage the marinade into thin slices of pork shoulder while the pan heats.
+    image: images/step-2.jpg
+    image_alt: Hands coating pork slices with marinade
+    video_timestamp: 19.497
+  - title: Pan-grill
+    instruction: Cook over medium heat, turning to brown both sides. Snip into smaller pieces
+      and keep tossing so the sweet marinade does not scorch. Once cooked through, serve over
+      rice or salad.
+    image: images/step-3.jpg
+    image_alt: Tongs turning browned pieces of pork
+    video_timestamp: 26.378
+notes:
+  - Soy, sugar and sesame are suggested for the dark marinade.
+  - The creator describes a 15-minute dish and suggests rice, salad or potatoes alongside.
+description: Thin slices of garlicky pork caramelize quickly in a hot skillet.
+detailed_description: |-
+  For 2 servings, allow 5 minutes for prep and 10 minutes for cooking. The yield and timing are estimates.
+
+  Gather about 350 g pork shoulder, about 4 cloves garlic, about 2 tbsp soy sauce, about 1 tbsp sugar, about 1 tsp sesame oil, black pepper (To taste) and about 1 tsp sesame seeds.
+
+  Stir minced garlic, soy, sugar, sesame oil, pepper and seeds together.
+
+  Massage the marinade into thin slices of pork shoulder while the pan heats.
+
+  Cook over medium heat, turning to brown both sides. Snip into smaller pieces and keep tossing so the sweet marinade does not scorch. Once cooked through, serve over rice or salad.
+
+  Soy, sugar and sesame are suggested for the dark marinade.
+
+  The creator describes a 15-minute dish and suggests rice, salad or potatoes alongside.
