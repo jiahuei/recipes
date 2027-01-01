@@ -1,0 +1,35 @@
+# Operating system files and logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Python environments, build output and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Development tools
+node_modules/
+.cache/
+
+# Original recordings and import archives
+/raw_videos/
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[zZ][iI][pP]
+
+# Local task records
+/tasks/

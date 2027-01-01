@@ -1,0 +1,13 @@
+# Local files and dependencies
+.git/
+.venv/
+venv/
+node_modules/
+/tasks/
+/raw_videos/
+
+# Pages produced by the cookbook generator
+/index.html
+/catalog.md
+recipe.html
+recipe.md

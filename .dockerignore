@@ -1,0 +1,29 @@
+# Repository metadata and local task records
+.git
+tasks
+
+# Local environment, credentials and logs
+**/.env
+**/.env.*
+**/*.key
+**/*.pem
+**/*.log
+
+# Dependencies, build output and caches
+.venv
+venv
+build
+dist
+**/__pycache__
+**/*.py[cod]
+**/*.egg-info
+**/.pytest_cache
+**/.ruff_cache
+**/node_modules
+**/.cache
+
+# Original recordings and import archives
+raw_videos
+**/*.[mM][pP]4
+**/*.[mM][oO][vV]
+**/*.[zZ][iI][pP]

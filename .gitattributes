@@ -1,0 +1,22 @@
+# Use LF for source files and documentation.
+* text=auto eol=lf
+*.md text
+*.yaml text
+*.yml text
+*.py text
+*.j2 text
+*.html text
+*.css text
+*.js text
+*.sh text
+
+# Preserve the original bytes of photos, fonts, recordings and archives.
+*.[jJ][pP][gG] binary
+*.[jJ][pP][eE][gG] binary
+*.png binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+*.[mM][pP]4 binary
+*.[mM][oO][vV] binary
+*.[zZ][iI][pP] binary
