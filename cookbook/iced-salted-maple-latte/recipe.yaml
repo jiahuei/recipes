@@ -1,0 +1,81 @@
+id: iced-salted-maple-latte
+title: Salty Canadian Iced Maple Butter Latte
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - drinks
+  - coffee
+  - butter
+source:
+  author: yourcoffeedude
+  video: 134 - Iced Salted Maple Butter Latte - @yourcoffeedude.mp4
+  url: https://www.instagram.com/yourcoffeedude/reel/DavRjFztnUj/
+servings: 1
+time:
+  prep_minutes: 5
+  cook_minutes: 0
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Ice
+    quantity: null
+    unit: null
+  - item: Milk
+    quantity: 3
+    unit: fluid ounce
+    estimated: false
+  - item: Espresso
+    quantity: 1
+    unit: shot
+    estimated: false
+  - item: Butter
+    quantity: 1
+    unit: tsp
+  - item: Maple syrup
+    quantity: 1
+    unit: tbsp
+  - item: Salt
+    quantity: 1
+    unit: pinch
+    estimated: false
+image: images/cover.jpg
+cover_timestamp: 12.516
+image_alt: Iced latte with thick golden foam
+steps:
+  - title: Chill milk
+    instruction: Fill a short glass with ice and pour in milk.
+    image: images/step-1.jpg
+    image_alt: Milk poured over ice cubes
+    video_timestamp: 2.503
+  - title: Froth coffee
+    instruction: Combine hot espresso, butter, maple syrup and salt in a second glass. Froth until
+      the butter has melted and the coffee is foamy.
+    image: images/step-2.jpg
+    image_alt: Handheld frother whisking dark espresso
+    video_timestamp: 9.178
+  - title: Layer
+    instruction: Pour the foam over milk and stir before drinking.
+    image: images/step-3.jpg
+    image_alt: Frothy espresso poured onto cold milk
+    video_timestamp: 10.847
+notes:
+  - The creator calls this the Salty Canadian. Use any milk you like.
+description: Whisk butter and maple syrup into hot espresso for a salted foam that floats over
+  iced milk.
+detailed_description: |-
+  For 1 serving, allow 5 minutes for prep. The yield and timing are estimates.
+
+  Gather ice, 3 fluid ounces milk, 1 shot espresso, about 1 tsp butter, about 1 tbsp maple syrup and 1 pinch salt.
+
+  Fill a short glass with ice and pour in milk.
+
+  Combine hot espresso, butter, maple syrup and salt in a second glass. Froth until the butter has melted and the coffee is foamy.
+
+  Pour the foam over milk and stir before drinking.
+
+  The creator calls this the Salty Canadian. Use any milk you like.

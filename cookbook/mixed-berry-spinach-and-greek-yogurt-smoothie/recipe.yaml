@@ -1,0 +1,89 @@
+id: mixed-berry-spinach-and-greek-yogurt-smoothie
+title: Mixed Berry, Spinach and Greek Yogurt Smoothie
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - spinach
+  - drinks
+source:
+  author: dougdoesdelicious
+  video: 166 - Mixed Berry, Spinach and Greek Yogurt Smoothie - @dougdoesdelicious.mp4
+  url: https://www.instagram.com/dougdoesdelicious/reel/DV1chN0iite/
+servings: 1
+time:
+  prep_minutes: 2
+  cook_minutes: 0
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Spinach
+    quantity: 1
+    unit: cup
+  - item: Flaxseeds
+    quantity: 1
+    unit: tbsp
+  - item: Chia seeds
+    quantity: 1
+    unit: tbsp
+  - item: Dates
+    quantity: 2
+    unit: null
+    estimated: false
+    quantity_max: 3
+  - item: Frozen mixed berries
+    quantity: 150
+    unit: g
+  - item: Greek yogurt
+    quantity: 200
+    unit: g
+  - item: Whole milk
+    quantity: 150
+    unit: ml
+  - item: Vanilla extract
+    quantity: 1
+    unit: drop
+    estimated: false
+  - item: Ice cubes
+    quantity: 2
+    unit: null
+    estimated: false
+image: images/cover.jpg
+cover_timestamp: 1.948
+image_alt: Purple berry smoothie poured into a glass
+steps:
+  - title: Start the blender jar
+    instruction: Pack a generous cup of spinach into a blender with flaxseeds and chia seeds.
+      Pit and add two large dates or three small ones.
+    image: images/step-1.jpg
+    image_alt: Spoonful of seeds over spinach leaves
+    video_timestamp: 21.427
+  - title: Add berries
+    instruction: Tip in a frozen mix of raspberries, blackberries and blueberries, then spoon
+      in the yogurt.
+    image: images/step-2.jpg
+    image_alt: Scoop of yogurt held above blender
+    video_timestamp: 40.906
+  - title: Blend
+    instruction: Add whole milk, a drop of vanilla and two ice cubes. Blend on high until smooth
+      and pour immediately.
+    image: images/step-3.jpg
+    image_alt: Thick smoothie streaming from the blender jug
+    video_timestamp: 56.489
+notes:
+  - Amounts marked “about” are estimates.
+description: Frozen berries and dates sweeten a thick spinach smoothie with chia and Greek yogurt.
+detailed_description: |-
+  For 1 serving, allow 2 minutes for prep. The yield and timing are estimates.
+
+  Gather about 1 cup spinach, about 1 tbsp flaxseeds, about 1 tbsp chia seeds, 2–3 dates, about 150 g frozen mixed berries, about 200 g Greek yogurt, about 150 ml whole milk, 1 drop vanilla extract and 2 ice cubes.
+
+  Pack a generous cup of spinach into a blender with flaxseeds and chia seeds. Pit and add two large dates or three small ones.
+
+  Tip in a frozen mix of raspberries, blackberries and blueberries, then spoon in the yogurt.
+
+  Add whole milk, a drop of vanilla and two ice cubes. Blend on high until smooth and pour immediately.

@@ -1,0 +1,86 @@
+id: hakka-yellow-wine-chicken
+title: Hakka Yellow Wine Chicken
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - chicken
+  - goji-berries
+  - wolfberries
+source:
+  author: carrieathomee
+  video: 295 - Hakka Yellow Wine Chicken - @carrieathomee.mp4
+  url: https://www.instagram.com/carrieathomee/reel/C79LzfApwQ7/
+servings: 4
+time:
+  prep_minutes: 15
+  cook_minutes: 35
+  resting_minutes: 0
+  marinating_minutes: 15
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Bone-in chicken
+    quantity: 800
+    unit: g
+    preparation: Chopped
+  - item: Salt
+    quantity: 1
+    unit: tsp
+  - item: Sesame oil
+    quantity: 2
+    unit: tbsp
+  - item: Ginger
+    quantity: 50
+    unit: g
+  - item: Yellow rice wine
+    quantity: 400
+    unit: ml
+  - item: Water
+    quantity: 200
+    unit: ml
+  - item: Red dates
+    quantity: 6
+    unit: null
+  - item: Goji berries
+    quantity: 1
+    unit: tbsp
+image: images/cover.jpg
+cover_timestamp: 52.032
+image_alt: Chicken in golden wine broth
+steps:
+  - title: Salt the chicken
+    instruction: Rub salt into the chicken and refrigerate for 15 minutes.
+    image: images/step-1.jpg
+    image_alt: Salt rubbed into chicken pieces
+    video_timestamp: 17.344
+    duration_minutes: 15
+  - title: Fry with ginger
+    instruction: Toast shredded ginger in sesame oil over medium heat until fragrant. Add chicken
+      and turn until lightly golden.
+    image: images/step-2.jpg
+    image_alt: Chicken added to the pot
+    video_timestamp: 28.906
+  - title: Simmer in wine
+    instruction: Pour in wine and water, add dates and cover. Simmer gently for 25 minutes or
+      until cooked through to the bone. Stir in berries to soften before serving.
+    image: images/step-3.jpg
+    image_alt: Dates in the dark broth
+    video_timestamp: 44.323
+    duration_minutes: 25
+notes:
+  - Allow another 15 minutes for marinating.
+description: Sesame oil brings out the fragrance of shredded ginger before the chicken simmers
+  in yellow rice wine.
+detailed_description: |-
+  For about 4 servings, allow 15 minutes to prepare, 35 minutes to cook and 15 minutes for marinating. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 800 g chopped bone-in chicken, 1 tsp salt, 2 tbsp sesame oil, 50 g ginger, 400 ml yellow rice wine, 200 ml water, 6 red dates and 1 tbsp goji berries.
+
+  Rub salt into the chicken and refrigerate for 15 minutes.
+
+  Toast shredded ginger in sesame oil over medium heat until fragrant. Add chicken and turn until lightly golden.
+
+  Pour in wine and water, add dates and cover. Simmer gently for 25 minutes or until cooked through to the bone. Stir in berries to soften before serving.

@@ -1,0 +1,109 @@
+id: beef-short-rib-soup
+title: Beef Short Rib Soup
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - soup
+  - beef
+  - noodles
+  - glass-noodles
+  - suhun
+  - tang-hoon
+  - scallion
+  - spring-onion
+  - daikon
+  - white-radish
+  - short-ribs
+source:
+  author: cookingwithaila
+  video: 048 - Beef Short Rib Soup - @cookingwithaila.mp4
+  url: https://www.instagram.com/cookingwithaila/reel/Dd2ea2ejFxy/
+servings: 4
+time:
+  prep_minutes: 15
+  cook_minutes: 75
+  resting_minutes: 135
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Beef short ribs
+    quantity: 1
+    unit: kg
+  - item: Daikon
+    quantity: 400
+    unit: g
+  - item: Onion
+    quantity: 1
+    unit: null
+  - item: Garlic
+    quantity: 3
+    unit: clove
+  - item: Ginger
+    quantity: 4
+    unit: slice
+  - item: Scallions
+    quantity: 3
+    unit: null
+  - item: Water
+    quantity: 1.5
+    unit: l
+  - item: Black pepper
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Glass noodles
+    quantity: 120
+    unit: g
+  - item: Soy sauce
+    quantity: 1
+    unit: tbsp
+image: images/cover.jpg
+cover_timestamp: 1.475
+image_alt: Beef and scallions in clear broth
+steps:
+  - title: Blanch ribs
+    instruction: Soak the ribs in cold water in the fridge for at least 2 hours. Drain, then blanch
+      with two slices of ginger in fresh boiling water for 2 minutes. Drain and rinse.
+    image: images/step-1.jpg
+    image_alt: Ribs blanching in a shallow pot
+    video_timestamp: 16.225
+  - title: Pressure cook
+    instruction: Put ribs in the Instant Pot with thick daikon rounds, remaining ginger, halved
+      onion, garlic, two scallions, pepper and a splash of soy. Add just enough water to cover.
+      Select Stew for 50 minutes and let pressure release naturally.
+    image: images/step-2.jpg
+    image_alt: Scallions and onion among daikon rounds
+    video_timestamp: 25.075
+    duration_minutes: 50
+  - title: Assemble bowls
+    instruction: With 10 minutes left on the timer, soak glass noodles in cool water. Cook as
+      directed on the packet, drain and divide among bowls. Discard spent aromatics. Season broth
+      to taste, ladle over noodles with tender ribs and radish and scatter with sliced scallion.
+    image: images/step-3.jpg
+    image_alt: Tender rib lifted from the broth
+    video_timestamp: 42.775
+notes:
+  - The 50 minutes refers to the pressure cycle. Allow extra time for soaking, heating and pressure
+    release.
+description: Pressure-cooked beef ribs and thick rounds of daikon make a rich broth for glass
+  noodles.
+detailed_description: |-
+  For 4 servings, allow 15 minutes for prep, 75 minutes for cooking and 135 minutes for resting or soaking. The yield and timing are estimates.
+
+  Gather about 1 kg beef short ribs, about 400 g daikon, about 1 onion, about 3 cloves garlic, about 4 slices ginger, about 3 scallions, about 1½ l water, black pepper (To taste), salt (To taste), about 120 g glass noodles and about 1 tbsp soy sauce.
+
+  Soak the ribs in cold water in the fridge for at least 2 hours. Drain, then blanch with two slices of ginger in fresh boiling water for 2 minutes. Drain and rinse.
+
+  Put ribs in the Instant Pot with thick daikon rounds, remaining ginger, halved onion, garlic, two scallions, pepper and a splash of soy. Add just enough water to cover. Select Stew for 50 minutes and let pressure release naturally.
+
+  With 10 minutes left on the timer, soak glass noodles in cool water. Cook as directed on the packet, drain and divide among bowls. Discard spent aromatics. Season broth to taste, ladle over noodles with tender ribs and radish and scatter with sliced scallion.
+
+  The 50 minutes refers to the pressure cycle. Allow extra time for soaking, heating and pressure release.

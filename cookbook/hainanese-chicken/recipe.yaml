@@ -1,0 +1,107 @@
+id: hainanese-chicken
+title: Hainanese Chicken
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - chicken
+  - scallion
+  - spring-onion
+  - rice
+  - rice-cooker
+  - chicken-thighs
+  - garlic
+source:
+  author: chefron.cooks
+  video: 198 - Hainanese Chicken - @chefron.cooks.mp4
+  url: https://www.instagram.com/chefron.cooks/reel/DJZgeImRzqi/
+servings: 3
+time:
+  prep_minutes: 10
+  cook_minutes: 45
+  resting_minutes: 5
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: false
+  time: true
+ingredients:
+  - item: Bone-in skin-on chicken thighs
+    quantity: 3
+    unit: null
+  - item: Ginger
+    quantity: 45
+    unit: g
+  - item: Garlic
+    quantity: 6
+    unit: clove
+  - item: Scallions
+    quantity: 4
+    unit: null
+  - item: Chicken bouillon cube
+    quantity: 1
+    unit: null
+  - item: Water
+    quantity: 1.5
+    unit: l
+  - item: Rice
+    quantity: 240
+    unit: g
+  - item: Salt
+    quantity: null
+    unit: null
+  - item: Oil
+    quantity: 2
+    unit: tbsp
+    optional: true
+image: images/cover.jpg
+cover_timestamp: 7.119
+image_alt: Poached chicken and rice with scallion relish
+steps:
+  - title: Poach
+    instruction: Trim and save excess skin and fat. Cover the thighs with water in a pot. Add
+      half the garlic and ginger, scallion whites, a few greens, salt and bouillon. Bring to a
+      boil, cover and cook over medium-low heat for 30 minutes or until 74°C inside.
+    image: images/step-1.jpg
+    image_alt: Bouillon cube held above scallion broth
+    video_timestamp: 26.102
+    duration_minutes: 30
+  - title: Render fat
+    instruction: Meanwhile mince remaining ginger and garlic together. Put the trimmed skin and
+      fat in a cold pan. Heat on medium until the fat renders and skin crisps. Remove the crackling.
+    image: images/step-2.jpg
+    image_alt: Golden chicken skin lifted with tongs
+    video_timestamp: 40.339
+  - title: Cook rice
+    instruction: Toast rinsed, drained rice and half the ginger-garlic mince in the rendered fat.
+      Transfer to a rice cooker with hot broth from the pot up to the normal rice line. Run a
+      standard cycle. Rest cooked chicken briefly, then debone and slice.
+    image: images/step-3.jpg
+    image_alt: Chicken broth poured over rice
+    video_timestamp: 49.831
+  - title: Serve
+    instruction: For the optional sauce, mix remaining ginger and garlic with salt and sliced
+      scallion greens in a heatproof bowl. Pour in shimmering oil. Put some sauce, crumbled crackling
+      and scallion in a bowl, press rice on top and invert onto a plate. Serve with chicken and
+      strained broth.
+    image: images/step-4.jpg
+    image_alt: Crisp chicken skin crumbled into a bowl
+    video_timestamp: 68.814
+notes:
+  - Cook the rice while the chicken poaches. Total cooking time varies with the rice cooker.
+description: Poach chicken with ginger and scallions, then use the broth and rendered skin fat
+  to flavor the rice.
+detailed_description: |-
+  For 3 servings, allow 10 minutes for prep, 45 minutes for cooking and 5 minutes for resting or soaking. Timing is estimated.
+
+  Gather about 3 bone-in skin-on chicken thighs, about 45 g ginger, about 6 cloves garlic, about 4 scallions, about 1 chicken bouillon cube, about 1½ l water, about 240 g rice, salt and about 2 tbsp oil (optional).
+
+  Trim and save excess skin and fat. Cover the thighs with water in a pot. Add half the garlic and ginger, scallion whites, a few greens, salt and bouillon. Bring to a boil, cover and cook over medium-low heat for 30 minutes or until 74°C inside.
+
+  Meanwhile mince remaining ginger and garlic together. Put the trimmed skin and fat in a cold pan. Heat on medium until the fat renders and skin crisps. Remove the crackling.
+
+  Toast rinsed, drained rice and half the ginger-garlic mince in the rendered fat. Transfer to a rice cooker with hot broth from the pot up to the normal rice line. Run a standard cycle. Rest cooked chicken briefly, then debone and slice.
+
+  For the optional sauce, mix remaining ginger and garlic with salt and sliced scallion greens in a heatproof bowl. Pour in shimmering oil. Put some sauce, crumbled crackling and scallion in a bowl, press rice on top and invert onto a plate. Serve with chicken and strained broth.
+
+  Cook the rice while the chicken poaches. Total cooking time varies with the rice cooker.

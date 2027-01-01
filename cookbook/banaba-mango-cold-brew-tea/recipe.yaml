@@ -1,0 +1,77 @@
+id: banaba-mango-cold-brew-tea
+title: Banaba Mango Cold Brew Tea
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - tea
+  - citrus
+  - drinks
+source:
+  author: georgen_cooking
+  video: 073 - Banaba Mango Cold Brew Tea - @georgen_cooking.mp4
+  url: https://www.instagram.com/georgen_cooking/reel/DeJ8zDPEvsS/
+servings: 4
+time:
+  prep_minutes: 5
+  cook_minutes: 0
+  resting_minutes: 360
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Dried mango pieces
+    quantity: 10
+    unit: null
+    estimated: false
+    quantity_max: 12
+  - item: Orange
+    quantity: 0.5
+    unit: null
+    estimated: false
+  - item: Banaba tea bags
+    quantity: 3
+    unit: null
+    estimated: false
+  - item: Fresh mint
+    quantity: 1
+    unit: handful
+    estimated: false
+  - item: Water
+    quantity: 1
+    unit: l
+image: images/cover.jpg
+cover_timestamp: 54.141
+image_alt: Pitcher of tea with mint and fruit
+steps:
+  - title: Cut mango
+    instruction: Cut the dried mango into bite-size squares. Thinly slice half a washed orange.
+    image: images/step-1.jpg
+    image_alt: Dried mango prepared by hand
+    video_timestamp: 18.047
+  - title: Add herbs
+    instruction: Place fruit, tea bags and a generous handful of mint in a pitcher.
+    image: images/step-2.jpg
+    image_alt: Bowl heaped with fresh mint leaves
+    video_timestamp: 48.984
+  - title: Steep
+    instruction: Fill the jar with room-temperature water. Cover and refrigerate for at least
+      six hours or overnight. Remove tea bags and serve chilled with the plump mango pieces.
+    image: images/step-3.jpg
+    image_alt: Pale golden tea poured from a pitcher
+    video_timestamp: 2.578
+notes:
+  - Amounts marked “about” are estimates.
+description: Dried mango plumps up in a pitcher of banaba tea with sliced orange and mint.
+detailed_description: |-
+  For 4 servings, allow 5 minutes for prep and 360 minutes for resting or soaking. The yield and timing are estimates.
+
+  Gather 10–12 dried mango pieces, ½ orange, 3 banaba tea bags, 1 handful fresh mint and about 1 l water.
+
+  Cut the dried mango into bite-size squares. Thinly slice half a washed orange.
+
+  Place fruit, tea bags and a generous handful of mint in a pitcher.
+
+  Fill the jar with room-temperature water. Cover and refrigerate for at least six hours or overnight. Remove tea bags and serve chilled with the plump mango pieces.

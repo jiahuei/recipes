@@ -1,0 +1,80 @@
+id: cold-brew-green-tea-with-grapefruit
+title: Cold-Brew Green Tea with Grapefruit
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - tea
+  - drinks
+  - citrus
+source:
+  author: chill_crisp
+  video: 076 - Cold Brew Tea and Iced Tea Guide - @chill_crisp.mp4
+  url: https://www.instagram.com/chill_crisp/reel/Db8Qd5kM3fG/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 0
+  resting_minutes: 240
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Loose green tea
+    quantity: 7
+    unit: g
+    estimated: false
+  - item: Water
+    quantity: 700
+    unit: ml
+    estimated: false
+  - item: Grapefruit
+    quantity: 1
+    unit: null
+  - item: Sugar
+    quantity: 1
+    unit: tbsp
+  - item: Ice
+    quantity: null
+    unit: null
+image: images/cover.jpg
+cover_timestamp: 63.163
+image_alt: Spoon stirring iced tea with grapefruit
+steps:
+  - title: Brew cold
+    instruction: Use one part tea to 100 parts water by weight. Refrigerate the leaves in cold
+      water for 2–4 hours for green tea, then strain.
+    image: images/step-1.jpg
+    image_alt: Tea leaves floating in a filter bottle
+    video_timestamp: 22.413
+  - title: Sweeten zest
+    instruction: Rub finely grated grapefruit zest into sugar. Reserve a thin fruit slice for
+      each glass and squeeze the rest.
+    image: images/step-2.jpg
+    image_alt: Grapefruit zest mixed with sugar
+    video_timestamp: 42.788
+  - title: Build drinks
+    instruction: Serve strained tea plain over ice or stir in sugared zest and juice and pour
+      over grapefruit slices and ice.
+    image: images/step-3.jpg
+    image_alt: Pink tea poured into an iced glass
+    video_timestamp: 59.088
+notes:
+  - The cook recommends jasmine or Dragon Well green tea with citrus, melon or grapes. For oolong,
+    brew 6–8 hours and try peach or apple.
+description: Serve cold-brewed green tea over ice or stir in fresh grapefruit juice and sugared
+  zest.
+detailed_description: |-
+  For 2 servings, allow 10 minutes for prep and 240 minutes for resting or soaking. The yield and timing are estimates.
+
+  Gather 7 g loose green tea, 700 ml water, about 1 grapefruit, about 1 tbsp sugar and ice.
+
+  Use one part tea to 100 parts water by weight. Refrigerate the leaves in cold water for 2–4 hours for green tea, then strain.
+
+  Rub finely grated grapefruit zest into sugar. Reserve a thin fruit slice for each glass and squeeze the rest.
+
+  Serve strained tea plain over ice or stir in sugared zest and juice and pour over grapefruit slices and ice.
+
+  The cook recommends jasmine or Dragon Well green tea with citrus, melon or grapes. For oolong, brew 6–8 hours and try peach or apple.

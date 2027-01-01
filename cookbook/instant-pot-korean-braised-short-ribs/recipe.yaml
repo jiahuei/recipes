@@ -1,0 +1,127 @@
+id: instant-pot-korean-braised-short-ribs
+title: Instant Pot Korean Braised Short Ribs
+native_title: 갈비찜
+romanized_title: Galbijjim
+cuisine: Korean
+tags:
+  - braised
+  - short-ribs
+  - daikon
+  - white-radish
+  - gochugaru
+  - beef
+source:
+  author: dougdoesdelicious
+  video: 285 - Instant Pot Korean Braised Short Ribs - @dougdoesdelicious.mp4
+  url: https://www.instagram.com/dougdoesdelicious/reel/C7F5upHxHcO/
+servings: 4
+time:
+  prep_minutes: 15
+  cook_minutes: 50
+  resting_minutes: 15
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Beef short ribs
+    quantity: 900
+    unit: g
+    estimated: false
+  - item: Water
+    quantity: 300
+    unit: ml
+    estimated: false
+  - item: Soy sauce
+    quantity: 120
+    unit: g
+    estimated: false
+  - item: Sugar
+    quantity: 24
+    unit: g
+    estimated: false
+  - item: Gochugaru
+    quantity: 14
+    unit: g
+    estimated: false
+  - item: Black pepper
+    quantity: 0.5
+    unit: tsp
+    estimated: false
+  - item: Ginger
+    quantity: 25
+    unit: g
+    estimated: false
+  - item: Garlic
+    quantity: 10
+    unit: clove
+    estimated: false
+  - item: Apple
+    quantity: 25
+    unit: g
+    estimated: false
+    optional: true
+  - item: Yellow onion
+    quantity: 1
+    unit: null
+    estimated: false
+  - item: Carrots
+    quantity: 2
+    unit: null
+  - item: Potatoes
+    quantity: 2
+    unit: null
+  - item: Daikon
+    quantity: 150
+    unit: g
+image: images/cover.jpg
+cover_timestamp: 1.986
+image_alt: Braised short ribs with chunky root vegetables
+steps:
+  - title: Blend the aromatics
+    instruction: Blend or finely mince peeled ginger, garlic and optional cored apple. Put ribs
+      in the Instant Pot with water, soy, sugar, gochugaru and pepper.
+    image: images/step-1.jpg
+    image_alt: Garlic and ginger in a blender cup
+    video_timestamp: 25.824
+  - title: Pressure cook
+    instruction: Stir in blended aromatics and sliced onion. Seal and run Meat/Stew for 30 minutes.
+      Allow pressure to release naturally.
+    image: images/step-2.jpg
+    image_alt: Short ribs coated in red seasoning
+    video_timestamp: 41.716
+    duration_minutes: 30
+  - title: Cook vegetables separately
+    instruction: While the ribs cook, cut carrots, potatoes and daikon into chunks. Put them in
+      a microwave-safe bowl, cover loosely with a plate and microwave for about 5 minutes until
+      just tender. Cooking them separately keeps them from falling apart.
+    image: images/step-3.jpg
+    image_alt: Covered vegetable bowl inside microwave
+    video_timestamp: 49.662
+    duration_minutes: 5
+  - title: Reduce together
+    instruction: Once the pressure has released, add the steamed vegetables to the ribs. Use Sauté
+      for about 5 minutes or until the sauce thickens to your liking.
+    image: images/step-4.jpg
+    image_alt: Cook stirring ribs in the pressure cooker
+    video_timestamp: 61.581
+    duration_minutes: 5
+notes:
+  - The card lists both 1½ cups and 300 ml water. This version follows the metric amount.
+description: Pressure-braised beef ribs meet separately cooked vegetables in a reduced chilli
+  and soy sauce.
+detailed_description: |-
+  For 4 servings, allow 15 minutes for prep, 50 minutes for cooking and 15 minutes for resting or soaking. The yield and timing are estimates.
+
+  Gather 900 g beef short ribs, 300 ml water, 120 g soy sauce, 24 g sugar, 14 g gochugaru, ½ tsp black pepper, 25 g ginger, 10 cloves garlic, 25 g apple (optional), 1 yellow onion, about 2 carrots, about 2 potatoes and about 150 g daikon.
+
+  Blend or finely mince peeled ginger, garlic and optional cored apple. Put ribs in the Instant Pot with water, soy, sugar, gochugaru and pepper.
+
+  Stir in blended aromatics and sliced onion. Seal and run Meat/Stew for 30 minutes. Allow pressure to release naturally.
+
+  While the ribs cook, cut carrots, potatoes and daikon into chunks. Put them in a microwave-safe bowl, cover loosely with a plate and microwave for about 5 minutes until just tender. Cooking them separately keeps them from falling apart.
+
+  Once the pressure has released, add the steamed vegetables to the ribs. Use Sauté for about 5 minutes or until the sauce thickens to your liking.
+
+  The card lists both 1½ cups and 300 ml water. This version follows the metric amount.

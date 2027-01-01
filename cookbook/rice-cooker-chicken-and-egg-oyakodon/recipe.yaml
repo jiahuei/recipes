@@ -1,0 +1,100 @@
+id: rice-cooker-chicken-and-egg-oyakodon
+title: Rice Cooker Chicken and Egg Oyakodon
+native_title: 親子丼
+romanized_title: Oyakodon
+cuisine: Japanese
+tags:
+  - rice
+  - chicken
+  - rice-cooker
+  - chicken-thighs
+  - scallion
+  - spring-onion
+  - eggs
+  - dashi
+source:
+  author: kyriethefoodie
+  video: 283 - Japanese Chicken and Egg Oyakodon - @kyriethefoodie.mp4
+  url: https://www.instagram.com/kyriethefoodie/reel/C6bX2xtuMmX/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: null
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Rice
+    quantity: 1
+    unit: cup
+  - item: Water
+    quantity: 1
+    unit: cup
+  - item: Onion
+    quantity: 1
+    unit: null
+  - item: Boneless chicken thighs
+    quantity: 200
+    unit: g
+  - item: Soy sauce
+    quantity: 2
+    unit: tbsp
+  - item: Mirin
+    quantity: 1
+    unit: tbsp
+  - item: Dashi granules
+    quantity: 1
+    unit: tsp
+  - item: Eggs
+    quantity: 2
+    unit: null
+  - item: Scallion
+    quantity: 1
+    unit: null
+cook_label: 1 cycle
+image: images/cover.jpg
+cover_timestamp: 6.737
+image_alt: Chicken and egg rice with scallions
+steps:
+  - title: Season the topping
+    instruction: Slice onion and dice chicken. Mix with soy, mirin and dashi granules.
+    image: images/step-1.jpg
+    image_alt: Seasoning sprinkled over onion and chicken
+    video_timestamp: 20.213
+  - title: Cook the rice
+    instruction: Put rinsed drained rice and water into a rice cooker. Layer chicken and onion
+      on top. Cook on a regular cycle until tender and chicken cooked through.
+    image: images/step-2.jpg
+    image_alt: Chicken added to rinsed rice
+    video_timestamp: 24.062
+  - title: Set the eggs
+    instruction: As soon as the cycle ends, open the cooker and quickly pour beaten eggs over
+      the hot rice. Close and continue heating until just set. Scoop into bowls and add sliced
+      scallion.
+    image: images/step-3.jpg
+    image_alt: Beaten egg poured into the cooker
+    video_timestamp: 29.838
+notes:
+  - Cooking time depends on the rice cooker. Use its regular cycle unless the method specifies
+    another setting.
+  - The cook adapts the traditional chicken and egg bowl for a rice cooker. The soy, mirin and
+    dashi mixture is a suggested seasoning.
+description: A rice cooker steams seasoned chicken and onions over rice, then sets a soft layer
+  of egg.
+detailed_description: |-
+  For 2 servings, allow 10 minutes for prep and one rice cooker cycle. The yield and timing are estimates.
+
+  Gather about 1 cup rice, about 1 cup water, about 1 onion, about 200 g boneless chicken thighs, about 2 tbsp soy sauce, about 1 tbsp mirin, about 1 tsp dashi granules, about 2 eggs and about 1 scallion.
+
+  Slice onion and dice chicken. Mix with soy, mirin and dashi granules.
+
+  Put rinsed drained rice and water into a rice cooker. Layer chicken and onion on top. Cook on a regular cycle until tender and chicken cooked through.
+
+  As soon as the cycle ends, open the cooker and quickly pour beaten eggs over the hot rice. Close and continue heating until just set. Scoop into bowls and add sliced scallion.
+
+  Cooking time depends on the rice cooker. Use its regular cycle unless the method specifies another setting.
+
+  The cook adapts the traditional chicken and egg bowl for a rice cooker. The soy, mirin and dashi mixture is a suggested seasoning.

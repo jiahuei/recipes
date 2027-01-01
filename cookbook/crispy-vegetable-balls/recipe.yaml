@@ -1,0 +1,91 @@
+id: crispy-vegetable-balls
+title: Crispy Vegetable Balls
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - carrot
+  - potato
+  - fried
+  - eggs
+source:
+  author: tiffy.cooks
+  video: 341 - Crispy Vegetable Balls - @tiffy.cooks.mp4
+  url: https://www.instagram.com/tiffy.cooks/reel/CwQJFxUtC_e/
+servings: 4
+time:
+  prep_minutes: 15
+  cook_minutes: 18
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Carrot
+    quantity: 1
+    unit: null
+  - item: Zucchini
+    quantity: 2
+    unit: null
+  - item: Potatoes
+    quantity: 2
+    unit: null
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Pepper
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Cornstarch
+    quantity: 80
+    unit: g
+  - item: Oil
+    quantity: null
+    unit: null
+    notes: For frying
+  - item: Garlic powder
+    quantity: 1
+    unit: tsp
+  - item: Egg
+    quantity: 1
+    unit: null
+    estimated: false
+image: images/cover.jpg
+cover_timestamp: 23.351
+image_alt: Golden vegetable fritters draining in skimmer
+steps:
+  - title: Squeeze
+    instruction: Grate vegetables, then firmly squeeze out as much moisture as possible in handfuls.
+    image: images/step-1.jpg
+    image_alt: Grated vegetables squeezed over bowl
+    video_timestamp: 12.078
+  - title: Shape
+    instruction: Season with salt, pepper and garlic powder. Mix in cornstarch and the egg until
+      the shreds hold together, then form small balls.
+    image: images/step-2.jpg
+    image_alt: Vegetable shreds rolled into balls
+    video_timestamp: 18.52
+  - title: Fry
+    instruction: Lower into deep oil over medium heat in batches. Fry 8–9 minutes until crisp,
+      deeply browned and tender inside. Drain well.
+    image: images/step-3.jpg
+    image_alt: Fritters bubbling in oil
+    video_timestamp: 21.741
+notes:
+  - Amounts marked “about” are estimates.
+description: Squeeze grated zucchini, carrot and potato dry so the little fritters turn crisp
+  in hot oil.
+detailed_description: |-
+  For 4 servings, allow 15 minutes for prep and 18 minutes for cooking. The yield and timing are estimates.
+
+  Gather about 1 carrot, about 2 zucchini, about 2 potatoes, salt (To taste), pepper (To taste), about 80 g cornstarch, oil (For frying), about 1 tsp garlic powder and 1 egg.
+
+  Grate vegetables, then firmly squeeze out as much moisture as possible in handfuls.
+
+  Season with salt, pepper and garlic powder. Mix in cornstarch and the egg until the shreds hold together, then form small balls.
+
+  Lower into deep oil over medium heat in batches. Fry 8–9 minutes until crisp, deeply browned and tender inside. Drain well.

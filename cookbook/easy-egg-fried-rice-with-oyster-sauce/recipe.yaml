@@ -1,0 +1,76 @@
+id: easy-egg-fried-rice-with-oyster-sauce
+title: Easy Egg Fried Rice with Oyster Sauce
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - rice
+  - fried
+  - fried-rice
+  - scallion
+  - spring-onion
+  - eggs
+source:
+  author: __cookim_
+  video: 309 - Easy Egg Fried Rice with Oyster Sauce - @__cookim_.mp4
+  url: https://www.instagram.com/__cookim_/reel/C3QGXXoyGqB/
+servings: 1
+time:
+  prep_minutes: 5
+  cook_minutes: 6
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Cold cooked rice
+    quantity: 1
+    unit: cup
+  - item: Eggs
+    quantity: 3
+    unit: null
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+  - item: Oil
+    quantity: 1
+    unit: tbsp
+  - item: Scallion
+    quantity: 1
+    unit: null
+image: images/cover.jpg
+cover_timestamp: 29.375
+image_alt: Golden fried rice crowned with egg
+steps:
+  - title: Mix
+    instruction: Separate rice grains and mix thoroughly with two eggs, oyster sauce and half
+      the oil.
+    image: images/step-1.jpg
+    image_alt: Egg cracked over white rice
+    video_timestamp: 8.225
+  - title: Fry
+    instruction: Stir-fry over medium-high heat until eggs set and grains are separate and steaming.
+      Stir through chopped scallion.
+    image: images/step-2.jpg
+    image_alt: Rice separating in a skillet
+    video_timestamp: 17.625
+  - title: Top
+    instruction: Fry remaining egg in the rest of the oil until set and slide onto rice.
+    image: images/step-3.jpg
+    image_alt: Egg frying in a wok
+    video_timestamp: 27.025
+notes:
+  - The ingredient amounts are estimates based on the sampled frames.
+description: Mixing egg into cold rice before frying gives each grain a golden coating.
+detailed_description: |-
+  For one serving, allow 5 minutes to prepare and 6 minutes to cook. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 1 cup cold cooked rice, 3 eggs, 1 tbsp oyster sauce, 1 tbsp oil and 1 scallion.
+
+  Separate rice grains and mix thoroughly with two eggs, oyster sauce and half the oil.
+
+  Stir-fry over medium-high heat until eggs set and grains are separate and steaming. Stir through chopped scallion.
+
+  Fry remaining egg in the rest of the oil until set and slide onto rice.

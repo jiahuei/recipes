@@ -1,0 +1,103 @@
+id: crispy-popcorn-tofu
+title: Crispy Popcorn Tofu
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - tofu
+  - tauhu
+  - eggs
+source:
+  author: tiffy.cooks
+  video: 323 - Crispy Popcorn Tofu - @tiffy.cooks.mp4
+  url: https://www.instagram.com/tiffy.cooks/reel/C0wor5uxA_y/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 15
+  resting_minutes: 20
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Firm tofu
+    quantity: 400
+    unit: g
+  - item: Salt
+    quantity: 1
+    unit: tsp
+  - item: Soy sauce
+    quantity: 1
+    unit: tbsp
+  - item: Garlic
+    quantity: 2
+    unit: clove
+  - item: Tapioca starch
+    quantity: 60
+    unit: g
+  - item: Oil
+    quantity: null
+    unit: null
+    notes: For frying
+  - item: Five-spice powder
+    quantity: 0.5
+    unit: tsp
+  - item: Egg
+    quantity: 1
+    unit: null
+  - item: Cornstarch
+    quantity: 1
+    unit: tbsp
+  - item: Thai basil leaves
+    quantity: 15
+    unit: null
+image: images/cover.jpg
+cover_timestamp: 33.066
+image_alt: Golden tofu cubes with crisp basil
+steps:
+  - title: Soak
+    instruction: Cut tofu into bite-size cubes. Dissolve salt in enough water to cover them, soak
+      for 20 minutes, then drain and pat dry.
+    image: images/step-1.jpg
+    image_alt: Tofu cubes submerged in water
+    video_timestamp: 9.6
+    duration_minutes: 20
+  - title: Coat
+    instruction: Toss gently with soy, five-spice, minced garlic, beaten egg and cornstarch. Coat
+      each piece in tapioca starch.
+    image: images/step-2.jpg
+    image_alt: Tofu dusted with white starch
+    video_timestamp: 20.266
+  - title: Fry
+    instruction: Deep-fry in batches over medium-high heat for 8–10 minutes until crisp and golden.
+      Lift out and drain.
+    image: images/step-3.jpg
+    image_alt: First batch draining on a skimmer
+    video_timestamp: 24.533
+    duration_minutes: 10
+  - title: Crisp again
+    instruction: Raise heat to high. Carefully add thoroughly dried Thai basil, watching for splatter.
+      Return the tofu to the oil for 30 seconds and drain with the basil.
+    image: images/step-4.jpg
+    image_alt: Basil and crispy tofu lifted together
+    video_timestamp: 30.933
+    duration_minutes: 0.5
+notes:
+  - The cook credits the salt water soak with making the crust extra crisp.
+description: A second dip in hot oil crisps the tapioca crust on tofu cubes with fragrant basil.
+detailed_description: |-
+  For 2 servings, allow 10 minutes for prep, 15 minutes for cooking and 20 minutes for resting or soaking. The yield and timing are estimates.
+
+  Gather about 400 g firm tofu, about 1 tsp salt, about 1 tbsp soy sauce, about 2 cloves garlic, about 60 g tapioca starch, oil (For frying), about ½ tsp five-spice powder, about 1 egg, about 1 tbsp cornstarch and about 15 Thai basil leaves.
+
+  Cut tofu into bite-size cubes. Dissolve salt in enough water to cover them, soak for 20 minutes, then drain and pat dry.
+
+  Toss gently with soy, five-spice, minced garlic, beaten egg and cornstarch. Coat each piece in tapioca starch.
+
+  Deep-fry in batches over medium-high heat for 8–10 minutes until crisp and golden. Lift out and drain.
+
+  Raise heat to high. Carefully add thoroughly dried Thai basil, watching for splatter. Return the tofu to the oil for 30 seconds and drain with the basil.
+
+  The cook credits the salt water soak with making the crust extra crisp.

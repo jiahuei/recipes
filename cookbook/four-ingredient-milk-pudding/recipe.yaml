@@ -1,0 +1,74 @@
+id: four-ingredient-milk-pudding
+title: Four-Ingredient Milk Pudding
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - dessert
+source:
+  author: tiffy.cooks
+  video: 266 - Four-Ingredient Milk Pudding - @tiffy.cooks.mp4
+  url: https://www.instagram.com/tiffy.cooks/reel/C-LTFMjPm5-/
+servings: 4
+time:
+  prep_minutes: 10
+  cook_minutes: 10
+  resting_minutes: 120
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Milk
+    quantity: 500
+    unit: ml
+  - item: Sugar
+    quantity: 40
+    unit: g
+  - item: Cornstarch
+    quantity: 60
+    unit: g
+  - item: Coconut
+    quantity: 60
+    unit: g
+    preparation: Shredded
+image: images/cover.jpg
+cover_timestamp: 0.984
+image_alt: White coconut-coated pudding cubes
+steps:
+  - title: Make a slurry
+    instruction: Put half the milk and the sugar into a saucepan. Stir remaining cold milk with
+      cornstarch until smooth.
+    image: images/step-1.jpg
+    image_alt: Spoon above a jug of milk
+    video_timestamp: 8.859
+  - title: Thicken the milk
+    instruction: Heat sweetened milk over medium heat. Pour in slurry and stir constantly until
+      thick and bubbling.
+    image: images/step-2.jpg
+    image_alt: Spatula stirring thickened milk
+    video_timestamp: 16.734
+  - title: Chill and coat
+    instruction: Pour into a shallow dish. Refrigerate until cold and firm. Cut into small cubes
+      and roll in shredded coconut.
+    image: images/step-3.jpg
+    image_alt: Gloved hand coating cubes in coconut
+    video_timestamp: 28.547
+notes:
+  - The cook recommends dairy milk for a creamy texture and suggests lactose-free dairy milk as
+    an alternative.
+description: Four ingredients make chilled milk pudding cubes with a snowy coating of shredded
+  coconut.
+detailed_description: |-
+  For 4 servings, allow 10 minutes for prep, 10 minutes for cooking and 120 minutes for resting or soaking. The yield and timing are estimates.
+
+  Gather about 500 ml milk, about 40 g sugar, about 60 g cornstarch and about 60 g coconut (Shredded).
+
+  Put half the milk and the sugar into a saucepan. Stir remaining cold milk with cornstarch until smooth.
+
+  Heat sweetened milk over medium heat. Pour in slurry and stir constantly until thick and bubbling.
+
+  Pour into a shallow dish. Refrigerate until cold and firm. Cut into small cubes and roll in shredded coconut.
+
+  The cook recommends dairy milk for a creamy texture and suggests lactose-free dairy milk as an alternative.

@@ -1,0 +1,87 @@
+id: mayak-eggs-korean-marinated-eggs
+title: Mayak Eggs - Korean Marinated Eggs
+native_title: null
+romanized_title: null
+cuisine: Korean
+tags:
+  - eggs
+  - marinated
+  - scallion
+  - spring-onion
+  - chilli
+  - chili
+  - rice
+source:
+  author: __cookim_
+  video: 232 - Mayak Eggs - Korean Marinated Eggs - @__cookim_.mp4
+  url: https://www.instagram.com/__cookim_/reel/C_3NpP6yFw9/
+servings: 4
+time:
+  prep_minutes: 10
+  cook_minutes: 6
+  resting_minutes: 0
+  marinating_minutes: 1440
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Eggs
+    quantity: 4
+    unit: null
+  - item: Onion
+    quantity: 0.5
+    unit: null
+  - item: Scallions
+    quantity: 2
+    unit: null
+  - item: Hot chilli
+    quantity: 1
+    unit: null
+  - item: Sugar
+    quantity: 2
+    unit: tbsp
+  - item: Soy sauce
+    quantity: 100
+    unit: ml
+  - item: Water
+    quantity: 100
+    unit: ml
+  - item: Cooked rice
+    quantity: 600
+    unit: g
+image: images/cover.jpg
+cover_timestamp: 24.557
+image_alt: Glossy soy egg on rice and scallions
+steps:
+  - title: Boil the eggs
+    instruction: Lower eggs into boiling water for 6 minutes. Chill in ice water and peel.
+    image: images/step-1.jpg
+    image_alt: Timer counting down from six minutes
+    video_timestamp: 8.841
+    duration_minutes: 6
+  - title: Make the marinade
+    instruction: Finely chop onion, scallions and chilli. Reserve some scallions for serving.
+      Stir the rest with sugar, soy and water.
+    image: images/step-2.jpg
+    image_alt: Chopped onions in dark soy marinade
+    video_timestamp: 12.77
+  - title: Soak overnight
+    instruction: Submerge eggs in marinade and refrigerate for a day. Serve on rice with reserved
+      scallions.
+    image: images/step-3.jpg
+    image_alt: Eggs submerged in the marinade
+    video_timestamp: 20.628
+notes:
+  - Allow another 24 hours for marinating.
+description: A day in sweet soy marinade seasons soft-boiled eggs for serving over rice.
+detailed_description: |-
+  For about 4 servings, allow 10 minutes to prepare, 6 minutes to cook and 24 hours for marinating. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 4 eggs, ½ onion, 2 scallions, 1 hot chilli, 2 tbsp sugar, 100 ml soy sauce, 100 ml water and 600 g cooked rice.
+
+  Lower eggs into boiling water for 6 minutes. Chill in ice water and peel.
+
+  Finely chop onion, scallions and chilli. Reserve some scallions for serving. Stir the rest with sugar, soy and water.
+
+  Submerge eggs in marinade and refrigerate for a day. Serve on rice with reserved scallions.

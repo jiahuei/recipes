@@ -1,0 +1,74 @@
+id: easy-peel-steamed-eggs
+title: Easy-Peel Steamed Eggs
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - eggs
+  - steamed
+  - breakfast
+source:
+  author: amateurfoodalchemist
+  video: 156 - Easy-Peel Hard-Boiled and Steamed Eggs - @amateurfoodalchemist.mp4
+  url: https://www.instagram.com/amateurfoodalchemist/reel/DZH5n1ApXsn/
+servings: 3
+time:
+  prep_minutes: 2
+  cook_minutes: 12
+  resting_minutes: 5
+  marinating_minutes: 0
+estimated:
+  quantities: false
+  servings: true
+  time: true
+ingredients:
+  - item: Large eggs
+    quantity: 3
+    unit: null
+    estimated: false
+  - item: Water
+    quantity: 1
+    unit: cup
+    estimated: false
+  - item: Ice water
+    quantity: null
+    unit: null
+image: images/cover.jpg
+image_alt: Three halved eggs with increasingly firm yolks.
+cover_timestamp: 70.1
+steps:
+  - title: Prepare the eggs
+    instruction: Take 3 large eggs straight from the refrigerator. If following the cook’s peeling
+      trick, tap the wide end of each gently with a spoon, keeping the shell intact. Put the eggs
+      in a shallow saucepan with 1 cup of water.
+    image: images/step-1.jpg
+    image_alt: A spoon tapping the wide end of a brown egg.
+    video_timestamp: 32
+  - title: Steam under a lid
+    instruction: Cover the pan and heat on high. Once the water steams steadily, maintain a steady
+      boil. Lift the eggs out with a slotted spoon after 6 minutes for soft yolks, 8 minutes for
+      medium or 12 minutes for firm. Replace the lid between eggs.
+    image: images/step-2.jpg
+    image_alt: Steam condensing on the lid over the eggs.
+    video_timestamp: 50
+  - title: Chill and peel
+    instruction: Transfer each egg directly into ice water. Once cool enough to handle, crack
+      the shell and peel from the wide end. Halve and serve.
+    image: images/step-3.jpg
+    image_alt: Fingers peeling the shell from a chilled egg.
+    video_timestamp: 61
+notes:
+  - The cook gives the three times without specifying when to start the clock. This version counts
+    from steady steam. Adjust for your pan and heat source.
+description: Use a shallow pan and a cup of water to cook three eggs with soft, jammy or firm
+  yolks in one batch.
+detailed_description: |-
+  For three servings, allow about 2 minutes to prepare the eggs, up to 12 minutes to steam and about 5 minutes to cool them.
+
+  Take 3 large eggs straight from the refrigerator. If following the cook’s peeling trick, tap the wide end of each gently with a spoon, keeping the shell intact. Put the eggs in a shallow saucepan with 1 cup of water.
+
+  Cover the pan and heat on high. Once the water steams steadily, maintain a steady boil. Lift the eggs out with a slotted spoon after 6 minutes for soft yolks, 8 minutes for medium or 12 minutes for firm. Replace the lid between eggs.
+
+  Transfer each egg directly into ice water. Once cool enough to handle, crack the shell and peel from the wide end. Halve and serve.
+
+  The cook gives the three times without specifying when to start the clock. This version counts from steady steam. Adjust for your pan and heat source.

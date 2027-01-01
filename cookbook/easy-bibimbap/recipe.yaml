@@ -1,0 +1,98 @@
+id: easy-bibimbap
+title: Easy Bibimbap
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - rice
+  - mushrooms
+  - shiitake
+  - taugeh
+  - kimchi
+  - eggs
+  - gochujang
+source:
+  author: __cookim_
+  video: 287 - Easy Bibimbap - @__cookim_.mp4
+  url: https://www.instagram.com/__cookim_/reel/C8wyQ26ScDx/
+servings: 1
+time:
+  prep_minutes: 10
+  cook_minutes: 8
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Carrot
+    quantity: 1
+    unit: null
+  - item: Zucchini
+    quantity: 0.5
+    unit: null
+  - item: Shiitake mushrooms
+    quantity: 3
+    unit: null
+  - item: Bean sprouts
+    quantity: 50
+    unit: g
+  - item: Spinach
+    quantity: 50
+    unit: g
+  - item: Cooked rice
+    quantity: 1
+    unit: cup
+  - item: Kimchi
+    quantity: 2
+    unit: tbsp
+  - item: Gochujang
+    quantity: 1
+    unit: tbsp
+  - item: Sesame oil
+    quantity: 1
+    unit: tsp
+  - item: Egg
+    quantity: 1
+    unit: null
+  - item: Oil
+    quantity: 1
+    unit: tsp
+image: images/cover.jpg
+cover_timestamp: 23.527
+image_alt: Fried egg over mushrooms and rice
+steps:
+  - title: Steam the toppings
+    instruction: Shred carrot and slice zucchini and mushrooms. Steam with sprouts for 5 minutes
+      until just tender, adding spinach at the end.
+    image: images/step-1.jpg
+    image_alt: Vegetable strips in separate steamer piles
+    video_timestamp: 7.16
+    duration_minutes: 5
+  - title: Arrange the bowl
+    instruction: Place vegetables and kimchi separately around hot rice. Stir the chilli paste
+      with sesame oil.
+    image: images/step-2.jpg
+    image_alt: Carrots and kimchi beside rice
+    video_timestamp: 13.298
+  - title: Break the yolk
+    instruction: Fry the egg in oil over medium heat until set. Slide onto the rice and mix thoroughly
+      with sauce.
+    image: images/step-3.jpg
+    image_alt: Yolk mixing into the rice
+    video_timestamp: 25.573
+notes:
+  - The ingredient amounts are estimates based on the sampled frames.
+description: Steam the vegetables together, then arrange them around rice with kimchi, a fried
+  egg and sesame chilli paste.
+detailed_description: |-
+  For one serving, allow 10 minutes to prepare and 8 minutes to cook. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 1 carrot, ½ zucchini, 3 shiitake mushrooms, 50 g bean sprouts, 50 g spinach, 1 cup cooked rice, 2 tbsp kimchi, 1 tbsp gochujang, 1 tsp sesame oil, 1 egg and 1 tsp oil.
+
+  Shred carrot and slice zucchini and mushrooms. Steam with sprouts for 5 minutes until just tender, adding spinach at the end.
+
+  Place vegetables and kimchi separately around hot rice. Stir the chilli paste with sesame oil.
+
+  Fry the egg in oil over medium heat until set. Slide onto the rice and mix thoroughly with sauce.

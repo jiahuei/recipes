@@ -1,0 +1,73 @@
+id: homemade-milky-chicken-stock
+title: Homemade Milky Chicken Stock
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - chicken
+  - soup
+source:
+  author: carrieathomee
+  video: 230 - Homemade Milky Chicken Stock - @carrieathomee.mp4
+  url: https://www.instagram.com/carrieathomee/reel/DABQYMiyKno/
+servings: 6
+time:
+  prep_minutes: 10
+  cook_minutes: 130
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Chicken necks
+    quantity: 1500
+    unit: g
+  - item: Onions
+    quantity: 2
+    unit: null
+  - item: Ginger
+    quantity: 30
+    unit: g
+  - item: Water
+    quantity: 2500
+    unit: ml
+  - item: Rice wine
+    quantity: 3
+    unit: tbsp
+image: images/cover.jpg
+cover_timestamp: 4.897
+image_alt: Wooden ladle filled with milky stock
+steps:
+  - title: Blanch the necks
+    instruction: Start in cold water over low heat. Bring to a simmer, skim off foam and drain.
+      Rinse off residue.
+    image: images/step-1.jpg
+    image_alt: Foam collecting around chicken necks
+    video_timestamp: 14.691
+  - title: Build the stock
+    instruction: Return necks to a clean stockpot with quartered onions, sliced ginger, fresh
+      measured water and wine.
+    image: images/step-2.jpg
+    image_alt: Water poured over onions and chicken
+    video_timestamp: 31.013
+  - title: Boil and strain
+    instruction: Maintain a lively boil for about 2 hours until milky, topping up as needed. Strain
+      and use as a soup base.
+    image: images/step-3.jpg
+    image_alt: Pale broth surrounding cooked bones
+    video_timestamp: 44.072
+notes:
+  - The ingredient amounts are estimates based on the sampled frames.
+description: A lively boil turns chicken necks, onion and ginger into a cloudy stock for soups.
+detailed_description: |-
+  For about 6 servings, allow 10 minutes to prepare and 2 hours 10 minutes to cook. The yield and timing are estimates. Amounts are approximate unless specified by the cook.
+
+  Gather 1500 g chicken necks, 2 onions, 30 g ginger, 2500 ml water and 3 tbsp rice wine.
+
+  Start in cold water over low heat. Bring to a simmer, skim off foam and drain. Rinse off residue.
+
+  Return necks to a clean stockpot with quartered onions, sliced ginger, fresh measured water and wine.
+
+  Maintain a lively boil for about 2 hours until milky, topping up as needed. Strain and use as a soup base.
