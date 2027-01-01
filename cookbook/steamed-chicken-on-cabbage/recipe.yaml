@@ -1,0 +1,127 @@
+id: steamed-chicken-on-cabbage
+title: Steamed Chicken on Cabbage
+native_title: 包菜蒸鸡腿
+romanized_title: null
+description: The cabbage catches the ginger and soy juices as the chicken steams. Allow 20 minutes
+  for the marinade.
+detailed_description: |-
+  For about three servings, set aside 15 minutes for prep, 20 minutes to marinate and
+  12–15 minutes to steam. The marinating and steaming times and the measured sauces, oil
+  and starch come from the captions. The yield, prep time and other amounts are
+  estimates.
+
+  Chop 450 g boneless chicken thighs into small pieces. Mix in a bowl with 1 tablespoon
+  shredded ginger, 1 tablespoon oyster sauce, 1½ tablespoons light soy sauce, 1 teaspoon
+  sesame oil, white pepper and chicken stock powder to taste, 1 tablespoon starch and a
+  dash of dark soy sauce. Refrigerate for 20 minutes.
+
+  Tear half a green cabbage into small pieces and line a rimmed heatproof dish that fits
+  inside a steamer. Spread the chicken and marinade evenly over the leaves so the
+  cabbage catches the juices. Scatter 1 tablespoon goji berries over the top.
+
+  Bring the steamer water to a boil, set the dish inside and cover. Steam over high heat
+  for 12–15 minutes, checking that the chicken reaches 74°C. Serve hot, spooning the
+  juices over the softened cabbage.
+
+cuisine: Chinese
+tags:
+  - chicken
+  - chicken-thighs
+  - cabbage
+  - goji-berries
+  - wolfberries
+  - steamed
+
+source:
+  author: egilee33
+  video: ScreenRecording_08-11-2026 17-03-11_1.MP4
+  url: null
+
+servings: 3
+time:
+  prep_minutes: 15
+  cook_minutes: 15
+  resting_minutes: 0
+  marinating_minutes: 20
+
+image: images/cover.jpg
+cover_timestamp: 4
+
+ingredients:
+  - item: Boneless chicken thighs
+    quantity: 450
+    unit: g
+    preparation: Chopped
+  - item: Green cabbage
+    quantity: 0.5
+    unit: null
+    preparation: Torn into small pieces
+  - item: Ginger
+    quantity: 1
+    unit: tbsp
+    preparation: Shredded
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+    estimated: false
+  - item: Light soy sauce
+    quantity: 1.5
+    unit: tbsp
+    estimated: false
+  - item: Sesame oil
+    quantity: 1
+    unit: tsp
+    estimated: false
+  - item: White pepper
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Chicken stock powder
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Starch
+    quantity: 1
+    unit: tbsp
+    estimated: false
+  - item: Dark soy sauce
+    quantity: 1
+    unit: dash
+  - item: Goji berries
+    quantity: 1
+    unit: tbsp
+
+steps:
+  - title: Marinate the chicken
+    instruction: Mix chicken with ginger, oyster sauce, light soy, sesame oil, pepper, stock powder,
+      starch and a dash of dark soy. Refrigerate for 20 minutes.
+    duration_minutes: 20
+    image: images/step-1.jpg
+    video_timestamp: 13
+  - title: Line the plate
+    instruction: Spread torn cabbage in a rimmed heatproof dish that fits in the steamer.
+    image: images/step-2.jpg
+    video_timestamp: 20
+  - title: Top with chicken
+    instruction: Distribute chicken and marinade evenly over the leaves. Scatter the goji berries
+      on top.
+    image: images/step-3.jpg
+    video_timestamp: 25
+  - title: Steam over high heat
+    instruction: Set the dish over boiling water. Cover and steam for 12–15 minutes, until the chicken
+      reaches 74°C. Spoon the juices over the cabbage.
+    duration_minutes: 15
+    image: images/step-4.jpg
+    video_timestamp: 34
+
+notes:
+  - The captions give a 20-minute marinade and 12–15 minutes of steaming over high heat. They also
+    specify the amounts of oyster sauce, light soy sauce, sesame oil and starch.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

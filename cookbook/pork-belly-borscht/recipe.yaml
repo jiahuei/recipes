@@ -1,0 +1,127 @@
+id: pork-belly-borscht
+title: Pork Belly Borscht
+native_title: 家常版罗宋汤
+romanized_title: Jiachang Ban Luo Song Tang
+description: This homestyle Luo Song Tang starts with seared pork belly and finishes with macaroni
+  and cabbage in a tomato broth.
+detailed_description: |-
+  This homestyle Luo Song Tang makes about four servings. Plan on roughly 15 minutes of
+  prep and 50 minutes on the stove. Quantities, yield and total times are estimates. The
+  last 10 minutes of simmering are shown in the clip.
+
+  Cube 300 g pork belly. Dice 1 onion, 2 potatoes and 1 carrot, chop 4 tomatoes and cut
+  a quarter of a cabbage into small pieces. Heat a drizzle of cooking oil in a heavy pot
+  over medium-high heat. Sear the pork on both sides until golden, then lift it out,
+  leaving the fat in the pot.
+
+  Sauté the onion in the fat over medium heat until fragrant. Add the tomatoes, 1
+  tablespoon tomato paste, salt and black pepper. Stir until the tomatoes release their
+  juices, then add the potatoes, carrot and pork.
+
+  Pour in enough water to just cover the ingredients, bring to a simmer and cover. Cook
+  gently for 30 minutes. Stir in ½ cup elbow macaroni and the cabbage for the final 10
+  minutes so the pasta keeps its shape. Stir occasionally until the macaroni and
+  vegetables are tender. Ladle the soup into bowls with some pork in each serving.
+
+cuisine: Chinese
+tags:
+  - soup
+  - pork
+  - pork-belly
+  - tomato
+  - cabbage
+  - pasta
+
+source:
+  author: 8FoodLab
+  video: ScreenRecording_08-09-2026 00-35-03_1.MP4
+  url: null
+
+servings: 4
+time:
+  prep_minutes: 15
+  cook_minutes: 50
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 4
+
+ingredients:
+  - item: Cooking oil
+    quantity: null
+    unit: null
+    notes: A drizzle for searing
+  - item: Pork belly
+    quantity: 300
+    unit: g
+    preparation: Cubed
+  - item: Onion
+    quantity: 1
+    unit: null
+    preparation: Diced
+  - item: Tomato
+    quantity: 4
+    unit: null
+    preparation: Chopped
+  - item: Tomato paste
+    quantity: 1
+    unit: tbsp
+  - item: Salt
+    quantity: null
+    unit: null
+  - item: Black pepper
+    quantity: null
+    unit: null
+  - item: Potato
+    quantity: 2
+    unit: null
+    preparation: Diced
+  - item: Carrot
+    quantity: 1
+    unit: null
+    preparation: Diced
+  - item: Water
+    quantity: null
+    unit: null
+    notes: Enough to just cover the ingredients
+  - item: Elbow macaroni
+    quantity: 0.5
+    unit: cup
+  - item: Cabbage
+    quantity: 0.25
+    unit: null
+    preparation: Chopped
+
+steps:
+  - title: Sear the pork
+    instruction: Heat a drizzle of oil in a heavy pot over medium-high heat. Brown the pork belly
+      on both sides. Set it aside, leaving the rendered fat in the pot.
+    image: images/step-1.jpg
+    video_timestamp: 6
+  - title: Cook the tomatoes
+    instruction: Sauté onion in the fat. Add tomatoes, tomato paste, salt and pepper and cook until
+      juicy.
+    image: images/step-2.jpg
+    video_timestamp: 8
+  - title: Braise the pork
+    instruction: Add potatoes, carrot and pork. Add enough water to keep everything just covered.
+      Simmer under a lid for 30 minutes.
+    duration_minutes: 30
+    image: images/step-3.jpg
+    video_timestamp: 10
+  - title: Finish the soup
+    instruction: Stir in macaroni and cabbage. Simmer about 10 minutes longer, stirring occasionally,
+      until pasta and vegetables are tender.
+    duration_minutes: 10
+    image: images/step-4.jpg
+    video_timestamp: 14
+
+notes:
+  - The clip begins with a drizzle of oil for searing. Add the macaroni and cabbage late in the
+    simmer.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true

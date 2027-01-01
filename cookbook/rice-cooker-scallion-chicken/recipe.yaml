@@ -1,0 +1,137 @@
+id: rice-cooker-scallion-chicken
+title: Rice Cooker Scallion Chicken
+native_title: 電飯煲無水蔥油雞
+romanized_title: null
+description: A whole chicken cooks on a bed of ginger and scallions in its own juices. Finish the
+  skin with soy sauce and hot scallion oil, then spoon the juices over rice.
+detailed_description: |-
+  Choose a small whole chicken that fits a rice cooker designed to cook meat without
+  added water. This version serves about four. Estimate 15 minutes of prep, then allow
+  at least 1 hour to marinate, one cooking cycle and a 30-minute covered rest. The
+  measured marinade amounts are estimates for the spoonfuls shown.
+
+  In a large bowl, rub the chicken inside and out with 1 teaspoon salt, a pinch of white
+  pepper and 1 tablespoon each of soy sauce, rice wine and oyster sauce. Cover and
+  refrigerate for at least 1 hour or overnight.
+
+  Slice a thumb of ginger. Shred a few scallions from 1 bunch for serving and cut the
+  rest into lengths. Line the cooker with the ginger and scallion lengths, sit the
+  chicken on them and pour in the marinade. The chicken supplies its own juices. Close
+  the lid and run the cook cycle without adding water.
+
+  Check that the thickest breast and inner thigh have reached 74°C and continue cooking
+  if necessary. Rest covered for 30 minutes. Transfer the chicken to a dish, drizzle
+  with 2 spoonfuls of soy sauce and the cooking juices, and top with shredded scallions.
+  Heat 1 tablespoon neutral oil in a small pan and spoon it over the scallions. Serve
+  with steamed rice and the remaining juices.
+
+cuisine: Chinese
+tags:
+  - chicken
+  - rice-cooker
+  - scallion
+  - spring-onion
+  - ginger
+
+source:
+  author: SHI
+  video: ScreenRecording_03-06-2026 08-28-19_1.mov
+  url: null
+
+servings: 4
+cook_label: 1 cycle
+time:
+  prep_minutes: 15
+  cook_minutes: null
+  resting_minutes: 30
+  marinating_minutes: 60
+
+image: images/cover.jpg
+cover_timestamp: 31
+
+ingredients:
+  - item: Whole chicken
+    quantity: 1
+    unit: null
+    estimated: false
+    notes: Small enough to fit the rice cooker
+  - item: Salt
+    quantity: 1
+    unit: tsp
+    group: Marinade
+  - item: White pepper
+    quantity: 1
+    unit: pinch
+    group: Marinade
+  - item: Soy sauce
+    quantity: 1
+    unit: tbsp
+    group: Marinade
+  - item: Rice wine
+    quantity: 1
+    unit: tbsp
+    group: Marinade
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+    group: Marinade
+  - item: Ginger
+    quantity: 1
+    unit: thumb
+    preparation: Sliced
+  - item: Scallion
+    quantity: 1
+    unit: bunch
+    preparation: A few shredded for garnish, the rest cut into lengths
+  - item: Soy sauce
+    quantity: 2
+    unit: spoonful
+    estimated: false
+    group: To finish
+  - item: Neutral oil
+    quantity: 1
+    unit: tbsp
+    preparation: Heated
+    group: To finish
+  - item: Steamed rice
+    quantity: null
+    unit: null
+    group: To serve
+
+steps:
+  - title: Marinate inside and out
+    instruction: Massage the salt, pepper, soy, rice wine and oyster sauce over the chicken and
+      inside the cavity. Cover and refrigerate for at least 1 hour or overnight.
+    duration_minutes: 60
+    image: images/step-1.jpg
+    video_timestamp: 7
+  - title: Line the cooker
+    instruction: Reserve shredded scallions for serving. Spread ginger and the remaining scallions
+      across the base of a rice cooker suitable for cooking meat without added water. Set the bird
+      on top and pour in its marinade.
+    image: images/step-2.jpg
+    video_timestamp: 19
+  - title: Cook and rest
+    instruction: Run the cook cycle. Check the thickest breast and inner thigh for 74°C and continue
+      cooking if needed. Rest covered for 30 minutes as shown.
+    image: images/step-3.jpg
+    video_timestamp: 26
+  - title: Dress the chicken
+    instruction: Drizzle the cooked bird with two spoonfuls of soy sauce and its hot juices. Top
+      with shredded scallions and spoon hot oil over them. Serve with rice.
+    image: images/step-4.jpg
+    video_timestamp: 37
+
+notes:
+  - The clip measures the marinade in spoonfuls. The teaspoon of salt and tablespoon measures for
+    the liquids are adaptations.
+  - Use a cooker suitable for this method. Allow at least an hour to marinate and 30 minutes to
+    rest after the cycle.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

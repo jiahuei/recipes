@@ -1,0 +1,115 @@
+id: spaghetti-aglio-e-olio
+title: Spaghetti Aglio e Olio
+native_title: 蒜香橄欖油義大利麵
+romanized_title: null
+description: Thin slices of garlic turn golden slowly in cold oil. A vigorous toss with pasta
+  water makes that oil cling to the spaghetti.
+detailed_description: |-
+  For about two servings, allow 5 minutes to prepare the ingredients and 15
+  minutes to cook. The amounts, yield and times are estimates adapted from the
+  demonstration.
+
+  Slice six garlic cloves lengthwise into thin, even slices with a little
+  thickness so they brown slowly. Chop one dried red chili and enough parsley for
+  2 tablespoons. Bring a pot of salted water to a boil and cook 200 g of spaghetti
+  until just short of al dente. Keep 1 cup of the starchy water before draining.
+
+  While the spaghetti cooks, put the garlic and 4 tablespoons of olive oil
+  together in a cold skillet. Set it over low heat and stir until the slices smell
+  fragrant and turn golden. Starting cold gives the garlic time to flavor the oil
+  before the edges brown.
+
+  As soon as the garlic is golden, add the spaghetti and a splash of the reserved
+  water. Raise the heat and toss briskly, adding small splashes of water as needed
+  until the oil and water form a glossy coating on the strands. Fold in the
+  parsley and chopped dried chili, toss again and twirl onto two plates.
+
+cuisine: Italian
+tags:
+  - pasta
+  - spaghetti
+  - garlic
+  - olive-oil
+  - chili
+  - chilli
+
+source:
+  author: 保羅的超簡單料理
+  video: ScreenRecording_03-22-2026 19-47-26_1.MP4
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 5
+  cook_minutes: 15
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 20
+
+ingredients:
+  - item: Spaghetti
+    quantity: 200
+    unit: g
+
+  - item: Garlic
+    quantity: 6
+    unit: clove
+    preparation: Sliced lengthwise
+
+  - item: Olive oil
+    quantity: 4
+    unit: tbsp
+
+  - item: Dried red chili
+    quantity: 1
+    unit: null
+    preparation: Chopped
+
+  - item: Parsley
+    quantity: 2
+    unit: tbsp
+    preparation: Chopped
+
+  - item: Salt
+    quantity: null
+    unit: null
+
+  - item: Pasta cooking water
+    quantity: 1
+    unit: cup
+    notes: Reserve and use as needed
+
+steps:
+  - title: Prepare the pasta
+    instruction: Boil spaghetti in salted water until just shy of al dente. Save a cup of cooking
+      water.
+    image: images/step-1.jpg
+    video_timestamp: 13
+
+  - title: Toast the garlic
+    instruction: Slice the garlic lengthwise and start it in a cold skillet with the olive oil.
+      Turn the heat to low and stir until fragrant and golden.
+    image: images/step-2.jpg
+    video_timestamp: 2
+
+  - title: Emulsify
+    instruction: Add the spaghetti and a splash of pasta water. Toss briskly over the heat until
+      the liquid turns glossy and coats the strands.
+    image: images/step-3.jpg
+    video_timestamp: 23
+
+  - title: Finish with chili
+    instruction: Add parsley and dried chili, toss once more and twirl onto plates.
+    image: images/step-4.jpg
+    video_timestamp: 20
+
+notes:
+  - Start the garlic in cold oil and keep the heat low until the slices turn golden. The recording
+    adds the parsley and dried chili at the end.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true

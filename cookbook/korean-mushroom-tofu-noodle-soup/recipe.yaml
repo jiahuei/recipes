@@ -1,0 +1,128 @@
+id: korean-mushroom-tofu-noodle-soup
+title: Korean Mushroom and Tofu Noodle Soup
+native_title: null
+romanized_title: null
+cuisine: Korean
+tags:
+  - soup
+  - noodles
+  - glass-noodles
+  - mushrooms
+  - tofu
+  - tauhu
+  - gochugaru
+  - tang-hoon
+  - suhun
+description: >-
+  Bean threads soak up a red broth seasoned with gochugaru and sesame oil. Two kinds of mushroom
+  and a bed of soybean sprouts give the soup its texture.
+detailed_description: |-
+  For about 2 servings, allow 10 minutes for prep and 15 minutes for cooking. The reel names the
+  seasonings and shows two bundles of bean threads. The weights, seasoning proportions and
+  simmer times are estimates.
+
+  Rinse 100 g soybean sprouts and spread them in a wide pot. Trim and separate 100 g seafood
+  mushrooms. Stem and slice 4 fresh shiitakes. Arrange both over the sprouts and lay 200 g
+  thickly sliced firm tofu on top.
+
+  Mince 2 garlic cloves and mix with 1 tbsp gochugaru, 1 tsp mushroom bouillon powder, 1 tbsp
+  soy sauce, 1 tsp sugar and 1 tsp sesame oil. Spoon over the tofu and pour in 800 ml water.
+
+  Cover and bring to a boil over high heat. Reduce to a steady simmer and cook until the
+  mushrooms are tender and the sprouts are thoroughly cooked, about 5 minutes.
+
+  Submerge 80 g dry bean thread noodles in the broth. Simmer until translucent and tender, about
+  3 minutes or as directed on the packet. Slice 2 scallions over the soup and serve immediately.
+
+source:
+  author: lalaine_write
+  video: 001 - Korean Mushroom and Tofu Noodle Soup - @lalaine_write.mp4
+  url: https://www.instagram.com/lalaine_write/reel/Dg0jhkFNgO4/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 15
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+ingredients:
+  - item: Soybean sprouts
+    quantity: 100
+    unit: g
+  - item: Seafood mushrooms
+    quantity: 100
+    unit: g
+  - item: Fresh shiitake mushrooms
+    quantity: 4
+    unit: null
+  - item: Firm tofu
+    quantity: 200
+    unit: g
+  - item: Garlic
+    quantity: 2
+    unit: clove
+  - item: Gochugaru
+    quantity: 1
+    unit: tbsp
+  - item: Mushroom bouillon powder
+    quantity: 1
+    unit: tsp
+  - item: Soy sauce
+    quantity: 1
+    unit: tbsp
+  - item: Sugar
+    quantity: 1
+    unit: tsp
+  - item: Sesame oil
+    quantity: 1
+    unit: tsp
+  - item: Water
+    quantity: 800
+    unit: ml
+  - item: Bean thread noodles
+    quantity: 80
+    unit: g
+    notes: Dry
+  - item: Scallions
+    quantity: 2
+    unit: null
+
+image: images/cover.jpg
+image_alt: Translucent noodles lifted above the red broth, mushrooms and scallions.
+cover_timestamp: 3.5
+steps:
+  - title: Layer the vegetables
+    instruction: Rinse 100 g soybean sprouts and spread them in a wide pot. Trim and separate 100
+      g seafood mushrooms. Stem and slice 4 fresh shiitakes. Arrange both over the sprouts and lay
+      200 g thickly sliced firm tofu on top.
+    image: images/step-1.jpg
+    image_alt: Sliced shiitake beside a bundle of white mushrooms.
+    video_timestamp: 8.8
+  - title: Season the broth
+    instruction: Mince 2 garlic cloves and mix with 1 tbsp gochugaru, 1 tsp mushroom bouillon powder,
+      1 tbsp soy sauce, 1 tsp sugar and 1 tsp sesame oil. Spoon over the tofu and pour in 800 ml water.
+    image: images/step-2.jpg
+    image_alt: Water pouring from a pitcher into the pot.
+    video_timestamp: 18.5
+  - title: Cook the sprouts
+    instruction: Cover and bring to a boil over high heat. Reduce to a steady simmer and cook until
+      the mushrooms are tender and the sprouts are thoroughly cooked, about 5 minutes.
+    duration_minutes: 5
+    image: images/step-3.jpg
+    image_alt: Red broth bubbling around the mushrooms.
+    video_timestamp: 22.5
+  - title: Soften the noodles
+    instruction: Submerge 80 g dry bean thread noodles in the broth. Simmer until translucent and
+      tender, about 3 minutes or as directed on the packet. Slice 2 scallions over the soup and serve
+      immediately.
+    duration_minutes: 3
+    image: images/step-4.jpg
+    image_alt: Two bundles of bean threads sinking into the soup.
+    video_timestamp: 24
+notes:
+  - The reel names the seasonings and shows two bundles of bean threads. The weights, seasoning proportions
+    and simmer times are estimates.

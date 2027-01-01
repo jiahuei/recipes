@@ -1,0 +1,202 @@
+id: apple-poached-pork-belly
+title: Apple-Poached Pork Belly
+native_title: 蘋果白切肉
+romanized_title: null
+description: Serve the sliced pork with a sesame and herb dip, then turn the apple-scented broth
+  into a second course of greens and tofu.
+detailed_description: |-
+  For about four people, allow 10 minutes of prep, 40 minutes of cooking and
+  another 10–15 minutes for the pork to rest. The portions, amounts and overall
+  cooking time are estimates. The recording gives the simmer and rest times.
+
+  Cut one apple into wedges and quarter one onion. Put both in a deep pot with 600
+  g of pork belly cut into strips. Add enough cold water to cover the pork and
+  bring it to a boil. Skim away the foam and add two bay leaves. Cover and simmer
+  over medium-low heat for 30 minutes, checking that the pork is tender and at
+  least 63°C in the center. Cook longer if necessary. Turn off the heat and leave
+  the pork in the pot for 10–15 minutes. Lift it out and let it cool enough to
+  slice.
+
+  In a small bowl, mix minced garlic, chopped cilantro, soy sauce, black vinegar,
+  sesame oil and white sesame seeds to taste. Stir in a spoonful of the pork
+  broth. Slice the pork across the strips and serve with the dip, lettuce leaves
+  and kimchi for wrapping.
+
+  Remove the bay leaves and skim excess fat from the broth. Bring it back to a
+  gentle simmer with one block of cubed tofu and two handfuls of chopped leafy
+  greens. When the greens are tender and the tofu is hot, season with salt, black
+  pepper and white pepper. Drizzle in a little sesame oil and ladle the soup into
+  bowls.
+
+cuisine: null
+tags:
+  - pork
+  - pork-belly
+  - apple
+  - sesame
+  - poached
+  - soup
+
+source:
+  author: shishisimple
+  video: ScreenRecording_10-17-2026 15-45-34_1.MP4
+  url: null
+
+servings: 4
+time:
+  prep_minutes: 10
+  cook_minutes: 40
+  resting_minutes: 15
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 11
+
+ingredients:
+  - item: Pork belly
+    quantity: 600
+    unit: g
+    preparation: Cut into strips
+
+  - item: Apple
+    quantity: 1
+    unit: null
+    preparation: Cut into wedges
+
+  - item: Onion
+    quantity: 1
+    unit: null
+    preparation: Quartered
+
+  - item: Water
+    quantity: null
+    unit: null
+    notes: Cold, enough to cover the pork
+
+  - item: Bay leaf
+    quantity: 2
+    unit: null
+
+  - item: Garlic
+    quantity: null
+    unit: null
+    preparation: Minced
+    group: Dip
+
+  - item: Cilantro
+    quantity: null
+    unit: null
+    preparation: Chopped
+    group: Dip
+
+  - item: Soy sauce
+    quantity: null
+    unit: null
+    group: Dip
+
+  - item: Black vinegar
+    quantity: null
+    unit: null
+    group: Dip
+
+  - item: Sesame oil
+    quantity: null
+    unit: null
+    group: Dip
+
+  - item: Sesame seeds
+    quantity: null
+    unit: null
+    variety: White
+    group: Dip
+
+  - item: Pork cooking broth
+    quantity: null
+    unit: null
+    group: Dip
+    notes: Take a spoonful from the pot
+
+  - item: Kimchi
+    quantity: null
+    unit: null
+    group: To serve
+
+  - item: Lettuce
+    quantity: null
+    unit: null
+    preparation: Leaves separated
+    group: To serve
+
+  - item: Tofu
+    quantity: 1
+    unit: block
+    preparation: Cubed
+    group: Soup
+
+  - item: Leafy greens
+    quantity: 2
+    unit: handful
+    preparation: Chopped
+    group: Soup
+
+  - item: Salt
+    quantity: null
+    unit: null
+    group: Soup
+
+  - item: Black pepper
+    quantity: null
+    unit: null
+    group: Soup
+
+  - item: White pepper
+    quantity: null
+    unit: null
+    group: Soup
+
+  - item: Sesame oil
+    quantity: null
+    unit: null
+    group: Soup
+
+steps:
+  - title: Fill the pot
+    instruction: Put the apple wedges and quartered onion in a deep pot with the pork belly. Cover
+      with cold water and bring to a boil. Skim the foam and add the bay leaves.
+    image: images/step-1.jpg
+    video_timestamp: 6
+
+  - title: Simmer gently
+    instruction: Cover and simmer over medium-low heat for 30 minutes, or until tender and at
+      least 63°C inside. Turn off the heat and rest in the pot for 10–15 minutes. Lift out and
+      cool enough to slice.
+    duration_minutes: 30
+    image: images/step-2.jpg
+    video_timestamp: 8
+
+  - title: Mix the dip
+    instruction: Combine garlic, cilantro, soy sauce, black vinegar, sesame oil and white sesame
+      seeds to taste. Stir in a spoonful of cooking broth. Serve the sliced pork with the dip,
+      lettuce and kimchi.
+    image: images/step-3.jpg
+    video_timestamp: 13
+
+  - title: Turn the broth into soup
+    instruction: Skim off excess fat and remove the bay leaves. Simmer the tofu and greens in
+      the broth until tender. Season with salt, black pepper and white pepper and finish with
+      sesame oil.
+    image: images/step-4.jpg
+    video_timestamp: 18
+
+notes:
+  - The recording calls for a 30-minute simmer and a 10–15 minute rest off the heat.
+  - The full dip includes garlic, black vinegar, white sesame seeds and cooking broth. For a simpler
+    dip, use just cilantro, soy sauce and sesame oil.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

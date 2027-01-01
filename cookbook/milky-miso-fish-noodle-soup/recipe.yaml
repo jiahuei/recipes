@@ -1,0 +1,133 @@
+id: milky-miso-fish-noodle-soup
+title: 20-Minute Milky Miso Fish Noodle Soup
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - soup
+  - noodles
+  - seafood
+  - fish
+  - miso
+  - tofu
+  - tauhu
+  - tomato
+description: >-
+  Tomatoes, miso and a splash of whole milk make a golden broth for fish, egg tofu and noodles.
+  Chrysanthemum greens wilt directly in the pot.
+detailed_description: |-
+  For about 2 servings, allow 5 minutes for prep and 15 minutes for cooking. The opening title
+  gives 20 minutes overall. The prep and cooking split and quantities are estimates. The reel
+  shows pale noodles going in at the end. Cooked rice noodles are a suggested choice.
+
+  Heat 2 tsp neutral oil in a saucepan over medium heat. Add 3 crushed garlic cloves and 2
+  scallions cut into short lengths. Stir until fragrant, then add 2 tomatoes cut into wedges.
+  Cook for about 3 minutes, pressing gently until the juices run.
+
+  Cut 250 g boneless white fish fillets into thick slices. Lay them over the tomatoes and pour
+  in 700 ml water. Cover and bring just to a simmer over medium-high heat.
+
+  Reduce to medium-low. Loosen 1 tbsp miso with a little broth on a spoon and stir it into the
+  soup.
+
+  Stir in 100 g trimmed chrysanthemum greens until wilted. Slide in 1 tube of egg tofu, about
+  120 g, and gently divide it into chunks with a spoon. Simmer until the fish is opaque and
+  flakes easily, about 3 minutes.
+
+  Fold in 200 g cooked rice noodles and pour in 100 ml whole milk. Warm over low heat until
+  steaming, without boiling, then serve at once.
+
+source:
+  author: cherylng.dietitian
+  video: 010 - 20-Minute Creamy Fish Soup - @cherylng.dietitian.mp4
+  url: https://www.instagram.com/cherylng.dietitian/reel/DgkK_eTpUDj/
+servings: 2
+time:
+  prep_minutes: 5
+  cook_minutes: 15
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+ingredients:
+  - item: Neutral oil
+    quantity: 2
+    unit: tsp
+  - item: Garlic
+    quantity: 3
+    unit: clove
+  - item: Scallions
+    quantity: 2
+    unit: null
+  - item: Tomatoes
+    quantity: 2
+    unit: null
+  - item: White fish fillets
+    quantity: 250
+    unit: g
+    notes: Boneless, skin on
+  - item: Water
+    quantity: 700
+    unit: ml
+  - item: Miso
+    quantity: 1
+    unit: tbsp
+  - item: Chrysanthemum greens
+    quantity: 100
+    unit: g
+  - item: Egg tofu tube
+    quantity: 1
+    unit: null
+    notes: About 120 g
+  - item: Rice noodles
+    quantity: 200
+    unit: g
+    notes: Cooked
+  - item: Whole milk
+    quantity: 100
+    unit: ml
+
+image: images/cover.jpg
+image_alt: A spoonful of fish, tomato and leafy greens over milky broth.
+cover_timestamp: 1.9
+steps:
+  - title: Soften the tomatoes
+    instruction: Heat 2 tsp neutral oil in a saucepan over medium heat. Add 3 crushed garlic cloves
+      and 2 scallions cut into short lengths. Stir until fragrant, then add 2 tomatoes cut into wedges.
+      Cook for about 3 minutes, pressing gently until the juices run.
+    duration_minutes: 3
+    image: images/step-1.jpg
+    image_alt: Tomato wedges cooking with garlic cloves and scallions.
+    video_timestamp: 5.6
+  - title: Start the fish
+    instruction: Cut 250 g boneless white fish fillets into thick slices. Lay them over the tomatoes
+      and pour in 700 ml water. Cover and bring just to a simmer over medium-high heat.
+    image: images/step-2.jpg
+    image_alt: Water streaming over skin-on fish pieces and tomatoes.
+    video_timestamp: 8.3
+  - title: Season with miso
+    instruction: Reduce to medium-low. Loosen 1 tbsp miso with a little broth on a spoon and stir
+      it into the soup.
+    image: images/step-3.jpg
+    image_alt: Miso stirred into the simmering broth.
+    video_timestamp: 10.5
+  - title: Add the greens and tofu
+    instruction: Stir in 100 g trimmed chrysanthemum greens until wilted. Slide in 1 tube of egg tofu,
+      about 120 g, and gently divide it into chunks with a spoon. Simmer until the fish is opaque
+      and flakes easily, about 3 minutes.
+    duration_minutes: 3
+    image: images/step-4.jpg
+    image_alt: Pale egg tofu slipping from its tube into wilted greens.
+    video_timestamp: 13.4
+  - title: Warm the noodles
+    instruction: Fold in 200 g cooked rice noodles and pour in 100 ml whole milk. Warm over low heat
+      until steaming, without boiling, then serve at once.
+    image: images/step-5.jpg
+    image_alt: A thin stream of milk lightening the orange broth.
+    video_timestamp: 15.6
+notes:
+  - The opening title gives 20 minutes overall. The prep and cooking split and quantities are estimates.
+    The reel shows pale noodles going in at the end. Cooked rice noodles are a suggested choice.

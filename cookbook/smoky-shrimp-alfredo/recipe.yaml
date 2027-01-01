@@ -1,0 +1,149 @@
+id: smoky-shrimp-alfredo
+title: Smoky Shrimp Alfredo
+native_title: null
+romanized_title: null
+description: Smoked paprika turns the pan juices brick red. Stir cream into those browned bits
+  for a sauce that coats every strand.
+detailed_description: |-
+  This adaptation makes about two servings. Allow roughly 10 minutes to prepare
+  the ingredients and 15 minutes to cook. The clip shows garlic salt and smoked
+  paprika. The quantities and timings are estimates.
+
+  Dice half an onion, mince three garlic cloves, grate 40 g of Parmesan and chop
+  some parsley. Bring a pot of water to a boil and cook 200 g of spaghetti until
+  just al dente. Reserve a mug of cooking water before draining.
+
+  Meanwhile, heat 1 tablespoon each of oil and butter in a wide skillet over
+  medium-high heat. Season 250 g of peeled shrimp with garlic salt and smoked
+  paprika to taste. Sear until opaque, then transfer to a plate so they stay
+  tender while you make the sauce.
+
+  Reduce the heat to medium and put the onion and garlic in the same skillet.
+  Scrape up the browned seasoning as the onion softens. Pour in 150 ml of cream
+  and bring to a gentle simmer. Lower the heat and stir in the Parmesan until
+  melted.
+
+  Toss the spaghetti in the sauce, adding a splash of the reserved water if needed
+  to coat the strands evenly. Return the shrimp just long enough to warm through.
+  Sprinkle with the chopped parsley and serve.
+
+cuisine: null
+tags:
+  - pasta
+  - spaghetti
+  - seafood
+  - shrimp
+  - prawn
+  - udang
+  - smoked-paprika
+  - cream
+
+source:
+  author: Seafood Network
+  video: ScreenRecording_02-25-2026 22-22-13_1.MP4
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 15
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 1
+
+ingredients:
+  - item: Spaghetti
+    quantity: 200
+    unit: g
+
+  - item: Shrimp
+    quantity: 250
+    unit: g
+    preparation: Peeled
+
+  - item: Oil
+    quantity: 1
+    unit: tbsp
+
+  - item: Butter
+    quantity: 1
+    unit: tbsp
+
+  - item: Garlic salt
+    quantity: null
+    unit: null
+    notes: To taste
+
+  - item: Smoked paprika
+    quantity: null
+    unit: null
+    notes: To taste
+
+  - item: Onion
+    quantity: 0.5
+    unit: null
+    preparation: Diced
+
+  - item: Garlic
+    quantity: 3
+    unit: clove
+    preparation: Minced
+
+  - item: Cream
+    quantity: 150
+    unit: ml
+
+  - item: Parmesan
+    quantity: 40
+    unit: g
+    preparation: Grated
+
+  - item: Parsley
+    quantity: null
+    unit: null
+    preparation: Chopped
+
+  - item: Pasta cooking water
+    quantity: null
+    unit: null
+    notes: Save a mugful and add as needed
+
+steps:
+  - title: Sear the shrimp
+    instruction: Boil the pasta until just al dente and reserve a mug of pasta water. Heat oil
+      and butter in a skillet. Season the shrimp with garlic salt and smoked paprika. Sear until
+      opaque and lift out.
+    image: images/step-1.jpg
+    video_timestamp: 3
+
+  - title: Soften the aromatics
+    instruction: Stir the onion and garlic into the same pan. Scrape up the browned seasoning
+      and cook until the onion softens.
+    image: images/step-2.jpg
+    video_timestamp: 7
+
+  - title: Finish the sauce
+    instruction: Pour in the cream. Simmer gently, reduce the heat and stir in Parmesan.
+    image: images/step-3.jpg
+    video_timestamp: 9
+
+  - title: Toss and serve
+    instruction: Turn the spaghetti through the sauce, loosening with pasta water as needed. Return
+      the shrimp and scatter with parsley.
+    image: images/step-4.jpg
+    video_timestamp: 13
+
+notes:
+  - Garlic salt and smoked paprika appear in the recording. The ingredient amounts and portions
+    are suggested.
+  - Keep the browned seasoning in the skillet to flavor the cream sauce.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

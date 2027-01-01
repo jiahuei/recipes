@@ -1,0 +1,149 @@
+id: scallion-chicken-rice
+title: Scallion Chicken Rice
+native_title: null
+romanized_title: null
+description: Crisp shallots do double duty in the rice and the scallion dressing. The chicken steams
+  over the rice in a two-tier cooker.
+detailed_description: |-
+  Prepare one serving in a two-tier indirect rice cooker. Allow about 20 minutes of
+  prep, 10 minutes to marinate and one cooking cycle. The portions and prep
+  time are estimates. The ratio of water to rice and the outer pot measure are specific
+  to the cooker shown.
+
+  Rub 1 boneless skin-on chicken thigh with salt, white pepper, grated ginger, soy sauce
+  and rice wine to taste. Refrigerate for 10 minutes. Separate 2 scallions, chopping the
+  greens and cutting the whites into lengths. Thinly slice 2 shallots and warm them in 3
+  tablespoons neutral oil until golden. The clip uses a microwave for 2 minutes. Reserve
+  the crisp shallots and spoon the warm oil over the scallion greens with a little
+  grated ginger and salt to make the dressing.
+
+  Rinse and drain ½ cup white rice and put it in the inner pot with 0.4 cup water, or
+  0.8 times the rice volume. Add a little salt, soy sauce and some crisp shallot.
+  Divide 3 ginger slices and the scallion whites between the rice and the upper tier.
+  Rest the chicken on the upper layer of aromatics.
+
+  Pour 2 cups water into the outer pot of the cooker shown and run a cooking cycle.
+  Check for tender rice and a temperature of 74°C in the thickest part of the chicken.
+  Remove the ginger and scallion lengths, fluff the rice and slice the chicken. Plate
+  together and finish with the scallion dressing and remaining crisp shallots.
+
+cuisine: null
+tags:
+  - rice
+  - chicken
+  - chicken-thighs
+  - scallion
+  - spring-onion
+  - shallot
+  - rice-cooker
+  - steamed
+
+source:
+  author: Kiki Zhuo
+  video: ScreenRecording_08-29-2026 11-22-48_1.MP4
+  url: null
+
+servings: 1
+cook_label: 1 cycle
+time:
+  prep_minutes: 20
+  cook_minutes: null
+  resting_minutes: 0
+  marinating_minutes: 10
+
+image: images/cover.jpg
+cover_timestamp: 52
+
+ingredients:
+  - item: Boneless chicken thigh
+    quantity: 1
+    unit: null
+    estimated: false
+    notes: Skin on
+  - item: Salt
+    quantity: null
+    unit: null
+  - item: White pepper
+    quantity: null
+    unit: null
+  - item: Ginger
+    quantity: null
+    unit: null
+    preparation: Grated
+  - item: Rice wine
+    quantity: null
+    unit: null
+  - item: Soy sauce
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Shallot
+    quantity: 2
+    unit: null
+    preparation: Thinly sliced
+  - item: Neutral oil
+    quantity: 3
+    unit: tbsp
+  - item: Scallion
+    quantity: 2
+    unit: null
+    preparation: Whites and greens separated
+  - item: Ginger
+    quantity: 3
+    unit: slice
+  - item: White rice
+    quantity: 0.5
+    unit: cup
+    preparation: Rinsed and drained
+  - item: Water
+    quantity: 0.4
+    unit: cup
+    notes: For the rice, 0.8 times the volume of dry rice
+  - item: Water
+    quantity: 2
+    unit: cup
+    estimated: false
+    notes: For the outer pot of the indirect cooker shown
+
+steps:
+  - title: Season the thigh
+    instruction: Rub chicken with salt, white pepper, grated ginger, soy sauce and rice wine. Refrigerate
+      for 10 minutes.
+    duration_minutes: 10
+    image: images/step-1.jpg
+    video_timestamp: 7
+  - title: Make scallion sauce
+    instruction: Warm the shallots in a little oil until golden. The video uses a microwave for
+      2 minutes. Reserve some crisp shallot. Spoon the warm oil over chopped scallion greens, grated
+      ginger and salt.
+    duration_minutes: 2
+    image: images/step-2.jpg
+    video_timestamp: 17
+  - title: Set up the rice
+    instruction: Rinse and drain the rice. Add water at 0.8 times its volume, salt, soy sauce, crisp
+      shallot and some ginger slices and scallion whites. Reserve the rest of the ginger and whites
+      for the chicken.
+    image: images/step-3.jpg
+    video_timestamp: 29
+  - title: Steam in two tiers
+    instruction: Set chicken on ginger and scallion above the rice. In the indirect cooker shown,
+      add 2 cups water to the outer pot. Cook until the rice is tender and chicken reaches 74°C.
+    image: images/step-4.jpg
+    video_timestamp: 32
+  - title: Slice and serve
+    instruction: Remove the aromatics and fluff the rice. Slice the chicken, spoon over the scallion
+      sauce and finish with crisp shallots.
+    image: images/step-5.jpg
+    video_timestamp: 40
+
+notes:
+  - The 0.8 water-to-rice ratio and 2 cups of water in the outer pot apply to the indirect cooker
+    in the recording. Adjust for your appliance.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

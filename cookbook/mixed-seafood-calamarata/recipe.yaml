@@ -1,0 +1,140 @@
+id: mixed-seafood-calamarata
+title: Mixed Seafood Calamarata
+native_title: null
+romanized_title: null
+description: Wide tubes of pasta catch a light cherry tomato sauce made with the juices from the
+  seafood pan.
+detailed_description: |-
+  Allow about 10 minutes of prep and 25 minutes of cooking for two servings. The
+  portions and ingredient amounts are estimates. Use a 400 g pack of mixed seafood
+  with prawns, squid and bite-size pieces of fish. Adele uses salmon and
+  swordfish. Halve 250 g of cherry tomatoes and chop some parsley.
+
+  Warm two garlic cloves in 2 tablespoons of olive oil in a wide skillet over low
+  heat. Raise the heat to medium, add the seafood and season with salt and black
+  pepper. Toss briefly until it begins to change color. Pour in 80 ml of dry white
+  wine and let it cook down. Lift out the delicate fish first to keep it from
+  falling apart. This version sets the rest of the seafood aside too.
+
+  Add the tomatoes to the pan juices. Cover for about 5 minutes until the tomatoes
+  soften, then uncover and let the sauce reduce over medium-low heat. Meanwhile,
+  boil 200 g of calamarata or paccheri in salted water. This adaptation leaves the
+  final minute for the skillet. Save some cooking water before moving the pasta to
+  the sauce.
+
+  Toss the pasta in the sauce over medium heat for the final minute with a splash
+  of the starchy water. Fold the seafood back in gently and heat through until the
+  shellfish are opaque and the fish flakes easily. Scatter over the chopped
+  parsley and serve immediately.
+
+cuisine: Italian
+tags:
+  - pasta
+  - calamarata
+  - seafood
+  - tomato
+  - white-wine
+
+source:
+  author: Adele
+  video: ScreenRecording_03-07-2026 13-52-06_1.mov
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 25
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 71
+
+ingredients:
+  - item: Calamarata
+    quantity: 200
+    unit: g
+    alternatives:
+      - Paccheri
+
+  - item: Mixed seafood
+    quantity: 400
+    unit: g
+    preparation: Cut fish and squid into bite-size pieces
+    notes: One mixed pack of prawns, squid and fish such as salmon and swordfish
+
+  - item: Olive oil
+    quantity: 2
+    unit: tbsp
+
+  - item: Garlic
+    quantity: 2
+    unit: clove
+
+  - item: Dry white wine
+    quantity: 80
+    unit: ml
+
+  - item: Cherry tomatoes
+    quantity: 250
+    unit: g
+    preparation: Halved
+
+  - item: Salt
+    quantity: null
+    unit: null
+
+  - item: Black pepper
+    quantity: null
+    unit: null
+
+  - item: Parsley
+    quantity: null
+    unit: null
+    preparation: Chopped
+
+  - item: Pasta cooking water
+    quantity: null
+    unit: null
+    notes: Reserve a splash for the sauce
+
+steps:
+  - title: Sauté the seafood
+    instruction: Warm the garlic in olive oil over low heat. Raise the heat to medium, add the
+      seafood, salt and pepper, and toss briefly. Add the wine. As it cooks off, lift the delicate
+      fish out first, then set the remaining seafood aside.
+    image: images/step-1.jpg
+    video_timestamp: 17
+
+  - title: Soften the tomatoes
+    instruction: Put the tomatoes in the cooking juices. Cover for about 5 minutes, then uncover
+      and reduce over medium-low heat.
+    image: images/step-2.jpg
+    video_timestamp: 36
+
+  - title: Finish the pasta in the pan
+    instruction: Boil the pasta in salted water for 1 minute less than the package suggests. Transfer
+      to the sauce with a splash of cooking water and toss over medium heat for the final minute.
+    duration_minutes: 1
+    image: images/step-3.jpg
+    video_timestamp: 44
+
+  - title: Fold in the seafood
+    instruction: Return the seafood. Warm gently until the shellfish are opaque and fish flakes
+      easily. Fold carefully to keep the pieces whole and add parsley.
+    image: images/step-4.jpg
+    video_timestamp: 70
+
+notes:
+  - The recording uses a mixed seafood pack and takes the delicate fish out first. This adaptation
+    sets the remaining seafood aside while the tomatoes soften.
+  - Adele transfers the pasta when about 70% cooked. This version leaves just one minute for the
+    skillet and adds a splash of cooking water to help the sauce cling.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

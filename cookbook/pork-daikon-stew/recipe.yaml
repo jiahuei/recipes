@@ -1,0 +1,103 @@
+id: pork-daikon-stew
+title: Japanese Pork and Daikon Stew
+native_title: 燉菜燉肉
+romanized_title: Dun Cai Dun Rou
+description: >-
+  A quick blanch softens the sharp edge of daikon before it simmers with ginger and thin slices of
+  pork.
+detailed_description: |-
+  For about 2 servings, allow 10 minutes for preparation and 18 minutes for cooking. Yield,
+  overall timing and unmeasured quantities are estimates.
+
+  Peel 350 g daikon, quarter lengthwise and cut across into slices about 5 mm thick. Bring a
+  saucepan of water to a boil, add 1 teaspoon salt and blanch the daikon for 3 minutes.
+  Drain.
+
+  Heat 1 tablespoon sesame oil over medium heat in a wide lidded pot. Stir in 3 slices of
+  ginger until fragrant. Add 250 g thinly sliced pork shoulder and separate the slices as
+  they turn pale.
+
+  Add the daikon. For the seasoning, try 200 ml dashi with 2 tablespoons each of soy sauce
+  and mirin. Pour over the meat and bring to a simmer. Cover and cook over low heat for 10
+  minutes, until the pork is cooked through and the daikon is translucent and tender. Serve
+  hot with the broth.
+cuisine: Japanese
+tags:
+  - stew
+  - pork
+  - daikon
+  - white-radish
+  - ginger
+  - braised
+source:
+  author: '@ohmychili_taiwan'
+  video: 023 - Japanese Pork and Daikon Stew - @ohmychili_taiwan.mp4
+  url: https://www.instagram.com/ohmychili_taiwan/reel/Dfg1mGpSCBl/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 18
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Daikon
+    quantity: 350
+    unit: g
+    preparation: peeled
+  - item: Salt
+    quantity: 1
+    unit: tsp
+  - item: Sesame oil
+    quantity: 1
+    unit: tbsp
+  - item: Ginger
+    quantity: 3
+    unit: slice
+  - item: Pork shoulder
+    quantity: 250
+    unit: g
+    preparation: thinly sliced
+  - item: Dashi
+    quantity: 200
+    unit: ml
+  - item: Soy sauce
+    quantity: 2
+    unit: tbsp
+  - item: Mirin
+    quantity: 2
+    unit: tbsp
+image: images/cover.jpg
+image_alt: Thin folds of pork lifted from a pot of amber daikon.
+cover_timestamp: 24.5
+steps:
+  - title: Blanch the daikon
+    instruction: Peel 350 g daikon, quarter lengthwise and cut across into slices about 5 mm thick.
+      Bring a saucepan of water to a boil, add 1 teaspoon salt and blanch the daikon for 3 minutes.
+      Drain.
+    image: images/step-1.jpg
+    image_alt: White daikon slices dropping into boiling water.
+    video_timestamp: 6.5
+    duration_minutes: 3
+  - title: Fry the ginger and pork
+    instruction: Heat 1 tablespoon sesame oil over medium heat in a wide lidded pot. Stir in 3 slices
+      of ginger until fragrant. Add 250 g thinly sliced pork shoulder and separate the slices as they
+      turn pale.
+    image: images/step-2.jpg
+    image_alt: Thin pork slices cooking in a shallow black pot.
+    video_timestamp: 10.8
+  - title: Braise until tender
+    instruction: Add the daikon. For the seasoning, try 200 ml dashi with 2 tablespoons each of soy
+      sauce and mirin. Pour over the meat and bring to a simmer. Cover and cook over low heat for
+      10 minutes, until the pork is cooked through and the daikon is translucent and tender. Serve
+      hot with the broth.
+    image: images/step-3.jpg
+    image_alt: Dark seasoning pouring over pork and daikon.
+    video_timestamp: 14
+    duration_minutes: 10
+notes:
+  - The clip gives the blanching and braising times but labels the dark liquid only as seasoning.
+    The stock, soy sauce and mirin are a suggested blend.

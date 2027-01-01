@@ -1,0 +1,118 @@
+id: cream-poached-salmon
+title: Cream-Poached Salmon
+native_title: null
+romanized_title: null
+description: Leeks, scallions and spinach cook with the fish. Once the salmon is out, a quick reduction
+  turns the poaching liquid into a sauce.
+detailed_description: |-
+  Allow about 5 minutes of prep and 15 minutes of cooking for one serving. The ingredient
+  amounts follow Vivaldi’s list. The timing and yield are estimates.
+
+  Choose a shallow skillet with a lid that fits one 8 oz (about 225 g) skinless salmon
+  fillet snugly. Spread ¼ cup each of sliced leeks and sliced scallions and a handful of
+  baby spinach across the bottom. Lay the salmon on the greens and season with salt and
+  pepper to taste.
+
+  Pour in 1 cup of heavy cream, ¼ cup of dry white wine and ½ cup of chicken, vegetable or
+  fish stock. Cover and bring just to a boil over high heat. Immediately reduce the heat to
+  low and poach at a gentle simmer until the center of the salmon reaches 63°C.
+
+  Lift the salmon onto a plate so it stops poaching while you finish the sauce. Simmer the
+  pan juices and vegetables uncovered until the cream coats the back of a spoon. Taste for
+  seasoning and spoon the greens and sauce over the salmon. Serve hot.
+
+cuisine: null
+tags:
+  - seafood
+  - fish
+  - salmon
+  - cream
+  - poached
+  - one-pan
+
+source:
+  author: Vivaldi
+  video: ScreenRecording_09-16-2026 01-04-40_1.mov
+  url: null
+
+servings: 1
+time:
+  prep_minutes: 5
+  cook_minutes: 15
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 69
+
+ingredients:
+  - item: Salmon fillet
+    quantity: 8
+    unit: oz
+    preparation: Skin removed
+    notes: One fillet, about 225 g
+  - item: Scallion
+    quantity: 0.25
+    unit: cup
+    preparation: Sliced
+  - item: Leek
+    quantity: 0.25
+    unit: cup
+    preparation: Sliced
+  - item: Baby spinach
+    quantity: 1
+    unit: handful
+  - item: Chicken stock
+    quantity: 0.5
+    unit: cup
+    alternatives:
+      - Vegetable stock
+      - Fish stock
+  - item: Dry white wine
+    quantity: 0.25
+    unit: cup
+  - item: Heavy cream
+    quantity: 1
+    unit: cup
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Black pepper
+    quantity: null
+    unit: null
+    notes: To taste
+
+steps:
+  - title: Set the salmon on the greens
+    instruction: Spread leeks, scallions and spinach in a shallow skillet just large enough for the
+      fish. Lay the salmon on top and season.
+    image: images/step-1.jpg
+    video_timestamp: 9
+  - title: Pour in the poaching liquid
+    instruction: Add the cream, wine and stock. Cover and bring just to a boil.
+    image: images/step-2.jpg
+    video_timestamp: 19
+  - title: Poach gently
+    instruction: Immediately lower the heat. Simmer gently until the center of the fillet reaches
+      63°C. Lift the fish onto a serving plate.
+    image: images/step-3.jpg
+    video_timestamp: 49
+  - title: Reduce and serve
+    instruction: Simmer the sauce uncovered until it thickens enough to coat a spoon. Taste and spoon
+      over the fish and vegetables.
+    image: images/step-4.jpg
+    video_timestamp: 68
+
+notes:
+  - The quantities follow Vivaldi’s written ingredient list. The stock entry reads “1//2 cup”, interpreted
+    here as ½ cup.
+  - This version uses a center temperature of 63°C. Lift the fish out before reducing the sauce.
+
+estimated:
+  quantities: false
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

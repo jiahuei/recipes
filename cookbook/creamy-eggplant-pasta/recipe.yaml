@@ -1,0 +1,144 @@
+id: creamy-eggplant-pasta
+title: Creamy Eggplant Pasta
+native_title: null
+romanized_title: null
+description: Soften the eggplant and tomatoes together in a covered pan, then mash them with garlic
+  and oat cream for a silky sauce.
+detailed_description: |-
+  For about two people, allow 10 minutes to prepare the vegetables and 30 minutes
+  to cook. The amounts and times are estimates. This version uses dried herbs,
+  plant-based Parmesan and chili flakes in place of the seasoning blend,
+  Parmesan and chili crisp shown in the video.
+
+  Halve one eggplant lengthwise. Pour 2 tablespoons of olive oil into a wide
+  skillet and lay the eggplant halves cut side down. Tuck three ripe tomatoes and
+  six peeled garlic cloves around them. Cover and cook over medium-low heat until
+  the flesh of the eggplant is very soft and the tomato skins loosen.
+
+  While the vegetables soften, cook 200 g of spaghetti or linguine in a pot of
+  boiling water until just al dente. Reserve a little cooking water before
+  draining. Use tongs to lift the skins off the tomatoes and eggplant, leaving the
+  juices in the skillet. Mash the soft vegetables and garlic together in those
+  juices.
+
+  Season with salt, black pepper, dried herbs and chili flakes to taste. Stir in 2
+  tablespoons of grated plant-based Parmesan and 100 ml of oat cream until the
+  sauce is smooth. Toss in the drained pasta, adding a splash of cooking water if
+  the sauce is too thick. Divide between two bowls and serve while glossy.
+
+cuisine: null
+tags:
+  - pasta
+  - eggplant
+  - brinjal
+  - tomato
+  - garlic
+  - vegan
+
+source:
+  author: Dr. Vegan
+  video: ScreenRecording_05-28-2026 19-37-58_1.MP4
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 30
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 18
+
+ingredients:
+  - item: Spaghetti
+    quantity: 200
+    unit: g
+    alternatives:
+      - Linguine
+
+  - item: Eggplant
+    quantity: 1
+    unit: null
+    preparation: Halved lengthwise
+
+  - item: Tomato
+    quantity: 3
+    unit: null
+    notes: Ripe
+
+  - item: Garlic
+    quantity: 6
+    unit: clove
+    preparation: Peeled
+
+  - item: Olive oil
+    quantity: 2
+    unit: tbsp
+
+  - item: Salt
+    quantity: null
+    unit: null
+
+  - item: Black pepper
+    quantity: null
+    unit: null
+
+  - item: Dried herbs
+    quantity: null
+    unit: null
+
+  - item: Chili flakes
+    quantity: null
+    unit: null
+
+  - item: Plant-based Parmesan
+    quantity: 2
+    unit: tbsp
+    preparation: Grated
+
+  - item: Oat cream
+    quantity: 100
+    unit: ml
+
+  - item: Pasta cooking water
+    quantity: null
+    unit: null
+    optional: true
+    notes: A splash if needed
+
+steps:
+  - title: Soften the vegetables
+    instruction: Set the eggplant cut side down in oil with the tomatoes and garlic. Cover and
+      cook on medium-low until very soft. Boil the pasta separately until just al dente and save
+      a little cooking water before draining.
+    image: images/step-1.jpg
+    video_timestamp: 2
+
+  - title: Peel and mash
+    instruction: Pull the skins off the tomatoes and eggplant with tongs. Mash the soft vegetables
+      and garlic together in the pan.
+    image: images/step-2.jpg
+    video_timestamp: 5
+
+  - title: Make it creamy
+    instruction: Stir in salt, pepper, herbs, chili and grated Parmesan. Add oat cream and stir
+      until smooth.
+    image: images/step-3.jpg
+    video_timestamp: 11
+
+  - title: Coat the pasta
+    instruction: Toss the drained noodles in the sauce, adding a splash of pasta water if needed.
+      Serve while glossy.
+    image: images/step-4.jpg
+    video_timestamp: 16
+
+notes:
+  - The recording shows chili crisp. To follow the video, add it to taste in place of the
+    chili flakes. The salt, pepper and dried herbs are a suggested seasoning blend.
+  - Let the vegetables soften fully so the skins lift away with tongs.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true

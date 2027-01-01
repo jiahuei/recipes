@@ -1,0 +1,113 @@
+id: greek-lamb-chops
+title: Greek Lamb Chops
+native_title: null
+romanized_title: Paidakia
+description: Lemon, olive oil and oregano give these small rib chops a bright, savory crust. Allow
+  at least two hours for marinating.
+detailed_description: |-
+  Allow about 10 minutes for preparation, at least 2 hours in the refrigerator, 20
+  minutes out of the refrigerator, roughly 8 minutes on the grill and a 3-minute
+  rest. Six small lamb rib chops make about two servings. The serving size,
+  grilling time and marinade quantities other than the three garlic cloves are
+  estimates.
+
+  In a jug, whisk 3 tablespoons of extra virgin olive oil with the juice of one
+  lemon, three minced garlic cloves, 2 teaspoons of dried Greek oregano, salt and
+  black pepper. Spoon some of the clean dressing into a separate dish for serving
+  before pouring the rest over the chops. Turn the chops in a bowl to coat, cover
+  and refrigerate for at least 2 hours.
+
+  Take the chops out about 20 minutes before cooking and heat a grill pan over
+  medium-high heat. Grill for about 4 minutes on each side, until the edges brown
+  and the thickest part reaches at least 63°C. Let the meat rest for 3 minutes.
+  Spoon over the reserved dressing and serve with extra lemon wedges.
+
+cuisine: Greek
+tags:
+  - lamb
+  - lemon
+  - oregano
+  - grilled
+
+source:
+  author: Marina Lydia
+  video: ScreenRecording_08-09-2026 00-21-32_1.MP4
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 8
+  resting_minutes: 23
+  marinating_minutes: 120
+
+image: images/cover.jpg
+cover_timestamp: 5
+
+ingredients:
+  - item: Lamb rib chop
+    quantity: 6
+    unit: null
+
+  - item: Extra virgin olive oil
+    quantity: 3
+    unit: tbsp
+
+  - item: Lemon
+    quantity: 1
+    unit: null
+    preparation: Juiced
+    notes: Have extra wedges for serving
+
+  - item: Garlic
+    quantity: 3
+    unit: clove
+    preparation: Minced
+    estimated: false
+
+  - item: Dried oregano
+    quantity: 2
+    unit: tsp
+    variety: Greek
+
+  - item: Salt
+    quantity: null
+    unit: null
+
+  - item: Black pepper
+    quantity: null
+    unit: null
+
+steps:
+  - title: Whisk the marinade
+    instruction: Combine the oil, lemon juice, garlic, oregano, salt and pepper. Reserve some
+      clean dressing for serving.
+    image: images/step-1.jpg
+    video_timestamp: 10
+
+  - title: Marinate
+    instruction: Coat the chops and refrigerate for at least 2 hours. Take them out about 20 minutes
+      before cooking.
+    duration_minutes: 120
+    image: images/step-2.jpg
+    video_timestamp: 10
+
+  - title: Grill and rest
+    instruction: Grill over medium-high heat for about 4 minutes per side, to at least 63°C in
+      the thickest part. Rest for 3 minutes. Finish with reserved dressing and lemon wedges.
+    duration_minutes: 8
+    image: images/step-3.jpg
+    video_timestamp: 14
+
+notes:
+  - The recording specifies three garlic cloves, at least two hours of marinating and 20 minutes
+    out of the refrigerator before grilling.
+  - Reserve clean dressing before it touches the raw lamb.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

@@ -1,0 +1,11 @@
+# Recording catalog
+
+{{ videos | length }} recordings · {{ recipes | length }} cooking videos · {{ recipes | length }} distinct recipes · {{ videos | length - recipes | length }} other videos.
+
+[Open the searchable cookbook](index.html)
+
+| Recording | Time | Subject | Tags or recording category | Files |
+| --- | ---: | --- | --- | --- |
+{% for v in videos %}
+| [{{ v.video }}]({{ v.href }}) | {{ v.length }} | {{ v.title | replace('|', '\\|') }}{% if v.note %} — {{ v.note }}{% endif %} | {{ v.label | replace('|', '\\|') }} | {% if v.path is none %}—{% else %}[HTML]({{ v.path }}recipe.html) · [Markdown]({{ v.path }}recipe.md){% endif %} |
+{% endfor %}

@@ -1,0 +1,147 @@
+id: eggplant-pork-tofu-pockets
+title: Eggplant Pockets with Pork and Tofu
+native_title: null
+romanized_title: null
+description: Thin strips of eggplant fold over a miso-seasoned pork filling. Brown the pockets in
+  a skillet, then add a splash of water to steam them through.
+detailed_description: |-
+  For about three servings, allow 20 minutes to prep, including at least 15 minutes for
+  the eggplant to soften, and about 12 minutes to cook. Amounts and pan times are
+  estimates. The archive identifies the ground meat as pork.
+
+  Slice 2 long eggplants lengthwise into thin planks. Toss with 2 tsp salt in a bag and
+  leave at least 15 minutes, until a strip folds without cracking.
+
+  In a second sturdy food bag combine 250 g ground pork, 2 minced garlic cloves, 1 tsp
+  grated ginger, 50 g chopped trimmed enoki, 20 g snipped garlic chives, ½ grated carrot
+  and 100 g drained tofu. Add 1 tbsp each soy sauce and oyster sauce, 1 tsp sesame oil and
+  1 tsp miso. Knead through the bag until evenly mixed.
+
+  Drain the eggplant well and pat dry. Lay the planks flat. Snip a corner off the filling
+  bag and pipe a thin layer onto one half of each strip.
+
+  Fold the bare ends over the filling. Press lightly to make evenly thick pockets so the
+  pork cooks at the same rate.
+
+  Heat 1 tbsp neutral oil in a wide skillet over medium heat. Arrange the pockets in one
+  layer and brown for about 3 minutes per side. Add 60 ml water, cover and steam for about
+  6 minutes, until the pork is fully cooked and the eggplant silky. Uncover to reduce the
+  juices and spoon them over the pockets.
+cuisine: null
+tags:
+  - pork
+  - eggplant
+  - brinjal
+  - tofu
+  - tauhu
+  - miso
+  - pan-fried
+source:
+  author: umami.home
+  video: 035 - Eggplant Pockets with Pork and Tofu - @umami.home.mp4
+  url: https://www.instagram.com/umami.home/reel/Dd_YZ4qtsdm/
+servings: 3
+time:
+  prep_minutes: 20
+  cook_minutes: 12
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Long eggplants
+    quantity: 2
+    unit: null
+  - item: Salt
+    quantity: 2
+    unit: tsp
+  - item: Ground pork
+    quantity: 250
+    unit: g
+  - item: Garlic
+    quantity: 2
+    unit: clove
+    preparation: Minced
+  - item: Ginger
+    quantity: 1
+    unit: tsp
+    preparation: Grated
+  - item: Enoki mushrooms
+    quantity: 50
+    unit: g
+    preparation: Trimmed and chopped
+  - item: Garlic chives
+    quantity: 20
+    unit: g
+    preparation: Snipped
+  - item: Carrot
+    quantity: 0.5
+    unit: null
+    preparation: Grated
+  - item: Tofu
+    quantity: 100
+    unit: g
+    preparation: Drained
+  - item: Soy sauce
+    quantity: 1
+    unit: tbsp
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+  - item: Sesame oil
+    quantity: 1
+    unit: tsp
+  - item: Miso
+    quantity: 1
+    unit: tsp
+  - item: Neutral oil
+    quantity: 1
+    unit: tbsp
+  - item: Water
+    quantity: 60
+    unit: ml
+image: images/cover.jpg
+image_alt: Browned eggplant pocket held above a dish of sauce.
+cover_timestamp: 2.4
+steps:
+  - title: Soften the eggplant
+    instruction: Slice 2 long eggplants lengthwise into thin planks. Toss with 2 tsp salt in a bag
+      and leave at least 15 minutes, until a strip folds without cracking.
+    image: images/step-1.jpg
+    image_alt: Thin eggplant slice bent into a loop.
+    video_timestamp: 6.6
+    duration_minutes: 15
+  - title: Mix the filling
+    instruction: In a second sturdy food bag combine 250 g ground pork, 2 minced garlic cloves, 1 tsp
+      grated ginger, 50 g chopped trimmed enoki, 20 g snipped garlic chives, ½ grated carrot and 100
+      g drained tofu. Add 1 tbsp each soy sauce and oyster sauce, 1 tsp sesame oil and 1 tsp miso.
+      Knead through the bag until evenly mixed.
+    image: images/step-2.jpg
+    image_alt: Tofu, grated carrot and dark sauce in the filling bag.
+    video_timestamp: 20.4
+  - title: Pipe the pork
+    instruction: Drain the eggplant well and pat dry. Lay the planks flat. Snip a corner off the filling
+      bag and pipe a thin layer onto one half of each strip.
+    image: images/step-3.jpg
+    image_alt: Filling piped onto eggplant strips.
+    video_timestamp: 28.5
+  - title: Fold the pockets
+    instruction: Fold the bare ends over the filling. Press lightly to make evenly thick pockets so
+      the pork cooks at the same rate.
+    image: images/step-4.jpg
+    image_alt: Eggplant folded around a layer of filling.
+    video_timestamp: 33.4
+  - title: Brown and steam
+    instruction: Heat 1 tbsp neutral oil in a wide skillet over medium heat. Arrange the pockets in
+      one layer and brown for about 3 minutes per side. Add 60 ml water, cover and steam for about
+      6 minutes, until the pork is fully cooked and the eggplant silky. Uncover to reduce the juices
+      and spoon them over the pockets.
+    image: images/step-5.jpg
+    image_alt: Golden pockets arranged like spokes in a pan.
+    video_timestamp: 39.4
+    duration_minutes: 12
+notes:
+  - The cook drains liquid from the salted slices and adds liquid to the hot pan. This version uses
+    fresh water and a lid to finish the filling.

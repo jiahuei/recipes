@@ -1,0 +1,112 @@
+id: cheesy-tomato-skillet-egg
+title: Cheesy Tomato Skillet Egg
+native_title: null
+romanized_title: null
+description: A whole tomato softens under a lid before it becomes the sauce for a single egg and rounds
+  of melting cheese.
+detailed_description: |-
+  For one serving, allow about 5 minutes to prepare the ingredients and 10 minutes to cook.
+  SimpleCooking shows one large tomato, three slices of cheese and one egg. This adaptation
+  uses fresh mozzarella and olive oil. The oil quantity and times are estimates.
+
+  Lightly score the skin of 1 large ripe tomato. Warm 1 teaspoon of olive oil in a small
+  skillet over medium-low heat. Add the whole tomato and cover to trap the steam. Once the
+  skin starts to loosen, pull it off with tongs. Crush the tomato into its juices in the
+  skillet and simmer until you have a pulpy sauce.
+
+  Set 3 small rounds of fresh mozzarella around the edge of the sauce. Crack 1 egg into the
+  space in the center and sprinkle with salt, dried herbs and black pepper to taste. Cover
+  again and cook gently until the egg is set and the cheese has melted into the sauce. Tear
+  bread into pieces and serve alongside for dipping.
+
+cuisine: null
+tags:
+  - breakfast
+  - eggs
+  - tomato
+  - mozzarella
+  - one-pan
+
+source:
+  author: SimpleCooking
+  video: ScreenRecording_08-28-2026 14-37-31_1.MP4
+  url: null
+
+servings: 1
+time:
+  prep_minutes: 5
+  cook_minutes: 10
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 14
+
+ingredients:
+  - item: Tomato
+    quantity: 1
+    unit: null
+    preparation: Lightly score the skin
+    notes: Choose a large ripe tomato
+    estimated: false
+  - item: Olive oil
+    quantity: 1
+    unit: tsp
+  - item: Fresh mozzarella
+    quantity: 3
+    unit: slice
+    notes: Small rounds
+    estimated: false
+  - item: Egg
+    quantity: 1
+    unit: null
+    estimated: false
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Dried herbs
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Black pepper
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Bread
+    quantity: null
+    unit: null
+    preparation: Torn into pieces
+    notes: For dipping
+
+steps:
+  - title: Soften the tomato
+    instruction: Score the tomato skin. Warm the olive oil in a small skillet over medium-low heat,
+      set the tomato in the pan and cover. Cook until the skin loosens.
+    image: images/step-1.jpg
+    video_timestamp: 1
+  - title: Make the sauce
+    instruction: Use tongs to lift off the skin. Crush the tomato in the pan and simmer until pulpy.
+    image: images/step-2.jpg
+    video_timestamp: 5
+  - title: Add cheese and egg
+    instruction: Arrange mozzarella rounds on the sauce. Crack the egg into the middle and season
+      with herbs, salt and pepper.
+    image: images/step-3.jpg
+    video_timestamp: 9
+  - title: Cover and dip
+    instruction: Cover and cook gently until the egg sets and the cheese melts. Serve with torn bread.
+    image: images/step-4.jpg
+    video_timestamp: 15
+
+notes:
+  - The video shows one tomato, one egg and three rounds of cheese. Fresh mozzarella, olive oil and
+    the seasoning blend are suggestions for this version.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

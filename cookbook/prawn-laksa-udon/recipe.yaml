@@ -1,0 +1,149 @@
+id: prawn-laksa-udon
+title: Quick Prawn Laksa with Udon
+native_title: null
+romanized_title: null
+description: >-
+  Frozen udon loosens in minutes while tofu puffs soak up a spicy coconut broth. Finish with a soft
+  egg, fresh greens and lime.
+detailed_description: |-
+  For about 2 servings, allow 5 minutes for preparation and 10 minutes for cooking. Yield,
+  overall timing and unmeasured quantities are estimates.
+
+  Heat 1 tablespoon neutral oil in a saucepan over medium heat. Fry 3 tablespoons laksa
+  paste for a minute until fragrant. Stir in 400 ml coconut milk, up to 200 ml water to thin
+  the broth, 1 teaspoon sugar and 1 tablespoon fish sauce. Bring to a gentle simmer.
+
+  Slice 2 tofu puffs and add to the broth. Add 60 g bean sprouts and simmer until thoroughly
+  cooked. Add 8 peeled cooked prawns just long enough to heat through.
+
+  Meanwhile, bring a second pot of water to a boil. Add 400 g frozen udon and stir until the
+  strands separate and are hot throughout. Drain and divide between two bowls.
+
+  Divide the tofu, sprouts and prawns between the bowls. Ladle over the coconut broth and
+  halve 2 peeled soft-boiled eggs, adding one egg to each bowl.
+
+  Cut a quarter cucumber into matchsticks and shred 2 scallions. Pile on top with a handful
+  of cilantro and 1 sliced red chili. Halve a lime and serve half with each bowl.
+cuisine: null
+tags:
+  - soup
+  - noodles
+  - udon
+  - seafood
+  - shrimp
+  - prawn
+  - udang
+  - coconut-milk
+  - santan
+  - tofu
+  - tauhu
+  - laksa
+  - taugeh
+source:
+  author: '@justin_the_dustbin'
+  video: 026 - 10-Minute Prawn Laksa with Udon - @justin_the_dustbin.mp4
+  url: https://www.instagram.com/justin_the_dustbin/reel/DfpisYvtVZG/
+servings: 2
+time:
+  prep_minutes: 5
+  cook_minutes: 10
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Neutral oil
+    quantity: 1
+    unit: tbsp
+  - item: Laksa paste
+    quantity: 3
+    unit: tbsp
+  - item: Coconut milk
+    quantity: 400
+    unit: ml
+  - item: Water
+    quantity: 200
+    unit: ml
+  - item: Sugar
+    quantity: 1
+    unit: tsp
+  - item: Fish sauce
+    quantity: 1
+    unit: tbsp
+  - item: Tofu puffs
+    quantity: 2
+    unit: null
+    preparation: sliced
+  - item: Frozen udon
+    quantity: 400
+    unit: g
+  - item: Bean sprouts
+    quantity: 60
+    unit: g
+  - item: Cooked prawns
+    quantity: 8
+    unit: null
+    preparation: peeled
+  - item: Soft-boiled eggs
+    quantity: 2
+    unit: null
+    preparation: peeled
+  - item: Cucumber
+    quantity: 0.25
+    unit: null
+    preparation: julienned
+  - item: Scallions
+    quantity: 2
+    unit: null
+    preparation: shredded
+  - item: Cilantro
+    quantity: 1
+    unit: handful
+  - item: Red chili
+    quantity: 1
+    unit: null
+    preparation: sliced
+  - item: Lime
+    quantity: 1
+    unit: null
+    preparation: halved
+image: images/cover.jpg
+image_alt: Thick noodles lifted above orange coconut soup with a halved egg.
+cover_timestamp: 62
+steps:
+  - title: Fry the paste
+    instruction: Heat 1 tablespoon neutral oil in a saucepan over medium heat. Fry 3 tablespoons laksa
+      paste for a minute until fragrant. Stir in 400 ml coconut milk, up to 200 ml water to thin the
+      broth, 1 teaspoon sugar and 1 tablespoon fish sauce. Bring to a gentle simmer.
+    image: images/step-1.jpg
+    image_alt: Coconut milk pouring into the orange paste.
+    video_timestamp: 19
+  - title: Simmer the toppings
+    instruction: Slice 2 tofu puffs and add to the broth. Add 60 g bean sprouts and simmer until thoroughly
+      cooked. Add 8 peeled cooked prawns just long enough to heat through.
+    image: images/step-2.jpg
+    image_alt: A knife slicing a golden tofu puff.
+    video_timestamp: 43
+  - title: Loosen the noodles
+    instruction: Meanwhile, bring a second pot of water to a boil. Add 400 g frozen udon and stir
+      until the strands separate and are hot throughout. Drain and divide between two bowls.
+    image: images/step-3.jpg
+    image_alt: Chopsticks loosening udon in boiling water.
+    video_timestamp: 39
+  - title: Ladle over the broth
+    instruction: Divide the tofu, sprouts and prawns between the bowls. Ladle over the coconut broth
+      and halve 2 peeled soft-boiled eggs, adding one egg to each bowl.
+    image: images/step-4.jpg
+    image_alt: Orange broth pouring over udon, tofu, sprouts and prawns.
+    video_timestamp: 59
+  - title: Finish with fresh greens
+    instruction: Cut a quarter cucumber into matchsticks and shred 2 scallions. Pile on top with a
+      handful of cilantro and 1 sliced red chili. Halve a lime and serve half with each bowl.
+    image: images/step-5.jpg
+    image_alt: A cut lime nestled among cucumber and herbs.
+    video_timestamp: 61
+notes:
+  - The ten-minute cook assumes prepared eggs and cooked prawns. The reel adds sprouts directly to
+    the bowl. This version cooks them in the broth first.

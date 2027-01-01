@@ -1,0 +1,162 @@
+id: spanish-garlic-shrimp
+title: Spanish Garlic Shrimp
+native_title: 西班牙蒜香蝦
+romanized_title: Xi Ban Ya Suan Xiang Xia
+description: >-
+  Sliced garlic and shrimp heads turn olive oil into a rich sauce for butterflied shrimp.
+  Dip the baguette slices in the fragrant oil before toasting them.
+detailed_description: |-
+  For two servings, allow about 15 minutes to prepare the shrimp and 15 minutes
+  to cook. The portions, quantities and overall times are estimates. The reel
+  gives a cooking range for each side of the shrimp and a baking time for the bread.
+
+  Heat the oven to 230°C. Twist the heads off 10 large whole shrimp and save the
+  heads. Peel the bodies, leaving the tails on. Cut deeply along each back to
+  open the shrimp like a book, keeping the two halves attached. Remove the
+  dark vein. Toss the shrimp with salt, freshly ground black pepper and 1
+  tablespoon of dry white wine. Slice 6 garlic cloves thinly and snip 2 dried
+  red chilies into short pieces.
+
+  Put the garlic and ⅓ cup of olive oil in a cold, wide skillet. Warm over
+  medium-low heat until the garlic smells fragrant. Add the shrimp heads and
+  turn them until orange on both sides. Press the heads with tongs to release
+  their juices into the oil, then discard them. Stir in the chilies for a few
+  seconds. Keep the garlic pale gold so it stays sweet.
+
+  Let the excess wine drain from the shrimp. Stand them on their opened backs
+  first, then turn onto each side. Allow 40–90 seconds per side, depending on
+  size. Take the skillet off the heat, add another tablespoon of wine and
+  return to a gentle simmer. As soon as the shrimp are firm and opaque, transfer
+  them to a warm serving dish so they stop cooking.
+
+  Turn off the heat. With tongs, dip 6 slices of baguette in the flavored oil.
+  Spread them on a baking sheet and toast for about 5 minutes until golden.
+  Stir 1 tablespoon of chopped parsley into the remaining oil. Spoon the garlic,
+  chilies and oil over the shrimp and serve with the toast and 3 lemon wedges.
+
+cuisine: Spanish
+tags:
+  - seafood
+  - shrimp
+  - prawn
+  - udang
+  - garlic
+  - olive-oil
+  - bread
+
+source:
+  author: null
+  video: 01-Spanish-Garlic-Shrimp-DY4hxboSoBm.mp4
+  url: https://www.instagram.com/reel/DY4hxboSoBm/
+
+servings: 2
+time:
+  prep_minutes: 15
+  cook_minutes: 15
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+image_alt: Garlic shrimp in a black dish with golden baguette slices, red chilies and lemon wedges.
+cover_timestamp: 38.02
+
+ingredients:
+  - item: Large shrimp
+    quantity: 10
+    unit: null
+    notes: Buy whole, with heads and shells on
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Black pepper
+    quantity: null
+    unit: null
+    preparation: Freshly ground
+  - item: Dry white wine
+    quantity: 2
+    unit: tbsp
+    notes: Half for seasoning, half for the pan
+  - item: Garlic
+    quantity: 6
+    unit: clove
+    preparation: Thinly sliced
+  - item: Dried red chili
+    quantity: 2
+    unit: null
+    preparation: Snipped into short pieces
+  - item: Olive oil
+    quantity: 80
+    unit: ml
+    notes: About ⅓ cup
+  - item: Baguette
+    quantity: 6
+    unit: slice
+  - item: Parsley
+    quantity: 1
+    unit: tbsp
+    preparation: Chopped
+  - item: Lemon wedges
+    quantity: 3
+    unit: null
+    estimated: false
+
+steps:
+  - title: Butterfly the shrimp
+    instruction: >-
+      Preheat the oven to 230°C. Twist off and save the heads. Peel the shrimp,
+      keeping the tails on. Cut deeply down each back without cutting through.
+      Open the shrimp flat and remove the vein.
+    image: images/step-1.jpg
+    image_alt: A knife opening the back of a peeled shrimp on a board.
+    video_timestamp: 14.66
+  - title: Season and slice
+    instruction: >-
+      Toss the shrimp with salt, black pepper and half the white wine. Thinly
+      slice the garlic and cut the dried chilies into short pieces.
+    image: images/step-2.jpg
+    image_alt: Black pepper and salt scattered over the butterflied shrimp.
+    video_timestamp: 16.42
+  - title: Flavor the oil
+    instruction: >-
+      Start the garlic and olive oil in a cold skillet over medium-low heat.
+      When fragrant, add the heads and brown on both sides. Press out their juices
+      with tongs and discard the heads. Stir in the chilies until fragrant.
+    image: images/step-3.jpg
+    image_alt: Tongs pressing the orange shrimp heads into olive oil with slices of garlic.
+    video_timestamp: 23.64
+  - title: Sear and turn
+    instruction: >-
+      Drain off excess wine. Stand the shrimp on their opened backs first, then
+      cook for 40–90 seconds per side. Off the heat, add the remaining wine.
+      Simmer briefly until the shrimp are opaque and firm. Transfer to a warm dish.
+    image: images/step-4.jpg
+    image_alt: Opened shrimp turning pink in bubbling garlic and chili oil.
+    video_timestamp: 30.6
+  - title: Toast the baguette
+    instruction: >-
+      Turn off the heat. Use tongs to dip the bread in the pan oil. Arrange
+      on a baking sheet and toast at 230°C for about 5 minutes until golden.
+    duration_minutes: 5
+    image: images/step-5.jpg
+    image_alt: A slice of baguette soaking up golden oil at the edge of the skillet.
+    video_timestamp: 32.32
+  - title: Spoon over the garlic oil
+    instruction: >-
+      Stir the parsley into the oil, then spoon the garlic, chilies and oil over
+      the shrimp. Serve with the lemon wedges and toasted bread.
+    image: images/step-6.jpg
+    image_alt: A spoon pouring garlic slices and chili oil over the plated shrimp.
+    video_timestamp: 36.38
+
+notes:
+  - The reel leaves the shrimp in the pan while dipping the bread. This version moves them to a warm dish first to avoid overcooking.
+  - The captions specify 40–90 seconds per side for the shrimp and 5 minutes at 230°C for the bread.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

@@ -1,0 +1,114 @@
+id: shrimp-tofu-baby-napa
+title: One-Pan Shrimp with Tofu and Baby Napa Cabbage
+native_title: 娃娃菜豆腐蝦仁
+romanized_title: Wa Wa Cai Dou Fu Xia Ren
+description: >-
+  Tender leaves catch the garlic and chili sauce as the shrimp and tofu steam together under a lid.
+detailed_description: |-
+  For about 2 servings, allow 10 minutes for preparation and 6 minutes for cooking. Yield,
+  overall timing and unmeasured quantities are estimates.
+
+  Separate and wash the leaves of one small baby napa cabbage. Tear into wide pieces and
+  spread over the base of a shallow skillet. Drain one block of soft tofu and cut it into
+  chunks right on the leaves with a spatula.
+
+  Arrange 8 large peeled, deveined shrimp over the tofu. Mix 2 minced garlic cloves, 1
+  thinly sliced red bird’s eye chili, 1 tablespoon each of oyster sauce and light soy sauce
+  and 60 ml water. Spoon evenly over the shrimp.
+
+  Cover and cook on low heat for 6 minutes. Check that the cabbage is tender and the shrimp
+  are opaque all the way through. Cook a little longer if needed. Scatter over 1 chopped
+  scallion and serve with the pan juices.
+cuisine: null
+tags:
+  - seafood
+  - shrimp
+  - prawn
+  - udang
+  - tofu
+  - tauhu
+  - cabbage
+  - chinese-cabbage
+  - chili
+  - chilli
+  - cili-padi
+  - steamed
+  - one-pan
+source:
+  author: '@kaidon.tw'
+  video: 022 - One-Pan Shrimp, Tofu and Baby Napa Cabbage - @kaidon.tw.mp4
+  url: https://www.instagram.com/kaidon.tw/reel/DfaXrSQiKlA/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 6
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Baby napa cabbage
+    quantity: 1
+    unit: null
+    preparation: leaves separated
+  - item: Soft tofu
+    quantity: 1
+    unit: block
+    preparation: drained
+    estimated: false
+  - item: Large shrimp
+    quantity: 8
+    unit: null
+    preparation: peeled and deveined
+  - item: Garlic
+    quantity: 2
+    unit: clove
+    preparation: minced
+  - item: Red bird’s eye chili
+    quantity: 1
+    unit: null
+    preparation: thinly sliced
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+  - item: Light soy sauce
+    quantity: 1
+    unit: tbsp
+  - item: Water
+    quantity: 60
+    unit: ml
+  - item: Scallion
+    quantity: 1
+    unit: null
+    preparation: chopped
+image: images/cover.jpg
+image_alt: Pink shrimp and soft tofu in a bubbling sauce with red chili and scallion.
+cover_timestamp: 25
+steps:
+  - title: Layer the cabbage and tofu
+    instruction: Separate and wash the leaves of one small baby napa cabbage. Tear into wide pieces
+      and spread over the base of a shallow skillet. Drain one block of soft tofu and cut it into
+      chunks right on the leaves with a spatula.
+    image: images/step-1.jpg
+    image_alt: A slotted spatula cutting tofu over pale cabbage leaves.
+    video_timestamp: 6.5
+  - title: Dress the shrimp
+    instruction: Arrange 8 large peeled, deveined shrimp over the tofu. Mix 2 minced garlic cloves,
+      1 thinly sliced red bird’s eye chili, 1 tablespoon each of oyster sauce and light soy sauce
+      and 60 ml water. Spoon evenly over the shrimp.
+    image: images/step-2.jpg
+    image_alt: Chopped garlic and red chili in dark sauce spilling over raw shrimp.
+    video_timestamp: 13.7
+  - title: Cover and simmer
+    instruction: Cover and cook on low heat for 6 minutes. Check that the cabbage is tender and the
+      shrimp are opaque all the way through. Cook a little longer if needed. Scatter over 1 chopped
+      scallion and serve with the pan juices.
+    image: images/step-3.jpg
+    image_alt: Scallion scattered over the cooked shrimp and cabbage.
+    video_timestamp: 22.5
+    duration_minutes: 6
+notes:
+  - The reel specifies six minutes on low heat. The sauce proportions are suggestions. Adjust the
+    chili to taste.

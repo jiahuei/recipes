@@ -1,0 +1,153 @@
+id: fishermans-seafood-risotto
+title: Fisherman’s Seafood Risotto
+native_title: null
+romanized_title: null
+description: A pale risotto made with three broths. Add the shellfish near the end to keep them
+  tender.
+detailed_description: |-
+  The demonstration uses 250 g Carnaroli rice. For about three servings, allow 20
+  minutes of preparation and 30 minutes of cooking, assuming the stocks and cooked
+  shellfish are ready. Other amounts and times are estimates.
+
+  Strain the cooking juices from mussels and clams and combine with prawn stock to make
+  about 1 litre. Warm the mixture in a saucepan over low heat. Taste it before adding
+  salt, as the shellfish juices can be quite salty. Set aside 1 cup of the cooked,
+  shelled mussels and clams.
+
+  Mince 2 cloves of garlic, dice 200 g squid and chop 200 g peeled raw prawns. Warm the
+  garlic in olive oil in a skillet over medium heat. Give the squid a head start, then
+  add the prawns. When they begin to change color, pour in a splash of white wine. Let
+  it evaporate and lift out the seafood so it stays tender while the rice cooks.
+
+  In a wide pan, toast the rice over medium heat in a little olive oil and a small knob
+  of butter. Stir in hot stock a ladle at a time, waiting until one addition has almost
+  disappeared before adding the next. When the rice is creamy with a slight bite, return
+  the prawns and squid and cook until opaque. Fold in the mussels and clams just long
+  enough to warm them. Take the pan off the heat, stir in a thread of olive oil and
+  chopped parsley and serve while the rice still flows.
+
+cuisine: Italian
+tags:
+  - rice
+  - risotto
+  - seafood
+  - shrimp
+  - prawn
+  - udang
+  - squid
+  - sotong
+  - clams
+  - mussels
+
+source:
+  author: Adele and Giovanni
+  video: ScreenRecording_09-23-2026 20-31-44_1.MP4
+  url: null
+
+servings: 3
+time:
+  prep_minutes: 20
+  cook_minutes: 30
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 161
+
+ingredients:
+  - item: Rice
+    quantity: 250
+    unit: g
+    estimated: false
+    variety: Carnaroli
+  - item: Squid
+    quantity: 200
+    unit: g
+    preparation: Diced
+  - item: Raw prawns
+    quantity: 200
+    unit: g
+    preparation: Peeled and chopped
+  - item: Mussels
+    quantity: null
+    unit: null
+    preparation: Cooked and shelled
+    notes: Allow 1 cup of mussels and clams combined.
+  - item: Clams
+    quantity: null
+    unit: null
+    preparation: Cooked and shelled
+  - item: Prawn stock
+    quantity: null
+    unit: null
+    notes: Allow about 1 l total including the shellfish juices.
+  - item: Mussel cooking juices
+    quantity: null
+    unit: null
+    preparation: Strained
+  - item: Clam cooking juices
+    quantity: null
+    unit: null
+    preparation: Strained
+  - item: Garlic
+    quantity: 2
+    unit: clove
+    preparation: Minced
+  - item: Olive oil
+    quantity: null
+    unit: null
+  - item: Butter
+    quantity: 1
+    unit: knob
+    notes: Small
+  - item: White wine
+    quantity: 1
+    unit: splash
+  - item: Parsley
+    quantity: null
+    unit: null
+    preparation: Chopped
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+
+steps:
+  - title: Warm the stock
+    instruction: Combine prawn stock with the strained juices from cooking the mussels and clams.
+      Warm over low heat. Taste for salt before adding any more.
+    image: images/step-1.jpg
+    video_timestamp: 95
+  - title: Part-cook the seafood
+    instruction: Warm garlic and oil in a skillet. Start with the squid, then add prawns. As they
+      change color, add a splash of wine and let it evaporate. Lift the seafood out.
+    image: images/step-2.jpg
+    video_timestamp: 75
+  - title: Toast and stir
+    instruction: Toast the rice in a wide pan with a little oil and butter. Add hot stock gradually,
+      stirring and waiting until each addition is almost absorbed.
+    image: images/step-3.jpg
+    video_timestamp: 111
+  - title: Add the seafood
+    instruction: When the rice is creamy with a little bite left, return squid and prawns and cook
+      until opaque. Warm the mussels and clams through.
+    image: images/step-4.jpg
+    video_timestamp: 147
+  - title: Finish with olive oil
+    instruction: Take off the heat. Stir in a thread of olive oil and chopped parsley, then serve
+      immediately while the rice still flows.
+    image: images/step-5.jpg
+    video_timestamp: 155
+
+notes:
+  - The rice weight comes from the recording. Allow 1 cup of cooked mussels and clams in total,
+    and about 1 l for the three combined broths.
+  - The timing assumes the shellfish are cooked and their juices and the prawn stock are ready.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

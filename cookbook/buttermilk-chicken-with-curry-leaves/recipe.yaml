@@ -1,0 +1,146 @@
+id: buttermilk-chicken-with-curry-leaves
+title: Buttermilk Chicken with Curry Leaves
+native_title: null
+romanized_title: null
+cuisine: null
+tags:
+  - chicken
+  - chicken-thighs
+  - curry-leaves
+  - daun-kari
+  - chili
+  - chilli
+  - cili-padi
+  - fried
+description: >-
+  Coat crisp fried chicken thighs in a buttery evaporated milk sauce scented with garlic, bird’s
+  eye chili and curry leaves.
+detailed_description: |-
+  For about 3 servings, allow 15 minutes for prep and 20 minutes for cooking. The creator calls
+  the dish Buttermilk Chicken and uses butter and evaporated milk. Amounts, frying temperature
+  and cooking times are estimates.
+
+  Cut 500 g boneless chicken thighs into 3 cm pieces. In a bowl, mix with 1 tbsp light soy
+  sauce, 1 tsp curry powder and 1 beaten egg until evenly coated.
+
+  Spread 90 g cornstarch on a plate. Coat each piece separately and shake off any loose starch.
+
+  Heat 4 cm neutral oil in a deep pot over medium-high heat to about 175°C. Fry in two batches
+  for 4–5 minutes each, until crisp, golden and cooked through to the center. Drain on a rack.
+
+  Melt 40 g butter in a clean wok over medium heat. Add 5 minced garlic cloves, 2 thinly sliced
+  red bird’s eye chilies and the dry leaves from 2 sprigs of fresh curry leaves. Stir for 1
+  minute until fragrant.
+
+  Add 250 ml evaporated milk, 1 tsp light soy sauce and 1 tsp sugar. Turn the heat to high and
+  stir constantly until the sauce bubbles and thickly coats the spatula, about 3 minutes.
+
+  Toss the fried chicken through the sauce just long enough to coat each piece. Serve
+  immediately while the crust is crisp.
+
+source:
+  author: cook.n.plate
+  video: 008 - Buttermilk Chicken with Curry Leaves - @cook.n.plate.mp4
+  url: https://www.instagram.com/cook.n.plate/reel/DhMnZDdx-PM/
+servings: 3
+time:
+  prep_minutes: 15
+  cook_minutes: 20
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+ingredients:
+  - item: Boneless chicken thighs
+    quantity: 500
+    unit: g
+  - item: Light soy sauce
+    quantity: 1
+    unit: tbsp
+    group: Chicken
+  - item: Curry powder
+    quantity: 1
+    unit: tsp
+  - item: Egg
+    quantity: 1
+    unit: null
+  - item: Cornstarch
+    quantity: 90
+    unit: g
+  - item: Neutral oil
+    quantity: null
+    unit: null
+    notes: For frying
+  - item: Butter
+    quantity: 40
+    unit: g
+  - item: Garlic
+    quantity: 5
+    unit: clove
+  - item: Red bird’s eye chilies
+    quantity: 2
+    unit: null
+  - item: Fresh curry leaves
+    quantity: 2
+    unit: sprig
+  - item: Evaporated milk
+    quantity: 250
+    unit: ml
+  - item: Light soy sauce
+    quantity: 1
+    unit: tsp
+    group: Sauce
+  - item: Sugar
+    quantity: 1
+    unit: tsp
+
+image: images/cover.jpg
+image_alt: Golden chicken pieces coated with cream-colored sauce, red chili and curry leaves.
+cover_timestamp: 4.5
+steps:
+  - title: Season the chicken
+    instruction: Cut 500 g boneless chicken thighs into 3 cm pieces. In a bowl, mix with 1 tbsp light
+      soy sauce, 1 tsp curry powder and 1 beaten egg until evenly coated.
+    image: images/step-1.jpg
+    image_alt: Chicken tossed by hand in the orange seasoning mixture.
+    video_timestamp: 8.5
+  - title: Dredge in starch
+    instruction: Spread 90 g cornstarch on a plate. Coat each piece separately and shake off any loose
+      starch.
+    image: images/step-2.jpg
+    image_alt: Chopsticks turning a chicken piece in cornstarch.
+    video_timestamp: 12.5
+  - title: Fry in batches
+    instruction: Heat 4 cm neutral oil in a deep pot over medium-high heat to about 175°C. Fry in
+      two batches for 4–5 minutes each, until crisp, golden and cooked through to the center. Drain
+      on a rack.
+    image: images/step-3.jpg
+    image_alt: A perforated scoop lifting crisp chicken from the oil.
+    video_timestamp: 16.5
+  - title: Fry the aromatics
+    instruction: Melt 40 g butter in a clean wok over medium heat. Add 5 minced garlic cloves, 2 thinly
+      sliced red bird’s eye chilies and the dry leaves from 2 sprigs of fresh curry leaves. Stir for
+      1 minute until fragrant.
+    duration_minutes: 1
+    image: images/step-4.jpg
+    image_alt: Fresh green curry leaves, minced garlic and sliced chili in bubbling butter.
+    video_timestamp: 24.5
+  - title: Reduce the sauce
+    instruction: Add 250 ml evaporated milk, 1 tsp light soy sauce and 1 tsp sugar. Turn the heat
+      to high and stir constantly until the sauce bubbles and thickly coats the spatula, about 3 minutes.
+    duration_minutes: 3
+    image: images/step-5.jpg
+    image_alt: Thick pale sauce clinging to a spatula.
+    video_timestamp: 34.5
+  - title: Coat and serve
+    instruction: Toss the fried chicken through the sauce just long enough to coat each piece. Serve
+      immediately while the crust is crisp.
+    image: images/step-6.jpg
+    image_alt: Fried chicken folded through the thick sauce.
+    video_timestamp: 38.5
+notes:
+  - The creator calls the dish Buttermilk Chicken and uses butter and evaporated milk. Amounts, frying
+    temperature and cooking times are estimates.

@@ -1,0 +1,147 @@
+id: lemongrass-curry-pork
+title: Spicy Lemongrass Curry Pork
+native_title: 香茅咖喱肉片
+romanized_title: Xiang Mao Ga Li Rou Pian
+cuisine: null
+tags:
+  - pork
+  - lemongrass
+  - serai
+  - curry
+  - curry-leaves
+  - daun-kari
+  - chili
+  - chilli
+  - stir-fry
+source:
+  author: cook.n.plate
+  video: 015 - Spicy Lemongrass Curry Pork - @cook.n.plate.mp4
+  url: https://www.instagram.com/cook.n.plate/reel/DgMLF4Cx4lX/
+servings: 3
+time:
+  prep_minutes: 15
+  cook_minutes: 10
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Pork shoulder
+    quantity: 400
+    unit: g
+    preparation: Thinly sliced
+  - item: Curry powder
+    quantity: 2
+    unit: tsp
+    group: Pork
+  - item: Chili powder
+    quantity: 1
+    unit: tsp
+    group: Pork
+  - item: Light soy sauce
+    quantity: 1
+    unit: tbsp
+    group: Pork
+  - item: Shallots
+    quantity: 4
+    unit: null
+    preparation: Sliced
+  - item: Lemongrass
+    quantity: 3
+    unit: stalk
+  - item: Garlic
+    quantity: 4
+    unit: clove
+    preparation: Minced
+  - item: Red chilies
+    quantity: 2
+    unit: null
+    preparation: Sliced
+  - item: Neutral oil
+    quantity: 2
+    unit: tbsp
+  - item: Curry leaves
+    quantity: 1
+    unit: sprig
+    preparation: Leaves stripped
+  - item: Light soy sauce
+    quantity: 2
+    unit: tsp
+    group: Sauce
+  - item: Sugar
+    quantity: 1
+    unit: tsp
+    group: Sauce
+  - item: Curry powder
+    quantity: 1
+    unit: tbsp
+    group: Sauce
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+    group: Sauce
+  - item: Water
+    quantity: 60
+    unit: ml
+    group: Sauce
+description: Thin pork slices take on two layers of curry powder, first in the seasoning and again
+  as the sauce cooks down. Sliced and bruised lemongrass perfume the wok.
+detailed_description: |-
+  For 3 servings, plan on about 15 minutes of prep and 10 minutes of cooking. Amounts and yield are estimates.
+
+  The reel labels the seasonings but gives no weights. Pork shoulder is a suggested cut. Leave the larger pieces of lemongrass on the side when eating.
+
+  Toss 400 g thinly sliced pork shoulder with 2 teaspoons curry powder, 1 teaspoon chili powder and 1 tablespoon light soy sauce. Set aside while preparing the aromatics.
+
+  Trim 3 stalks of lemongrass and strip the tough outer layers. Slice the tender bases into fine rounds. Cut the upper stalks into short lengths and bruise with a pestle. Slice 4 shallots and 2 red chilies and mince 4 garlic cloves.
+
+  Heat 2 tablespoons neutral oil in a wok over medium heat. Stir-fry the shallots, both cuts of lemongrass, garlic and chilies for about 3 minutes until fragrant and softened.
+
+  Raise the heat to medium-high. Spread the pork over the hot surface and stir-fry for about 4 minutes, separating the slices. When they turn opaque, strip the leaves from 1 sprig of curry leaves and toss them in.
+
+  Add 2 teaspoons light soy sauce, 1 teaspoon sugar, 1 tablespoon each of curry powder and oyster sauce and 60 ml water. Stir-fry for about 3 minutes until the pork is cooked through and the sauce coats the slices. Remove the bruised stalks and serve hot.
+image: images/cover.jpg
+image_alt: Curled pork slices with lemongrass and curry leaves in a brown bowl.
+cover_timestamp: 47.5
+steps:
+  - title: Season the pork
+    instruction: Toss 400 g thinly sliced pork shoulder with 2 teaspoons curry powder, 1 teaspoon
+      chili powder and 1 tablespoon light soy sauce. Set aside while preparing the aromatics.
+    image: images/step-1.jpg
+    image_alt: Soy sauce and red spices on thin pork slices.
+    video_timestamp: 12.5
+  - title: Prepare the aromatics
+    instruction: Trim 3 stalks of lemongrass and strip the tough outer layers. Slice the tender
+      bases into fine rounds. Cut the upper stalks into short lengths and bruise with a pestle.
+      Slice 4 shallots and 2 red chilies and mince 4 garlic cloves.
+    image: images/step-2.jpg
+    image_alt: A lemongrass stalk beside thinly sliced rings.
+    video_timestamp: 17.5
+  - title: Fry until fragrant
+    instruction: Heat 2 tablespoons neutral oil in a wok over medium heat. Stir-fry the shallots,
+      both cuts of lemongrass, garlic and chilies for about 3 minutes until fragrant and softened.
+    image: images/step-3.jpg
+    image_alt: Shallots, sliced chili and lemongrass frying in a wok.
+    video_timestamp: 25.5
+    duration_minutes: 3
+  - title: Add pork and leaves
+    instruction: Raise the heat to medium-high. Spread the pork over the hot surface and stir-fry
+      for about 4 minutes, separating the slices. When they turn opaque, strip the leaves from
+      1 sprig of curry leaves and toss them in.
+    image: images/step-4.jpg
+    image_alt: Green curry leaves scattered over spiced pork.
+    video_timestamp: 34.4
+    duration_minutes: 4
+  - title: Reduce to a glaze
+    instruction: Add 2 teaspoons light soy sauce, 1 teaspoon sugar, 1 tablespoon each of curry
+      powder and oyster sauce and 60 ml water. Stir-fry for about 3 minutes until the pork is
+      cooked through and the sauce coats the slices. Remove the bruised stalks and serve hot.
+    image: images/step-5.jpg
+    image_alt: A thick orange glaze coating the pork and aromatics.
+    video_timestamp: 43.5
+    duration_minutes: 3
+notes:
+  - The reel labels the seasonings but gives no weights. Pork shoulder is a suggested cut. Leave
+    the larger pieces of lemongrass on the side when eating.

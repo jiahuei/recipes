@@ -1,0 +1,139 @@
+id: creamy-mushroom-chicken
+title: Creamy Mushroom Chicken Thighs
+native_title: null
+romanized_title: null
+description: >-
+  A thin cornstarch coating crisps the skin on chicken thighs before they go back into the pan for
+  a final basting with Parmesan mushroom sauce.
+detailed_description: |-
+  For about 3 servings, allow 10 minutes for preparation and 20 minutes for cooking. Yield,
+  overall timing and unmeasured quantities are estimates.
+
+  Toss 3 boneless skin-on chicken thighs with 1 teaspoon each of garlic powder and onion
+  powder, black pepper to taste and ¼ teaspoon MSG. Dredge in 60 g cornstarch and shake off
+  the excess.
+
+  Lay the thighs skin down in a wide nonstick skillet over medium heat. Fry for about 6
+  minutes until crisp and golden. Turn and cook for another 5 minutes or until cooked
+  through. Transfer to a clean plate and pour off excess fat.
+
+  Melt 1 tablespoon butter in the same pan over medium-high heat. Sauté 200 g sliced
+  mushrooms for 2 minutes. Stir in the remaining teaspoon each of garlic and onion powder, ½
+  teaspoon paprika and 1 teaspoon Italian seasoning.
+
+  Pour in 120 ml chicken stock and 180 ml heavy cream. Bring to a gentle simmer, lower the
+  heat and stir in 30 g grated Parmesan. Cook for a few minutes until the sauce coats a
+  spoon.
+
+  Return the chicken to the pan and spoon sauce over the thighs until hot. Serve over 3 cups
+  of hot steamed rice, divided among three plates.
+cuisine: null
+tags:
+  - chicken
+  - chicken-thighs
+  - mushrooms
+  - cream
+  - parmesan
+  - one-pan
+source:
+  author: '@geniuseatss'
+  video: 025 - 30-Minute Creamy Mushroom Chicken - @geniuseatss.mp4
+  url: https://www.instagram.com/geniuseatss/reel/DfftLqezxD9/
+servings: 3
+time:
+  prep_minutes: 10
+  cook_minutes: 20
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Chicken thighs
+    quantity: 3
+    unit: null
+    preparation: boneless, skin on
+  - item: Garlic powder
+    quantity: 2
+    unit: tsp
+  - item: Onion powder
+    quantity: 2
+    unit: tsp
+  - item: Black pepper
+    quantity: null
+    unit: null
+  - item: MSG
+    quantity: 0.25
+    unit: tsp
+  - item: Cornstarch
+    quantity: 60
+    unit: g
+  - item: Butter
+    quantity: 1
+    unit: tbsp
+  - item: Mushrooms
+    quantity: 200
+    unit: g
+    preparation: sliced
+  - item: Paprika
+    quantity: 0.5
+    unit: tsp
+  - item: Italian seasoning
+    quantity: 1
+    unit: tsp
+  - item: Chicken stock
+    quantity: 120
+    unit: ml
+  - item: Heavy cream
+    quantity: 180
+    unit: ml
+  - item: Parmesan
+    quantity: 30
+    unit: g
+    preparation: grated
+  - item: Steamed rice
+    quantity: 3
+    unit: cup
+    preparation: hot
+image: images/cover.jpg
+image_alt: Chicken thighs covered in creamy mushroom sauce on white rice.
+cover_timestamp: 0.5
+steps:
+  - title: Coat the chicken
+    instruction: Toss 3 boneless skin-on chicken thighs with 1 teaspoon each of garlic powder and
+      onion powder, black pepper to taste and ¼ teaspoon MSG. Dredge in 60 g cornstarch and shake
+      off the excess.
+    image: images/step-1.jpg
+    image_alt: A coated thigh lifted from a dish of cornstarch.
+    video_timestamp: 13.5
+  - title: Crisp the skin
+    instruction: Lay the thighs skin down in a wide nonstick skillet over medium heat. Fry for about
+      6 minutes until crisp and golden. Turn and cook for another 5 minutes or until cooked through.
+      Transfer to a clean plate and pour off excess fat.
+    image: images/step-2.jpg
+    image_alt: Golden chicken skin as a thigh is lifted from the skillet.
+    video_timestamp: 19.4
+  - title: Season the mushrooms
+    instruction: Melt 1 tablespoon butter in the same pan over medium-high heat. Sauté 200 g sliced
+      mushrooms for 2 minutes. Stir in the remaining teaspoon each of garlic and onion powder, ½ teaspoon
+      paprika and 1 teaspoon Italian seasoning.
+    image: images/step-3.jpg
+    image_alt: Paprika and powdered seasonings on browned mushroom slices.
+    video_timestamp: 27.7
+    duration_minutes: 2
+  - title: Simmer the sauce
+    instruction: Pour in 120 ml chicken stock and 180 ml heavy cream. Bring to a gentle simmer, lower
+      the heat and stir in 30 g grated Parmesan. Cook for a few minutes until the sauce coats a spoon.
+    image: images/step-4.jpg
+    image_alt: Grated cheese falling into the cream sauce.
+    video_timestamp: 33.5
+  - title: Baste and serve
+    instruction: Return the chicken to the pan and spoon sauce over the thighs until hot. Serve over
+      3 cups of hot steamed rice, divided among three plates.
+    image: images/step-5.jpg
+    image_alt: A spoon spreading mushroom sauce over the chicken.
+    video_timestamp: 37.5
+notes:
+  - The reel allows 30 minutes overall and calls for two minutes to sauté the mushrooms. This version
+    uses boneless thighs to fit that timing.

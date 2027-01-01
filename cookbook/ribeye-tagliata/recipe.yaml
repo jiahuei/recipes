@@ -1,0 +1,140 @@
+id: ribeye-tagliata
+title: Ribeye Tagliata
+native_title: null
+romanized_title: null
+description: Orange-dressed tomatoes, peppery arugula and shavings of Parmesan balance rich slices
+  of ribeye.
+detailed_description: |-
+  This version uses one large ribeye of about 450 g for two people. The quantities
+  and yield are estimates. Allow roughly 10 minutes for prep, 10 minutes for
+  cooking and another 5–10 minutes for resting.
+
+  Pat the ribeye dry and season both sides generously with salt and cracked black
+  pepper. Heat a heavy steel or cast iron skillet over medium-high heat. Sear the
+  steak for 2–3 minutes on each side to form a brown crust. Add 1 tablespoon of
+  butter and three peeled garlic cloves. Tilt the pan slightly and spoon the
+  foaming butter over the meat until the center reaches 63°C. Transfer to a board
+  and leave it to rest for 5–10 minutes.
+
+  While the meat rests, halve 1 cup of cherry tomatoes. Toss them in a bowl with
+  the juice of half an orange, a drizzle of extra virgin olive oil, salt and
+  pepper. Let their juices collect in the bottom of the bowl.
+
+  Drizzle a platter with more olive oil and a little balsamic vinegar. Arrange the
+  tomatoes on the platter, slice the steak across the grain and lay it alongside.
+  Top with two handfuls of arugula and shavings of Parmesan. Spoon over the juices
+  from the tomato bowl and serve.
+
+cuisine: Italian
+tags:
+  - beef
+  - steak
+  - tomato
+  - arugula
+  - rocket
+  - parmesan
+  - pan-seared
+
+source:
+  author: Force of Nature Meats
+  video: ScreenRecording_09-19-2026 23-54-25_1.MP4
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 10
+  resting_minutes: 10
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 49
+
+ingredients:
+  - item: Ribeye steak
+    quantity: 450
+    unit: g
+    notes: One large steak
+
+  - item: Salt
+    quantity: null
+    unit: null
+
+  - item: Black pepper
+    quantity: null
+    unit: null
+    preparation: Cracked
+
+  - item: Butter
+    quantity: 1
+    unit: tbsp
+
+  - item: Garlic
+    quantity: 3
+    unit: clove
+    preparation: Peeled
+
+  - item: Cherry tomatoes
+    quantity: 1
+    unit: cup
+    preparation: Halved
+
+  - item: Orange
+    quantity: 0.5
+    unit: null
+    preparation: Juiced
+
+  - item: Extra virgin olive oil
+    quantity: null
+    unit: null
+
+  - item: Balsamic vinegar
+    quantity: null
+    unit: null
+
+  - item: Arugula
+    quantity: 2
+    unit: handful
+
+  - item: Parmesan
+    quantity: null
+    unit: null
+    preparation: Shaved
+
+steps:
+  - title: Season the steak
+    instruction: Pat the ribeye dry and season generously on both sides. Heat a heavy steel or
+      cast iron skillet.
+    image: images/step-1.jpg
+    video_timestamp: 14
+
+  - title: Sear and rest
+    instruction: Sear for 2–3 minutes per side to start. Add the butter and garlic cloves. Baste
+      with the foaming butter and continue cooking to 63°C. Rest for 5–10 minutes.
+    image: images/step-2.jpg
+    video_timestamp: 22
+
+  - title: Marinate the tomatoes
+    instruction: Toss the halved tomatoes with orange juice, olive oil, salt and pepper. Let them
+      sit while the meat rests.
+    image: images/step-3.jpg
+    video_timestamp: 30
+
+  - title: Build the platter
+    instruction: Drizzle the platter with olive oil and balsamic vinegar. Add tomatoes, sliced
+      steak, arugula and shaved Parmesan. Spoon over the tomato juices.
+    image: images/step-4.jpg
+    video_timestamp: 46
+
+notes:
+  - The video shows whole garlic cloves and butter in the skillet. A tablespoon of prepared garlic
+    butter can replace both.
+  - The first sear takes 2–3 minutes per side. Total cooking time depends on steak thickness.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

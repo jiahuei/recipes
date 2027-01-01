@@ -1,0 +1,137 @@
+id: golden-garlic-egg-pasta
+title: Garlic Confit Carbonara
+native_title: null
+romanized_title: null
+description: Garlic cooked until soft and golden melts into an egg yolk and cheese sauce. Toss
+  the pasta off the heat.
+detailed_description: |-
+  This adaptation serves about two. Allow roughly 10 minutes for prep and 20
+  minutes for cooking. The video shows three yolks. The other amounts are
+  estimates drawn from the demonstration and a viewer’s notes. This version uses
+  pasteurized yolks and less butter than the viewer suggests.
+
+  Put 12–15 peeled garlic cloves in a small pan with about ½ cup of olive oil.
+  Cook gently over low heat until golden and soft enough to crush with a fork.
+  Lift out the garlic and save the fragrant oil. Meanwhile, boil 200 g of
+  spaghetti in salted water until al dente. Before draining, reserve about ¼ cup
+  of pasta water.
+
+  In a large bowl, mash the soft garlic with 2 tablespoons of butter, three
+  pasteurized egg yolks, chopped parsley, chili flakes to taste and ½ cup of
+  finely grated Parmesan. Mix in a little of the warm garlic oil. Whisk in the
+  warm pasta water gradually, using only enough to make the sauce smooth and
+  glossy.
+
+  Toss the hot drained spaghetti with the sauce in the bowl, away from direct heat
+  so the yolks stay creamy. Loosen with a little more of the reserved water if
+  needed. Serve at once with extra Parmesan.
+
+cuisine: null
+tags:
+  - pasta
+  - spaghetti
+  - garlic
+  - eggs
+  - parmesan
+
+source:
+  author: Matthewlud
+  video: ScreenRecording_09-01-2026 00-30-28_1.mov
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 20
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 12
+
+ingredients:
+  - item: Spaghetti
+    quantity: 200
+    unit: g
+
+  - item: Garlic
+    quantity: 12
+    unit: clove
+    preparation: Peeled
+    quantity_max: 15
+
+  - item: Olive oil
+    quantity: 0.5
+    unit: cup
+    notes: About enough to cover the garlic in a small pan
+
+  - item: Butter
+    quantity: 2
+    unit: tbsp
+
+  - item: Egg yolk
+    quantity: 3
+    unit: null
+    variety: Pasteurized
+    estimated: false
+
+  - item: Parmesan
+    quantity: 0.5
+    unit: cup
+    preparation: Finely grated
+    notes: Plus more to serve
+
+  - item: Parsley
+    quantity: null
+    unit: null
+    preparation: Chopped
+
+  - item: Chili flakes
+    quantity: null
+    unit: null
+
+  - item: Salt
+    quantity: null
+    unit: null
+
+  - item: Pasta cooking water
+    quantity: 0.25
+    unit: cup
+    notes: Add gradually as needed
+
+steps:
+  - title: Soften the garlic
+    instruction: Gently cook the garlic in olive oil over low heat until soft and golden. Lift
+      out the cloves and reserve the oil. Boil spaghetti in salted water until al dente and reserve
+      about ¼ cup of the cooking water.
+    image: images/step-1.jpg
+    video_timestamp: 14
+
+  - title: Mash the sauce
+    instruction: Mash garlic with butter, yolks, parsley, chili flakes, Parmesan and some of the
+      warm garlic oil.
+    image: images/step-2.jpg
+    video_timestamp: 4
+
+  - title: Loosen gradually
+    instruction: Whisk in warm pasta water a little at a time, up to ¼ cup, to form a smooth,
+      glossy sauce.
+    image: images/step-3.jpg
+    video_timestamp: 8
+
+  - title: Toss off heat
+    instruction: Toss with the hot drained spaghetti away from direct heat. Adjust with a splash
+      of pasta water and finish with extra Parmesan.
+    image: images/step-4.jpg
+    video_timestamp: 10
+
+notes:
+  - The recording shows three yolks. A viewer suggests 12–15 cloves, about ½ cup of oil and half
+    a stick of butter. This adaptation uses 2 tbsp of butter and pasteurized yolks.
+  - The video shows the garlic cooking after the plated pasta. Prepare the garlic first so it
+    is ready when the pasta is hot.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true

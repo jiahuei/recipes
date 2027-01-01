@@ -1,0 +1,139 @@
+id: apple-onion-braised-pork
+title: Apple and Onion Braised Pork
+native_title: 果香洋蔥燒肉
+romanized_title: Guo Xiang Yang Cong Shao Rou
+description: Pork steaks brown first, then braise over sliced apple, garlic and onion. Spoon the
+  sweet and savory pan juices over the sliced meat.
+detailed_description: |-
+  For about two servings, allow 10 minutes to prep and 25 minutes to cook. The cook shows
+  two pork steaks and gives the sauce proportions and covered cooking time. Other amounts
+  and times are estimates.
+
+  Core and thinly slice 1 apple, leaving the skin on. Slice 1 onion and 3 garlic cloves.
+  Rub 2 pork steaks with a pinch each of salt and black pepper.
+
+  Mix 2 tbsp fish sauce, 3 tbsp soy sauce, 3 tbsp rice wine, 1 tbsp oyster sauce and 1 tsp
+  sugar in a small jug until the sugar dissolves.
+
+  Heat a nonstick skillet over medium-high heat. Sear the steaks until golden on both
+  sides but still only partly cooked, about 3 minutes per side. Transfer to a plate.
+
+  Stir the garlic and onion in the rendered fat over medium heat for about 4 minutes,
+  until fragrant and partly translucent. Layer the apple on top and return the pork.
+
+  Pour over the sauce. Cover and simmer on low for 15 minutes, turning the steaks halfway
+  through. The apples should soften and the pork should be cooked through.
+
+  Slice the pork across the grain, arrange on a platter and spoon over some of the pan
+  sauce. Sprinkle with 1 tsp white sesame seeds and serve with the softened fruit and
+  onion.
+cuisine: null
+tags:
+  - pork
+  - apple
+  - onion
+  - braised
+source:
+  author: imvan.vn
+  video: 036 - Apple and Onion Braised Pork - @imvan.vn.mp4
+  url: https://www.instagram.com/imvan.vn/reel/DfRyoAMTYn9/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 25
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Apple
+    quantity: 1
+    unit: null
+  - item: Onion
+    quantity: 1
+    unit: null
+  - item: Garlic
+    quantity: 3
+    unit: clove
+  - item: Pork steaks
+    quantity: 2
+    unit: null
+    estimated: false
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: A pinch
+  - item: Black pepper
+    quantity: null
+    unit: null
+    notes: A pinch
+  - item: Fish sauce
+    quantity: 2
+    unit: tbsp
+    estimated: false
+  - item: Soy sauce
+    quantity: 3
+    unit: tbsp
+    estimated: false
+  - item: Rice wine
+    quantity: 3
+    unit: tbsp
+    estimated: false
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+    estimated: false
+  - item: Sugar
+    quantity: 1
+    unit: tsp
+    estimated: false
+  - item: White sesame seeds
+    quantity: 1
+    unit: tsp
+image: images/cover.jpg
+image_alt: Sliced pork steaks sprinkled with sesame on a white platter.
+cover_timestamp: 40.7
+steps:
+  - title: Season the steaks
+    instruction: Core and thinly slice 1 apple, leaving the skin on. Slice 1 onion and 3 garlic cloves.
+      Rub 2 pork steaks with a pinch each of salt and black pepper.
+    image: images/step-1.jpg
+    image_alt: Onion and red apple sliced on the board.
+    video_timestamp: 3.8
+  - title: Stir the sauce
+    instruction: Mix 2 tbsp fish sauce, 3 tbsp soy sauce, 3 tbsp rice wine, 1 tbsp oyster sauce and
+      1 tsp sugar in a small jug until the sugar dissolves.
+    image: images/step-2.jpg
+    image_alt: Dark sauce in a glass measuring jug.
+    video_timestamp: 14.3
+  - title: Brown both sides
+    instruction: Heat a nonstick skillet over medium-high heat. Sear the steaks until golden on both
+      sides but still only partly cooked, about 3 minutes per side. Transfer to a plate.
+    image: images/step-3.jpg
+    image_alt: Pork browning in the skillet.
+    video_timestamp: 17.7
+    duration_minutes: 6
+  - title: Soften the onion
+    instruction: Stir the garlic and onion in the rendered fat over medium heat for about 4 minutes,
+      until fragrant and partly translucent. Layer the apple on top and return the pork.
+    image: images/step-4.jpg
+    image_alt: Seared pork returned to the sliced apple.
+    video_timestamp: 25.3
+    duration_minutes: 4
+  - title: Braise gently
+    instruction: Pour over the sauce. Cover and simmer on low for 15 minutes, turning the steaks halfway
+      through. The apples should soften and the pork should be cooked through.
+    image: images/step-5.jpg
+    image_alt: Pork simmering in amber sauce.
+    video_timestamp: 30.4
+    duration_minutes: 15
+  - title: Slice and dress
+    instruction: Slice the pork across the grain, arrange on a platter and spoon over some of the pan
+      sauce. Sprinkle with 1 tsp white sesame seeds and serve with the softened fruit and onion.
+    image: images/step-6.jpg
+    image_alt: Sliced pork transferred to a platter.
+    video_timestamp: 37
+notes:
+  - The sauce is concentrated. Taste before adding any extra salt.

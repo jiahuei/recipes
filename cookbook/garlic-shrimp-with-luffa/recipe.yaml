@@ -1,0 +1,105 @@
+id: garlic-shrimp-with-luffa
+title: Garlic Shrimp with Luffa
+native_title: 丝瓜焖虾仁
+romanized_title: Si Gua Men Xia Ren
+description: Tender chunks of luffa release their own juices beneath shrimp and minced garlic. Start
+  with a cold wok.
+detailed_description: |-
+  Allow about 10 minutes to prepare two portions and 5 minutes to cook. This version
+  estimates 1 young luffa and about 15 large peeled shrimp. The demonstration gives the
+  seasoning in spoonfuls and the time under the lid.
+
+  Peel the luffa or an angled gourd, cut it into generous chunks and spread them across the
+  bottom of a cold wok. Arrange the shrimp over the gourd so they sit above its juices.
+  Spread 2 large spoonfuls of minced garlic in oil over the shrimp, including the oil.
+
+  Drizzle over ½ spoonful of light soy sauce, a squeeze of oyster sauce and ½ spoonful of
+  water. Cover and cook over medium-low heat for about 5 minutes. The gourd will release
+  more liquid as it softens. When the shrimp are opaque throughout and the gourd is tender,
+  toss everything gently in the garlicky juices and serve hot.
+
+cuisine: Chinese
+tags:
+  - seafood
+  - shrimp
+  - prawn
+  - udang
+  - luffa
+  - petola
+  - garlic
+
+source:
+  author: 美食美客
+  video: ScreenRecording_08-27-2026 10-48-17_1.MP4
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 5
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 20
+
+ingredients:
+  - item: Luffa
+    quantity: 1
+    unit: null
+    preparation: Peeled and cut into chunks
+    notes: Choose a young gourd
+    alternatives:
+      - Angled gourd
+  - item: Shrimp
+    quantity: 15
+    unit: null
+    preparation: Peeled
+    notes: Large
+  - item: Garlic in oil
+    preparation: Minced
+    quantity: 2
+    unit: spoonful
+    notes: Use a large spoon and include the oil
+    estimated: false
+  - item: Light soy sauce
+    quantity: 0.5
+    unit: spoonful
+    estimated: false
+  - item: Oyster sauce
+    quantity: null
+    unit: null
+    notes: A squeeze
+  - item: Water
+    quantity: 0.5
+    unit: spoonful
+    estimated: false
+
+steps:
+  - title: Prepare the gourd
+    instruction: Peel the luffa, cut into generous chunks and spread over the base of a cold wok.
+    image: images/step-1.jpg
+    video_timestamp: 6
+  - title: Layer the shrimp
+    instruction: Arrange shrimp on the luffa. Spoon the garlic and its oil over the top.
+    image: images/step-2.jpg
+    video_timestamp: 9
+  - title: Season and cover
+    instruction: Drizzle with light soy, oyster sauce and water. Cover and cook over medium-low heat
+      for about 5 minutes, until the shrimp are opaque and the gourd is tender. Toss gently and serve.
+    duration_minutes: 5
+    image: images/step-3.jpg
+    video_timestamp: 12
+
+notes:
+  - The shrimp count is an estimate. The caption does not give a clear count. The cook measures the
+    garlic, soy sauce and water in spoonfuls.
+  - Start with a cold wok. The luffa supplies most of the cooking liquid.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

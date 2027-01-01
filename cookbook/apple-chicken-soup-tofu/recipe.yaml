@@ -1,0 +1,141 @@
+id: apple-chicken-soup-tofu
+title: Waterless Apple Chicken Soup with Tofu
+native_title: 无水苹果炖鸡
+romanized_title: Wu Shui Ping Guo Dun Ji
+description: Marinated chicken legs steam over apple, tomatoes and napa cabbage. The juices collect
+  in the pot to make a broth for the tofu.
+detailed_description: |-
+  For about two servings, allow 15 minutes to prep, 30 minutes to marinate and 45–50
+  minutes to cook. The clip shows two chicken legs and gives the marinating and cooking
+  times. The other quantities are estimates.
+
+  Rub 2 skin-on chicken leg quarters with 1 tbsp Shaoxing wine, 1 tsp sesame oil and ½ tsp
+  salt. Refrigerate for 30 minutes.
+
+  Arrange 1 cored, sliced apple in a snug heavy pot. Add 1 onion in wedges, 1 chopped
+  carrot, 150 g peeled, chopped daikon and 8 cherry tomatoes. Chop 300 g napa cabbage and
+  scatter most over the tomatoes, reserving a handful.
+
+  Lay the chicken skin side up on the cabbage. Cover tightly and cook over low heat for 40
+  minutes without adding water. Keep the lid on to trap the steam as the produce releases
+  its juices.
+
+  Nestle 150 g cubed tofu around the chicken and add the reserved cabbage. Cover and
+  simmer for 5–10 minutes, until the tofu is hot and the chicken is cooked through at the
+  bone.
+
+  Baste the legs with the broth and scatter over 1 tbsp goji berries and the leaves from 2
+  sprigs of cilantro. Divide the chicken, vegetables, tofu and broth between two bowls.
+cuisine: null
+tags:
+  - soup
+  - chicken
+  - apple
+  - cabbage
+  - chinese-cabbage
+  - tofu
+  - tauhu
+  - one-pot
+source:
+  author: carrieathomee
+  video: 031 - Waterless Apple Chicken Soup - @carrieathomee.mp4
+  url: https://www.instagram.com/carrieathomee/reel/Dfe0idmz3pb/
+servings: 2
+time:
+  prep_minutes: 15
+  cook_minutes: 50
+  resting_minutes: 0
+  marinating_minutes: 30
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Chicken leg quarters
+    quantity: 2
+    unit: null
+    estimated: false
+    preparation: Skin on
+  - item: Shaoxing wine
+    quantity: 1
+    unit: tbsp
+  - item: Sesame oil
+    quantity: 1
+    unit: tsp
+  - item: Salt
+    quantity: 0.5
+    unit: tsp
+  - item: Apple
+    quantity: 1
+    unit: null
+    preparation: Cored and sliced
+  - item: Onion
+    quantity: 1
+    unit: null
+    preparation: Cut into wedges
+  - item: Carrot
+    quantity: 1
+    unit: null
+    preparation: Chopped
+  - item: Daikon
+    quantity: 150
+    unit: g
+    preparation: Peeled and chopped
+  - item: Cherry tomatoes
+    quantity: 8
+    unit: null
+  - item: Napa cabbage
+    quantity: 300
+    unit: g
+    preparation: Chopped
+  - item: Tofu
+    quantity: 150
+    unit: g
+    preparation: Cubed
+  - item: Goji berries
+    quantity: 1
+    unit: tbsp
+  - item: Cilantro
+    quantity: 2
+    unit: sprig
+image: images/cover.jpg
+image_alt: Chicken topped with cilantro and goji berries beside tofu.
+cover_timestamp: 39.5
+steps:
+  - title: Marinate the legs
+    instruction: Rub 2 skin-on chicken leg quarters with 1 tbsp Shaoxing wine, 1 tsp sesame oil and
+      ½ tsp salt. Refrigerate for 30 minutes.
+    image: images/step-1.jpg
+    image_alt: Seasoning rubbed into skin-on chicken legs.
+    video_timestamp: 9.5
+    duration_minutes: 30
+  - title: Layer the produce
+    instruction: Arrange 1 cored, sliced apple in a snug heavy pot. Add 1 onion in wedges, 1 chopped
+      carrot, 150 g peeled, chopped daikon and 8 cherry tomatoes. Chop 300 g napa cabbage and scatter
+      most over the tomatoes, reserving a handful.
+    image: images/step-2.jpg
+    image_alt: Cherry tomatoes scattered over vegetables.
+    video_timestamp: 16.4
+  - title: Cook in the released juices
+    instruction: Lay the chicken skin side up on the cabbage. Cover tightly and cook over low heat
+      for 40 minutes without adding water. Keep the lid on to trap the steam as the produce releases
+      its juices.
+    image: images/step-3.jpg
+    image_alt: Two chicken legs resting on cabbage.
+    video_timestamp: 21.6
+    duration_minutes: 40
+  - title: Warm the tofu
+    instruction: Nestle 150 g cubed tofu around the chicken and add the reserved cabbage. Cover and
+      simmer for 5–10 minutes, until the tofu is hot and the chicken is cooked through at the bone.
+    image: images/step-4.jpg
+    image_alt: Tofu cubes beside chicken and fresh cabbage.
+    video_timestamp: 29
+    duration_minutes: 10
+  - title: Spoon over the broth
+    instruction: Baste the legs with the broth and scatter over 1 tbsp goji berries and the leaves
+      from 2 sprigs of cilantro. Divide the chicken, vegetables, tofu and broth between two bowls.
+    image: images/step-5.jpg
+    image_alt: Goji berries scattered over the golden chicken.
+    video_timestamp: 36.7
+notes:
+  - Use a low flame and a tight lid to prevent scorching. The small flame is visible in the recording.

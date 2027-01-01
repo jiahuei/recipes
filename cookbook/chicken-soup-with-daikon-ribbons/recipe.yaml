@@ -1,0 +1,113 @@
+id: chicken-soup-with-daikon-ribbons
+title: Chicken Soup with Daikon Ribbons
+native_title: 麗群流蘿蔔燉雞
+romanized_title: Li Qun Liu Luo Bo Dun Ji
+cuisine: null
+tags:
+  - soup
+  - chicken
+  - chicken-thighs
+  - daikon
+  - white-radish
+description: >-
+  A vegetable peeler turns daikon into wide ribbons. Toss them in rendered chicken fat before
+  pouring in hot water for a cloudy golden broth.
+detailed_description: |-
+  For about 2 servings, allow 10 minutes for prep and 25 minutes for cooking. The cook blanches
+  bone-in thigh pieces and specifies a 10-minute covered simmer. The other times and amounts are
+  estimates. Salt is an optional addition.
+
+  Peel 1 daikon weighing about 500 g. Run a vegetable peeler lengthwise over it to make wide,
+  thin ribbons. Turn the root frequently so it rests flat on the board.
+
+  Blanch 450 g bone-in chicken thigh pieces, cut about 3 cm across, in boiling water for 2
+  minutes. Drain and pat dry. Heat 1 tsp neutral oil in a wide deep pan over medium-high heat.
+  Fry the chicken skin side down first, turning until lightly golden and the fat renders, about
+  6 minutes.
+
+  Add the daikon and toss in the chicken fat for about 2 minutes until it starts to wilt. Add 2
+  tbsp rice wine and white pepper to taste.
+
+  Pour in 800 ml hot water and bring to a boil. Cover and maintain a lively simmer for 10
+  minutes. Check that the chicken is cooked through and the ribbons are silky and translucent.
+  Cook longer if needed. Taste, add salt if desired and serve hot.
+
+source:
+  author: yu_map.tag
+  video: 009 - Chicken Soup with Daikon Ribbons - @yu_map.tag.mp4
+  url: https://www.instagram.com/yu_map.tag/reel/DhFfDucP25S/
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 25
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+ingredients:
+  - item: Daikon
+    quantity: 1
+    unit: null
+    notes: About 500 g
+  - item: Bone-in chicken thighs
+    quantity: 450
+    unit: g
+    preparation: Chopped into small pieces
+  - item: Neutral oil
+    quantity: 1
+    unit: tsp
+  - item: Rice wine
+    quantity: 2
+    unit: tbsp
+  - item: White pepper
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Hot water
+    quantity: 800
+    unit: ml
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste, if needed
+    optional: true
+
+image: images/cover.jpg
+image_alt: Chopsticks lifting translucent ribbons of daikon from golden chicken soup.
+cover_timestamp: 2.5
+steps:
+  - title: Shave the daikon
+    instruction: Peel 1 daikon weighing about 500 g. Run a vegetable peeler lengthwise over it to
+      make wide, thin ribbons. Turn the root frequently so it rests flat on the board.
+    image: images/step-1.jpg
+    image_alt: A thin ribbon shaved from a whole daikon.
+    video_timestamp: 13.7
+  - title: Blanch and brown the chicken
+    instruction: Blanch 450 g bone-in chicken thigh pieces, cut about 3 cm across, in boiling water
+      for 2 minutes. Drain and pat dry. Heat 1 tsp neutral oil in a wide deep pan over medium-high
+      heat. Fry the chicken skin side down first, turning until lightly golden and the fat renders,
+      about 6 minutes.
+    image: images/step-2.jpg
+    image_alt: Bone-in chicken pieces browning in a wide pan.
+    video_timestamp: 16.9
+  - title: Coat the ribbons
+    instruction: Add the daikon and toss in the chicken fat for about 2 minutes until it starts to
+      wilt. Add 2 tbsp rice wine and white pepper to taste.
+    duration_minutes: 2
+    image: images/step-3.jpg
+    image_alt: Daikon ribbons tossed through the rendered chicken fat.
+    video_timestamp: 20.5
+  - title: Simmer under a lid
+    instruction: Pour in 800 ml hot water and bring to a boil. Cover and maintain a lively simmer
+      for 10 minutes. Check that the chicken is cooked through and the ribbons are silky and translucent.
+      Cook longer if needed. Taste, add salt if desired and serve hot.
+    duration_minutes: 10
+    image: images/step-4.jpg
+    image_alt: Softened daikon ribbons lifted from cloudy broth.
+    video_timestamp: 29.5
+notes:
+  - The cook blanches bone-in thigh pieces and specifies a 10-minute covered simmer. The other times
+    and amounts are estimates. Salt is an optional addition.

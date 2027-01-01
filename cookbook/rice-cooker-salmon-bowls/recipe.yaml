@@ -1,0 +1,147 @@
+id: rice-cooker-salmon-bowls
+title: Rice Cooker Salmon Bowls
+native_title: null
+romanized_title: null
+description: The salmon steams above the rice and greens. Flake it into the pot, then add cool cucumber
+  and spicy mayo.
+detailed_description: |-
+  Allow about 10 minutes of prep and one rice cooker cycle for two bowls. The dressing
+  amounts come from the captions. The yield, prep time and other amounts are estimates.
+
+  Rinse 1 cup of rice, put it in the cooker and add water up to the corresponding rice
+  line. Chop 1 small bok choy and scatter it over the rice with ½ cup shelled edamame.
+  Lay 250 g boneless salmon over the vegetables.
+
+  Whisk 2 tablespoons soy sauce, 1 tablespoon oyster sauce and 1 tablespoon sesame oil
+  in a small bowl. Pour over the salmon, vegetables and rice, close the lid and run the
+  regular rice cycle.
+
+  While the rice cooks, dice cucumber and avocado and slice some scallion. Check that
+  the rice is tender and the fish has reached 63°C in the center before flaking it into
+  the rice. Mix gently and divide between two bowls. Add the cucumber and avocado for a
+  cool contrast, drizzle with Japanese mayonnaise and sriracha, and scatter the scallion
+  on top. Serve with nori to scoop up each bite.
+
+cuisine: null
+tags:
+  - rice
+  - seafood
+  - fish
+  - salmon
+  - edamame
+  - bok-choy
+  - pak-choy
+  - rice-cooker
+
+source:
+  author: Nutrition By Kylie
+  video: ScreenRecording_03-08-2026 01-15-58_1.MP4
+  url: null
+
+servings: 2
+cook_label: 1 cycle
+time:
+  prep_minutes: 10
+  cook_minutes: null
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 52
+
+ingredients:
+  - item: Rice
+    quantity: 1
+    unit: cup
+    preparation: Rinsed
+  - item: Water
+    quantity: null
+    unit: null
+    notes: To the rice line in the cooker
+  - item: Bok choy
+    quantity: 1
+    unit: null
+    preparation: Chopped
+    notes: Small
+  - item: Edamame
+    quantity: 0.5
+    unit: cup
+    preparation: Shelled
+  - item: Salmon
+    quantity: 250
+    unit: g
+    notes: Boneless
+  - item: Soy sauce
+    quantity: 2
+    unit: tbsp
+    estimated: false
+    group: Dressing
+  - item: Oyster sauce
+    quantity: 1
+    unit: tbsp
+    estimated: false
+    group: Dressing
+  - item: Sesame oil
+    quantity: 1
+    unit: tbsp
+    estimated: false
+    group: Dressing
+  - item: Cucumber
+    quantity: null
+    unit: null
+    preparation: Diced
+    group: Toppings
+  - item: Avocado
+    quantity: null
+    unit: null
+    preparation: Diced
+    group: Toppings
+  - item: Scallion
+    quantity: null
+    unit: null
+    preparation: Sliced
+    group: Toppings
+  - item: Japanese mayonnaise
+    quantity: null
+    unit: null
+    group: Toppings
+  - item: Sriracha
+    quantity: null
+    unit: null
+    group: Toppings
+  - item: Nori
+    quantity: null
+    unit: null
+    group: Toppings
+
+steps:
+  - title: Fill the cooker
+    instruction: Put the rice and its usual water in the pot. Layer bok choy, edamame and salmon
+      on top.
+    image: images/step-1.jpg
+    video_timestamp: 18
+  - title: Dress the salmon
+    instruction: Whisk soy sauce, oyster sauce and sesame oil. Pour over the salmon, rice and vegetables.
+    image: images/step-2.jpg
+    video_timestamp: 30
+  - title: Steam and flake
+    instruction: Run the rice cycle. Check that the rice is tender and the center of the salmon
+      reaches 63°C. Flake the fish and mix gently.
+    image: images/step-3.jpg
+    video_timestamp: 48
+  - title: Add the toppings
+    instruction: Divide into bowls. Top with cucumber, avocado, mayo, sriracha and scallions. Scoop
+      up bites with nori.
+    image: images/step-4.jpg
+    video_timestamp: 52
+
+notes:
+  - The dressing amounts follow the on-screen captions. Cycle length depends on the cooker.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

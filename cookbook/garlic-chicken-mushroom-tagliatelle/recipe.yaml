@@ -1,0 +1,159 @@
+id: garlic-chicken-mushroom-tagliatelle
+title: Creamy Garlic Chicken and Mushroom Tagliatelle
+native_title: null
+romanized_title: null
+description: >-
+  Crisp-skinned chicken and toasted crumbs crown ribbons of pasta tossed in a garlicky mushroom cream
+  sauce.
+detailed_description: |-
+  For about 2 servings, allow 15 minutes for preparation and 30 minutes for cooking. Yield,
+  overall timing and unmeasured quantities are estimates.
+
+  Season 2 boneless skin-on chicken breasts with salt. Heat 1 tablespoon olive oil in a
+  large skillet over medium heat. Sear skin down for 6–8 minutes, pressing gently with a
+  spatula until crisp. Flip, add 2 tablespoons butter, 2 crushed garlic cloves, 1 rosemary
+  sprig and 3 thyme sprigs. Baste for another 6–8 minutes or until cooked through, then rest
+  on a clean tray.
+
+  Brown 250 g sliced cremini mushrooms in the same pan for 5 minutes. Soften 1 finely diced
+  shallot and 3 sliced garlic cloves with the mushrooms for 2 minutes. Stir in 120 ml
+  chicken stock, scraping up the browned bits. Add 150 ml cream and simmer gently until
+  thickened. Remove any woody sprigs.
+
+  In a small skillet, toast 30 g coarse breadcrumbs with the remaining tablespoon of oil and
+  the finely chopped leaves of 1 rosemary sprig over medium heat until golden. Transfer to a
+  bowl so they stay crisp.
+
+  Meanwhile, boil 200 g tagliatelle in salted water until al dente according to the packet.
+  Reserve a cup of cooking water and drain. Toss the pasta with the sauce, a splash of
+  cooking water and 1 tablespoon chopped parsley until glossy.
+
+  Slice the chicken across the grain. Divide the pasta between two plates, scatter with
+  crumbs and top with the chicken. Squeeze a wedge of lemon over the chicken. Finish with 20
+  g grated Parmesan and black pepper to taste.
+cuisine: null
+tags:
+  - pasta
+  - tagliatelle
+  - chicken
+  - chicken-breast
+  - mushrooms
+  - garlic
+  - cream
+source:
+  author: '@mush.kitchen'
+  video: 024 - Creamy Garlic Chicken and Mushroom Tagliatelle - @mush.kitchen.mp4
+  url: https://www.instagram.com/mush.kitchen/reel/Dfr6MFAoOKJ/
+servings: 2
+time:
+  prep_minutes: 15
+  cook_minutes: 30
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+ingredients:
+  - item: Chicken breasts
+    quantity: 2
+    unit: null
+    preparation: skin on, boneless
+    estimated: false
+  - item: Salt
+    quantity: null
+    unit: null
+  - item: Olive oil
+    quantity: 2
+    unit: tbsp
+  - item: Butter
+    quantity: 2
+    unit: tbsp
+  - item: Garlic
+    quantity: 5
+    unit: clove
+  - item: Rosemary
+    quantity: 2
+    unit: sprig
+  - item: Thyme
+    quantity: 3
+    unit: sprig
+  - item: Cremini mushrooms
+    quantity: 250
+    unit: g
+    preparation: sliced
+  - item: Shallot
+    quantity: 1
+    unit: null
+    preparation: finely diced
+  - item: Chicken stock
+    quantity: 120
+    unit: ml
+  - item: Cream
+    quantity: 150
+    unit: ml
+  - item: Coarse breadcrumbs
+    quantity: 30
+    unit: g
+  - item: Tagliatelle
+    quantity: 200
+    unit: g
+  - item: Parsley
+    quantity: 1
+    unit: tbsp
+    preparation: chopped
+  - item: Parmesan
+    quantity: 20
+    unit: g
+    preparation: grated
+  - item: Lemon
+    quantity: 1
+    unit: wedge
+  - item: Black pepper
+    quantity: null
+    unit: null
+image: images/cover.jpg
+image_alt: Sliced golden chicken over creamy tagliatelle and toasted crumbs.
+cover_timestamp: 57.2
+steps:
+  - title: Sear and baste the chicken
+    instruction: Season 2 boneless skin-on chicken breasts with salt. Heat 1 tablespoon olive oil
+      in a large skillet over medium heat. Sear skin down for 6–8 minutes, pressing gently with a
+      spatula until crisp. Flip, add 2 tablespoons butter, 2 crushed garlic cloves, 1 rosemary sprig
+      and 3 thyme sprigs. Baste for another 6–8 minutes or until cooked through, then rest on a clean
+      tray.
+    image: images/step-1.jpg
+    image_alt: Browned chicken breasts with garlic, herbs and foaming butter.
+    video_timestamp: 23
+  - title: Build the mushroom sauce
+    instruction: Brown 250 g sliced cremini mushrooms in the same pan for 5 minutes. Soften 1 finely
+      diced shallot and 3 sliced garlic cloves with the mushrooms for 2 minutes. Stir in 120 ml chicken
+      stock, scraping up the browned bits. Add 150 ml cream and simmer gently until thickened. Remove
+      any woody sprigs.
+    image: images/step-2.jpg
+    image_alt: Stock pouring onto browned mushrooms and shallot.
+    video_timestamp: 31
+  - title: Toast the crumbs
+    instruction: In a small skillet, toast 30 g coarse breadcrumbs with the remaining tablespoon of
+      oil and the finely chopped leaves of 1 rosemary sprig over medium heat until golden. Transfer
+      to a bowl so they stay crisp.
+    image: images/step-3.jpg
+    image_alt: Toasted crumbs in a small skillet.
+    video_timestamp: 37.6
+  - title: Coat the pasta
+    instruction: Meanwhile, boil 200 g tagliatelle in salted water until al dente according to the
+      packet. Reserve a cup of cooking water and drain. Toss the pasta with the sauce, a splash of
+      cooking water and 1 tablespoon chopped parsley until glossy.
+    image: images/step-4.jpg
+    image_alt: Wide ribbons of pasta coated with mushroom cream.
+    video_timestamp: 50
+  - title: Slice and serve
+    instruction: Slice the chicken across the grain. Divide the pasta between two plates, scatter
+      with crumbs and top with the chicken. Squeeze a wedge of lemon over the chicken. Finish with
+      20 g grated Parmesan and black pepper to taste.
+    image: images/step-5.jpg
+    image_alt: A sliced chicken breast placed on the pasta.
+    video_timestamp: 55
+notes:
+  - The cook presses the chicken under parchment for even browning. The herbs, stock and crumb mixture
+    here are suggested matches for the unlabeled ingredients.

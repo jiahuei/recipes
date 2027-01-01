@@ -1,0 +1,88 @@
+id: steel-pan-fried-egg
+title: Steel-Pan Fried Egg
+native_title: null
+romanized_title: null
+description: This pan-heating lesson shows how to let the bottom of a fried egg form a crust before
+  trying to move it.
+detailed_description: |-
+  For one serving, get 1 egg, 1–2 teaspoons of neutral cooking oil, salt and a thin spatula
+  ready. Allow about a minute for prep and 6 minutes at the stove, including preheating.
+  This adaptation of a stainless steel pan lesson estimates the oil quantity and total time.
+
+  Heat a dry stainless steel pan over medium heat for about 3 minutes. A drop of water
+  should bead and roll across the hot surface. Wipe the pan dry and turn off the heat for
+  about 1 minute so the steel cools slightly. Swirl in the oil to coat the bottom. When the
+  oil shimmers, turn the heat back on low.
+
+  Crack the egg into the pan and leave it alone until the bottom forms a crust and releases
+  readily. Slide the spatula underneath and turn the egg over. Cook until the white and yolk
+  are set. Salt to taste and slide onto a plate to serve immediately.
+
+cuisine: null
+tags:
+  - breakfast
+  - eggs
+  - pan-fried
+  - stainless-steel
+
+source:
+  author: Tina’s韓國餐桌
+  note: Pan technique with a fried egg
+  video: ScreenRecording_08-29-2026 01-02-56_1.MP4
+  url: null
+
+servings: 1
+time:
+  prep_minutes: 1
+  cook_minutes: 6
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 36
+
+ingredients:
+  - item: Egg
+    quantity: 1
+    unit: null
+    estimated: false
+  - item: Neutral cooking oil
+    quantity: 1
+    unit: tsp
+    quantity_max: 2
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+
+steps:
+  - title: Warm the steel
+    instruction: Heat a dry stainless steel pan over medium heat. The clip uses about 3 minutes. A
+      drop of water should bead and roll. Wipe the pan dry.
+    duration_minutes: 3
+    image: images/step-1.jpg
+    video_timestamp: 17
+  - title: Temper the heat
+    instruction: Turn the heat off for about 1 minute. Add oil and swirl to coat. When the oil shimmers,
+      return to gentle heat.
+    duration_minutes: 1
+    image: images/step-2.jpg
+    video_timestamp: 26
+  - title: Let the egg release
+    instruction: Crack in the egg. Wait for the underside to set and release, then turn with a thin
+      spatula. Cook until the white and yolk are set. Season to taste.
+    image: images/step-3.jpg
+    video_timestamp: 34
+
+notes:
+  - The demonstration gives a 3-minute preheat and a 1-minute pause for the pan shown. Adjust for
+    your own pan and stove.
+  - This version uses the pan technique for a single fried egg and seasons it with salt.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

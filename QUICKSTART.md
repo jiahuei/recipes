@@ -21,6 +21,27 @@ npx --yes prettier@3.8.3 --write QUICKSTART.md docs/CONVENTIONS.md
 
 ## Working with the cookbook
 
-This checkout has no cookbook to build or tests to run yet. Documentation checks require no recordings. See the [cookbook conventions](docs/CONVENTIONS.md) for how to handle source material.
+Open [index.html](index.html) from disk to browse the recipes. The pages and stills work offline. Original recordings and import archives stay on your machine. See the [cookbook conventions](docs/CONVENTIONS.md) before working with source material.
 
-When adding the generator, document its dependencies, build command and checks here. Keep checks that require private media separate from the checks a fresh checkout can run.
+### Check a fresh checkout
+
+Use Python 3.10 or later in a virtual environment.
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 -B -m unittest -v
+```
+
+The tests check the source data, tags, generated recipes, embedded photos and links. The duplicate recording test skips when `raw_videos/` is absent.
+
+### Rebuild with the original recordings
+
+Put all cataloged recordings in `raw_videos/` with their exact filenames. Install FFmpeg with `ffprobe` on your PATH. Both generator commands read the recordings to check durations and verify catalog coverage.
+
+```sh
+python3 generate.py
+python3 generate.py --check
+python3 -B -m unittest -v
+```
+
+See [the handoff](HANDOFF.md) for the YAML schema and [the authoring guide](README.md#from-cooking-video-to-recipeyaml) for a worked example.

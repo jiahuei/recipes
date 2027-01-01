@@ -1,0 +1,148 @@
+id: creamy-lemon-salmon-pasta
+title: Creamy Lemon Salmon Pasta
+native_title: null
+romanized_title: null
+description: Fresh pasta cooks in the same skillet as the salmon. Lemon zest and Parmesan finish
+  the cream sauce.
+detailed_description: |-
+  Use two skin-on salmon fillets for about two servings. Plan on roughly 10
+  minutes of prep and 20 minutes of cooking. The sauce amounts and overall times
+  are estimates. The fresh pasta in the recording cooks in about 3 minutes.
+
+  Dice half an onion, chop three garlic cloves and grate 40 g of Parmesan. Zest
+  one lemon before squeezing it. Pat the salmon dry and season with salt and black
+  pepper. Heat a thin coating of oil in a wide skillet over medium-high heat. Sear
+  the fish skin side down, then turn to brown the other side. Cook until the
+  center reaches 63°C and transfer to a plate.
+
+  Pour off the excess oil, leaving the browned bits in the pan. Lower the heat to
+  medium and stir in the onion, garlic and 1 tablespoon of butter. Cook until the
+  onion softens. Add 200 g of fresh ribbon pasta and 250 ml of stock. Stir in 120
+  ml of cream and simmer gently, turning the noodles until tender, about 3
+  minutes. Add a splash more stock if the sauce becomes too thick.
+
+  Reduce the heat and toss through the Parmesan, more pepper, lemon zest and juice
+  to taste. Lay the salmon back on top of the pasta and serve one fillet with each
+  portion.
+
+cuisine: null
+tags:
+  - pasta
+  - seafood
+  - fish
+  - salmon
+  - lemon
+  - cream
+  - one-pan
+
+source:
+  author: Zachs.foods
+  video: ScreenRecording_08-11-2026 10-46-40_1.MP4
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 20
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 30
+
+ingredients:
+  - item: Salmon
+    quantity: 2
+    unit: fillet
+    notes: Skin on
+    estimated: false
+
+  - item: Salt
+    quantity: null
+    unit: null
+
+  - item: Black pepper
+    quantity: null
+    unit: null
+
+  - item: Oil
+    quantity: null
+    unit: null
+    notes: Enough to coat the pan
+
+  - item: Onion
+    quantity: 0.5
+    unit: null
+    preparation: Diced
+
+  - item: Garlic
+    quantity: 3
+    unit: clove
+    preparation: Chopped
+
+  - item: Butter
+    quantity: 1
+    unit: tbsp
+
+  - item: Fresh ribbon pasta
+    quantity: 200
+    unit: g
+
+  - item: Stock
+    quantity: 250
+    unit: ml
+    notes: Plus extra as needed
+
+  - item: Cream
+    quantity: 120
+    unit: ml
+
+  - item: Parmesan
+    quantity: 40
+    unit: g
+    preparation: Grated
+
+  - item: Lemon
+    quantity: 1
+    unit: null
+    preparation: Zested and juiced
+
+steps:
+  - title: Sear the fish
+    instruction: Season the salmon. Sear skin side down in a lightly oiled skillet, then turn
+      and cook until the center reaches 63°C. Set aside.
+    image: images/step-1.jpg
+    video_timestamp: 10
+
+  - title: Soften the aromatics
+    instruction: Pour off excess oil. Add onion, garlic and butter to the same pan and stir until
+      softened.
+    image: images/step-2.jpg
+    video_timestamp: 16
+
+  - title: Cook the pasta
+    instruction: Add the fresh noodles and stock. Stir in cream and cook until the pasta is tender,
+      about 3 minutes for quick-cooking fresh noodles.
+    duration_minutes: 3
+    image: images/step-3.jpg
+    video_timestamp: 22
+
+  - title: Finish with lemon
+    instruction: Toss through Parmesan, pepper, lemon zest and juice. Return the salmon to the
+      pasta and serve.
+    image: images/step-4.jpg
+    video_timestamp: 27
+
+notes:
+  - The 3-minute pasta time is for quick-cooking fresh noodles. Check the package and add more
+    stock as needed.
+  - The cook pours liquid over the fresh noodles before adding the cream. This version
+    uses stock for that first pour. The stock and cream amounts are estimates.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

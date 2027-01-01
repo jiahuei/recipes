@@ -1,0 +1,132 @@
+id: one-pot-chorizo-rice
+title: One-Pot Chorizo Rice
+native_title: null
+romanized_title: null
+description: Smoked paprika and chorizo flavor the rice as it cooks. A final handful of spinach
+  wilts under the lid.
+detailed_description: |-
+  This makes about two servings. Set aside roughly 10 minutes for prep and 30 minutes
+  for cooking. The video calls for 120 g of rice, about 500 ml of liquid and 20 minutes
+  of covered cooking. Other quantities and overall times are estimates.
+
+  Finely dice 1 onion, 1 carrot and 1 celery rib. Chop 2 garlic cloves and dice 2 cured
+  chorizo sausages. Warm 2 tablespoons of olive oil in a lidded pot over medium heat and
+  sauté the onion, carrot and celery with a pinch of salt for a couple of minutes. Stir
+  in the garlic, then the chorizo, smoked paprika and black pepper.
+
+  Stir 120 g dry, unsoaked Arborio rice into the seasoned oil and toast it briefly. Pour
+  in about 500 ml chicken stock or water. Bring to a light simmer, cover and turn the
+  heat down as low as possible. Leave the lid on for 20 minutes so the rice absorbs the
+  liquid.
+
+  Turn up the heat, pile a large handful of spinach on the rice and cover for 1 minute.
+  Stir the wilted leaves through, lower the heat and cook another minute. Taste the rice
+  for tenderness and seasoning, then spoon it into bowls.
+
+cuisine: null
+tags:
+  - rice
+  - chorizo
+  - spinach
+  - smoked-paprika
+  - one-pot
+
+source:
+  author: Andy Hearnden
+  video: ScreenRecording_09-03-2026 13-11-08_1.MP4
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 30
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 76
+
+ingredients:
+  - item: Onion
+    quantity: 1
+    unit: null
+    preparation: Finely diced
+  - item: Carrot
+    quantity: 1
+    unit: null
+    preparation: Finely diced
+  - item: Celery
+    quantity: 1
+    unit: rib
+    preparation: Finely diced
+  - item: Olive oil
+    quantity: 2
+    unit: tbsp
+  - item: Garlic
+    quantity: 2
+    unit: clove
+    preparation: Chopped
+  - item: Cured chorizo
+    quantity: 2
+    unit: sausage
+    preparation: Diced
+  - item: Smoked paprika
+    quantity: null
+    unit: null
+  - item: Salt
+    quantity: null
+    unit: null
+  - item: Black pepper
+    quantity: null
+    unit: null
+  - item: Rice
+    quantity: 120
+    unit: g
+    preparation: Unsoaked
+    estimated: false
+    variety: Arborio
+  - item: Chicken stock
+    quantity: 500
+    unit: ml
+    estimated: false
+    alternatives:
+      - Water
+    notes: Approximate amount given in the clip
+  - item: Spinach
+    quantity: 1
+    unit: handful
+    notes: Large
+
+steps:
+  - title: Soften the vegetables
+    instruction: Heat olive oil in a pot with a lid. Sauté carrot, celery and onion with a pinch
+      of salt for a couple of minutes. Stir in garlic.
+    duration_minutes: 2
+    image: images/step-1.jpg
+    video_timestamp: 27
+  - title: Toast the rice
+    instruction: Add diced chorizo, smoked paprika and pepper. Stir in the dry rice and toast it
+      briefly.
+    image: images/step-2.jpg
+    video_timestamp: 45
+  - title: Cover and simmer
+    instruction: Pour in stock and bring to a light simmer. Cover, lower the heat as far as possible
+      and leave undisturbed for 20 minutes.
+    duration_minutes: 20
+    image: images/step-3.jpg
+    video_timestamp: 54
+  - title: Wilt the spinach
+    instruction: Turn the heat up, add spinach and cover for 60 seconds. Stir, lower the heat and
+      cook for another minute. Taste and serve.
+    duration_minutes: 2
+    image: images/step-4.jpg
+    video_timestamp: 72
+
+notes:
+  - Use the rice dry. The recording specifies 120 g rice, about 500 ml stock and a 20-minute covered
+    simmer.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true

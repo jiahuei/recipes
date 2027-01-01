@@ -1,0 +1,139 @@
+id: shrimp-mushroom-hot-pot
+title: Shrimp & Mushroom Hot Pot
+native_title: null
+romanized_title: null
+description: A shallow pan of baby napa cabbage, mushrooms, shrimp and egg steams under a lid in a
+  garlicky soy dressing.
+detailed_description: |-
+  This shallow hot pot makes about two servings. Allow roughly 10 minutes for prep. The
+  video shows one egg and gives the dressing proportions and an 8-minute covered cooking
+  time. The other quantities and yield are estimates.
+
+  Chop 1 baby napa cabbage. Trim 1 small pack of white seafood mushrooms and 1 small pack of
+  brown shimeji and separate the stems. Spread the cabbage across the base of a shallow
+  skillet and arrange the mushrooms on top. Add 200 g of peeled shrimp and crack 1 egg into
+  the middle.
+
+  Mince 2 garlic cloves into a bowl. Using the same spoon for all three measures, mix in 2
+  spoonfuls of light soy sauce, 1 spoonful of oyster sauce and 1 spoonful of sesame oil.
+  Loosen with a splash of water. Pour the dressing evenly over the pan.
+
+  Cover and cook over low heat for about 8 minutes. The cabbage and mushrooms will release
+  liquid as they steam. Once the shrimp are opaque throughout and the egg has set, grind a
+  little black pepper over the top, scatter with chopped scallion and serve with the pan
+  juices.
+
+cuisine: null
+tags:
+  - seafood
+  - shrimp
+  - prawn
+  - udang
+  - mushrooms
+  - cabbage
+  - chinese-cabbage
+  - steamed
+  - one-pan
+
+source:
+  author: qac1419
+  video: ScreenRecording_08-25-2026 23-04-34_1.MP4
+  url: null
+
+servings: 2
+time:
+  prep_minutes: 10
+  cook_minutes: 8
+  resting_minutes: 0
+  marinating_minutes: 0
+
+image: images/cover.jpg
+cover_timestamp: 18
+
+ingredients:
+  - item: Baby napa cabbage
+    quantity: 1
+    unit: null
+    preparation: Chopped
+  - item: White seafood mushrooms
+    quantity: 1
+    unit: pack
+    preparation: Trimmed
+    notes: Use a small pack
+  - item: Brown shimeji mushrooms
+    quantity: 1
+    unit: pack
+    preparation: Trimmed and separated
+    notes: Use a small pack
+  - item: Shrimp
+    quantity: 200
+    unit: g
+    preparation: Peeled
+  - item: Egg
+    quantity: 1
+    unit: null
+    estimated: false
+  - item: Garlic
+    quantity: 2
+    unit: clove
+    preparation: Minced
+    group: Dressing
+  - item: Light soy sauce
+    quantity: 2
+    unit: spoonful
+    group: Dressing
+    estimated: false
+  - item: Oyster sauce
+    quantity: 1
+    unit: spoonful
+    group: Dressing
+    estimated: false
+  - item: Sesame oil
+    quantity: 1
+    unit: spoonful
+    group: Dressing
+    estimated: false
+  - item: Water
+    quantity: null
+    unit: null
+    notes: A splash to loosen the dressing
+    group: Dressing
+  - item: Black pepper
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Scallion
+    quantity: null
+    unit: null
+    preparation: Chopped
+    notes: For garnish
+
+steps:
+  - title: Fill the skillet
+    instruction: Layer cabbage, trimmed white mushrooms and separated shimeji in a shallow skillet.
+      Add the shrimp and crack the egg into the middle.
+    image: images/step-1.jpg
+    video_timestamp: 3
+  - title: Pour over the dressing
+    instruction: Combine garlic, soy sauce, oyster sauce, sesame oil and enough water to loosen. Pour
+      evenly over the pan.
+    image: images/step-2.jpg
+    video_timestamp: 7
+  - title: Cover and steam
+    instruction: Cook covered over low heat for about 8 minutes. Check the shrimp are opaque and the
+      egg is set. Finish with pepper and scallion.
+    duration_minutes: 8
+    image: images/step-3.jpg
+    video_timestamp: 14
+
+notes:
+  - Use the same spoon to measure all three sauces. The clip gives the ratio and about 8 minutes over
+    low heat.
+
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+references:
+  Cooking temperatures: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures

@@ -1,0 +1,46 @@
+# {{ full_title }}
+
+{% if r.romanized_title %}
+**{{ r.romanized_title }}**
+
+{% endif %}
+**Tags** {{ video.label }}
+
+{{ r.description }}
+
+**Prep** {{ prep }} · **Cook** {{ cook }} · **{{ yield_name }}** {{ yield_value }}
+
+_{{ attribution }} {{ r.notes | join(' ') }}_
+
+![{{ cover_alt }}]({{ r.image }})
+
+## Ingredients
+
+{% for line in ingredients %}
+- [ ] {{ line }}
+{% endfor %}
+
+## Instructions
+
+{% for step in r.steps %}
+{{ loop.index }}. **{{ step.title }}.** {{ step.instruction }}
+
+   ![{{ step.image_alt | default(r.title ~ ' — ' ~ step.title) }}]({{ step.image }})
+
+{% endfor %}
+<details>
+<summary>Full method</summary>
+
+{{ paragraphs | join('\n\n') }}
+
+</details>
+
+## Source
+
+[{{ video.video }}]({{ root }}{{ video.href }})
+
+{% if timestamps %}
+Video stills in page order · {{ timestamps | join(' · ') }}
+
+{% endif %}
+[HTML recipe](recipe.html) · [Collection]({{ root }}index.html){% for label, href in links.items() %} · [{{ label }}]({{ href }}){% endfor %}

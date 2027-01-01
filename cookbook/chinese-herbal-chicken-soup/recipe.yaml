@@ -1,0 +1,145 @@
+id: chinese-herbal-chicken-soup
+title: One-Pot Chinese Herbal Chicken Soup
+native_title: null
+romanized_title: null
+cuisine: Chinese
+tags:
+  - soup
+  - chicken
+  - chicken-thighs
+  - cabbage
+  - goji-berries
+  - wolfberries
+description: >-
+  A whole cabbage cooks down under bone-in chicken thighs and a packet of Chinese soup herbs.
+  Goji berries go in near the end so they stay plump.
+detailed_description: |-
+  For about 4 servings, allow 15 minutes for prep and 135 minutes for cooking. The reel
+  specifies the water range, two hour-long simmers and the timing for the berries. Allow extra
+  time to soak the herbs according to the packet. Refrigerating the shredded meat during the
+  second simmer is an added step.
+
+  Open 1 packet of Chinese soup herbs with dried figs, Solomon’s seal, lotus seeds and lily
+  bulbs. Soak the lotus seeds and lily bulbs as directed on the packet, then drain. Reserve any
+  goji berries for the last 10 minutes.
+
+  Core and chop 1 small green cabbage into a large Dutch oven. Lay 4 bone-in chicken thighs over
+  it. Add the drained seeds and bulbs, remaining herbs, and optionally 5 slices of ginger and 10
+  peeled garlic cloves. Pour in 6–8 cups water.
+
+  Bring to a simmer over medium-high heat. Cover and cook on low for 1 hour, until the chicken
+  is cooked through and pulls easily from the bones. Shred the meat and refrigerate it covered.
+  Return the bones to the pot if desired.
+
+  Cover and simmer on low for another hour. In the last 10 minutes add 2 tbsp goji berries,
+  including any from the packet, and salt to taste. Remove the bones. Return the shredded
+  chicken and heat through until steaming hot.
+
+  Ladle into bowls, over cooked glass noodles or rice if you like. Finish with 2 sliced
+  scallions.
+
+source:
+  author: jc.eeats
+  video: 002 - One-Pot Chinese Herbal Chicken Soup - @jc.eeats.mp4
+  url: https://www.instagram.com/jc.eeats/reel/DgDZNFMu2oa/
+servings: 4
+time:
+  prep_minutes: 15
+  cook_minutes: 135
+  resting_minutes: 0
+  marinating_minutes: 0
+estimated:
+  quantities: true
+  servings: true
+  time: true
+
+ingredients:
+  - item: Chinese herbal soup mix
+    quantity: 1
+    unit: null
+    estimated: false
+    notes: Choose a packet with dried figs, Solomon’s seal, lotus seeds and lily bulbs
+  - item: Green cabbage
+    quantity: 1
+    unit: null
+    estimated: false
+    notes: Small
+  - item: Chicken thighs
+    quantity: 4
+    unit: null
+    estimated: false
+    notes: Bone-in, skin on
+  - item: Ginger
+    quantity: 5
+    unit: slice
+    optional: true
+  - item: Garlic
+    quantity: 10
+    unit: clove
+    optional: true
+  - item: Water
+    quantity: 6
+    unit: cup
+    estimated: false
+    quantity_max: 8
+  - item: Goji berries
+    quantity: 2
+    unit: tbsp
+  - item: Salt
+    quantity: null
+    unit: null
+    notes: To taste
+  - item: Scallions
+    quantity: 2
+    unit: null
+  - item: Cooked glass noodles
+    quantity: null
+    unit: null
+    optional: true
+    alternatives:
+      - Cooked rice
+
+image: images/cover.jpg
+image_alt: Shredded chicken, glass noodles and scallions in a blue bowl.
+cover_timestamp: 38
+steps:
+  - title: Soak the seeds and bulbs
+    instruction: Open 1 packet of Chinese soup herbs with dried figs, Solomon’s seal, lotus seeds
+      and lily bulbs. Soak the lotus seeds and lily bulbs as directed on the packet, then drain. Reserve
+      any goji berries for the last 10 minutes.
+    image: images/step-1.jpg
+    image_alt: A handful of soaked lotus seeds.
+    video_timestamp: 13.7
+  - title: Fill the pot
+    instruction: Core and chop 1 small green cabbage into a large Dutch oven. Lay 4 bone-in chicken
+      thighs over it. Add the drained seeds and bulbs, remaining herbs, and optionally 5 slices of
+      ginger and 10 peeled garlic cloves. Pour in 6–8 cups water.
+    image: images/step-2.jpg
+    image_alt: Garlic and dried herbs arranged over chicken thighs.
+    video_timestamp: 19.5
+  - title: Simmer and shred
+    instruction: Bring to a simmer over medium-high heat. Cover and cook on low for 1 hour, until
+      the chicken is cooked through and pulls easily from the bones. Shred the meat and refrigerate
+      it covered. Return the bones to the pot if desired.
+    duration_minutes: 60
+    image: images/step-3.jpg
+    image_alt: Softened cabbage and chicken in the simmering broth.
+    video_timestamp: 22.9
+  - title: Finish the broth
+    instruction: Cover and simmer on low for another hour. In the last 10 minutes add 2 tbsp goji
+      berries, including any from the packet, and salt to taste. Remove the bones. Return the shredded
+      chicken and heat through until steaming hot.
+    duration_minutes: 60
+    image: images/step-4.jpg
+    image_alt: Bright red goji berries scattered across the broth.
+    video_timestamp: 26.1
+  - title: Serve
+    instruction: Ladle into bowls, over cooked glass noodles or rice if you like. Finish with 2 sliced
+      scallions.
+    image: images/step-5.jpg
+    image_alt: Scallion rings on the chicken and cabbage.
+    video_timestamp: 35.5
+notes:
+  - The reel specifies the water range, two hour-long simmers and the timing for the berries. Allow
+    extra time to soak the herbs according to the packet. Refrigerating the shredded meat during the
+    second simmer is an added step.
